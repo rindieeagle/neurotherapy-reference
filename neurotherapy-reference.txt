@@ -1,9 +1,11 @@
 # Neurotherapy reference for AI tools
 
-Content revision: 649f7e295ca5
+Content revision: a5a34394891e
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
+
+[Browse the individual pages](https://github.com/rindieeagle/neurotherapy-reference#browse-by-topic) or read [the instructions for AI tools](https://github.com/rindieeagle/neurotherapy-reference/blob/main/AGENTS.md).
 
 ## Standard images for neurotherapy posts and explainers
 

@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: d9a7facf86f1
+Content revision: 04c1b80b2a9c
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -19,7 +19,7 @@ Option ID `newmind`. Sensors on the scalp measure electrical activity. Video or 
 
 **Screening.** Review seizures, recent head injury, visually triggered symptoms, substantial changes in sleep or mood and past adverse responses. Select tolerable feedback. Route new neurological symptoms for assessment.
 
-Software feedback screen · Clinician sheet · Client handout · Practice consent drafts
+[Device image on the practice website](https://neurotherapy.here/devices/newmind.webp)
 
 ## Myndlift with Muse
 
@@ -31,7 +31,7 @@ Option ID `myndlift`. A headband and an additional sensor record EEG. An app cha
 
 **Screening.** Use the EEG training questions. Ask whether screen-based feedback triggers symptoms, whether there have been headaches or agitation after prior training, and whether clinician follow-up is feasible at home.
 
-Device photo · Clinician sheet · Client handout · Practice consent drafts
+[Device image on the practice website](https://neurotherapy.here/devices/myndlift.webp)
 
 ## Mendi fNIRS neurofeedback
 
@@ -43,7 +43,7 @@ Option ID `mendi`. A forehead headband measures changes in oxygenated blood usin
 
 **Screening.** Review neurological conditions, seizures, sensitivity to red or near-infrared light, forehead skin problems, headband intolerance and prior advice to avoid it. The ERC consent calls for intact skin where the sensor sits.
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/mendi.webp)
 
 ## HeartMath Inner Balance HRV biofeedback
 
@@ -55,7 +55,7 @@ Option ID `heartmath`. An ear sensor tracks the time between heartbeats. The app
 
 **Screening.** A pacemaker or irregular rhythm can affect the score. Ask about dizziness, fainting, heart or lung disease and distress when focusing on breathing. The sensor is passive. [HeartMath guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/heartmath.webp)
 
 ## DAVID audiovisual entrainment (photic stimulation)
 
@@ -67,7 +67,7 @@ Option ID `ave`. Patterned light in an eyeset and sound in headphones deliver an
 
 **Screening.** Any seizure history or flashing-light seizure reaction excludes an automatic AVE suggestion. Review light-triggered migraine, sensory sensitivity, head injury, fainting, psychiatric history, substances and light-and-sound tolerability. Combined AVE/CES requires both screens.
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/david.webp)
 
 ## DAVID cranial electrotherapy stimulation (CES)
 
@@ -79,7 +79,7 @@ Option ID `ces`. Ear clips deliver a small pulsed electrical current. Someone as
 
 **Screening.** The Premier manual warns against CES with a cardiac pacemaker and electrode placement on damaged skin. Other implanted electronics, pregnancy, seizures, brain tumor, stroke and sensitivity or vertigo need review. Include the AVE screen if light is added.
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/david.webp)
 
 ## Neuronic Neuradiant 1070 transcranial photobiomodulation
 
@@ -91,7 +91,7 @@ Option ID `tpbm`. A helmet directs 1070 nm near-infrared light toward the head. 
 
 **Screening.** Hold for head metal, active cancer, a brain tumor, active/recent brain bleeding or an open head wound. Pregnancy, photosensitizing medication and thyroid conditions have conflicting manufacturer wording. Keep these on hold for review. See the practice checklist for additional precautions.
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/neuradiant.webp)
 
 ## Pulsetto cervical vagus nerve stimulation
 
@@ -103,7 +103,7 @@ Option ID `pulsetto`. A neckband delivers electrical stimulation through skin el
 
 **Screening.** Active electronic implants, neck metal or hardware, concurrent electrical stimulation and damaged neck skin affect eligibility. The manufacturer separately lists populations it has not evaluated. Use the detailed questions before any home suggestion. [Manufacturer guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
 
-Device photo · Clinician sheet · Client handout · Filed device manual
+[Device image on the practice website](https://neurotherapy.here/devices/pulsetto.webp)
 
 ## inHarmony Meditation Cushion
 
@@ -115,7 +115,7 @@ Option ID `inharmony`. Low-frequency sound is felt as vibration through a cushio
 
 **Screening.** Review pregnancy, epilepsy, clot, metastatic cancer, active bleeding, serious heart/lung/neurological disease, acute inflammation, psychosis and low muscle tone. Also check recent surgery, stability, implants and whether vibration causes pain or distress. [Manufacturer precautions](https://iaminharmony.com/pages/contraindications)
 
-Device photo · Clinician sheet · Client handout · Practice consent draft
+[Device image on the practice website](https://neurotherapy.here/devices/inharmony.webp)
 
 ## Quantitative EEG assessment
 
@@ -142,9 +142,9 @@ On this menu, photic stimulation usually means a DAVID eyeset that delivers rhyt
 
 During an audiovisual session, you wear an eyeset and headphones. The lights and sounds follow a rhythm. Researchers can measure how brain activity responds to that rhythm during stimulation. Whether that response helps with a particular symptom is a separate question. In one small study of older adults with insomnia and arthritis pain, people reported better sleep in both the active and comparison groups. The researchers could not show that active stimulation worked better. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Research on rhythmic light and sound](https://pubmed.ncbi.nlm.nih.gov/36454969/)
 
-Flashing light can trigger seizures in susceptible people. Before considering a session, the practice asks about past seizures, reactions to flickering light, migraines and head injuries. A history of seizures requires specialized review. A home-use suggestion is inappropriate while that question is open. If ear clips will deliver electrical stimulation, the separate CES screen also applies. AVE consent · Premier manual, opening warnings
+Flashing light can trigger seizures in susceptible people. Before considering a session, the practice asks about past seizures, reactions to flickering light, migraines and head injuries. A history of seizures requires specialized review. A home-use suggestion is inappropriate while that question is open. If ear clips will deliver electrical stimulation, the separate CES screen also applies. AVE consent · [Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf)
 
-Reviewed 12-06-2026. The comparison above covers selected human studies. The private consent and manual links are for the writer. Use public study links in published copy.
+Reviewed 12-06-2026. The comparison above covers selected human studies.
 
 # Questions people ask before reaching out
 

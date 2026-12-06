@@ -8,7 +8,7 @@ The device images identify equipment. Illustrations and brand art can accompany 
 
 ### NewMind
 
-NewMind training image from the practice menu. Verify the pictured hardware against the unit before using it as a setup diagram.
+NewMind home training unit with its connector panel visible. Use for hardware recognition.
 
 ![NewMind](<https://neurotherapy.here/devices/newmind.webp>)
 
@@ -20,13 +20,13 @@ Home EEG neurofeedback headband. Use for questions about wearing a headband duri
 
 ### Mendi
 
-Mendi forehead headband used to measure changes in blood oxygenation.
+Mendi forehead headband beside its packaging.
 
 ![Mendi](<https://neurotherapy.here/devices/mendi.webp>)
 
 ### HeartMath
 
-HeartMath Inner Balance image used on the practice menu. The ear sensor detects the pulse.
+HeartMath phone app and ear sensor. The display responds to pulse timing during breathing practice.
 
 ![HeartMath](<https://neurotherapy.here/devices/heartmath.webp>)
 
@@ -44,7 +44,7 @@ Office near-infrared helmet. Use for tPBM device recognition.
 
 ### Pulsetto
 
-Neck-worn electrical stimulation device. This is the cervical device discussed for home use.
+Pulsetto neckband, companion app and conductive gel.
 
 ![Pulsetto](<https://neurotherapy.here/devices/pulsetto.webp>)
 

@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: 3e5a4e45db26
+Content revision: d9a7facf86f1
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -240,6 +240,22 @@ Keep names, dates of birth, trauma details, ACE responses, medication lists and 
 
 This is a proposed implementation from the named sources. Rindie has not approved a public screening instrument. If the intake changes, compare question meanings, timing and answer choices before reusing an old field mapping.
 
+Home training questions for a first consultation
+
+
+Ask who selects the training target and how to reach the clinician if sleep, mood or headaches change. For NewMind or Myndlift, ask who reviews the recording quality, how often someone reviews progress, and what to do if a session has poor contact. Home training data may be reviewed after the session. A person who needs immediate help should use the appropriate urgent service.
+
+
+Ask which equipment is purchased or loaned, whether the assessment is included, what a check-in covers and what happens if training is paused. The practice currently describes Myndlift as a home option with separate headset purchase. Confirm package terms before paying. For Mendi and HeartMath, ask whether you can try the equipment in the office first and what can be practiced without a device.
+
+
+Bring one everyday goal and a way to track it. Reading for ten minutes without repeatedly losing your place gives the clinician more useful information than an isolated score in an app.
+
+
+Practice menu: https://neurotherapy.here/menu/brain-training
+Myndlift program: https://www.myndlift.com/individuals
+NewMind home training: https://newmind.tech/neurofeedback-home-training/
+
 # Questions that change the menu discussion
 
 These are examples for writers and quiz designers. The screening questions and per-option actions at the end of the file govern routing. A visitor can ask about the equipment or read the research without disclosing personal health information.
@@ -327,16 +343,16 @@ Eye blinks can introduce slow activity near the front of the scalp. Jaw or foreh
 
 Gallery: https://github.com/rindieeagle/neurotherapy-reference#image-gallery
 
-NewMind. NewMind training image from the practice menu. Verify the pictured hardware against the unit before using it as a setup diagram.
+NewMind. NewMind home training unit with its connector panel visible. Use for hardware recognition.
 https://neurotherapy.here/devices/newmind.webp
 
 Myndlift. Home EEG neurofeedback headband. Use for questions about wearing a headband during training.
 https://neurotherapy.here/devices/myndlift.webp
 
-Mendi. Mendi forehead headband used to measure changes in blood oxygenation.
+Mendi. Mendi forehead headband beside its packaging.
 https://neurotherapy.here/devices/mendi.webp
 
-HeartMath. HeartMath Inner Balance image used on the practice menu. The ear sensor detects the pulse.
+HeartMath. HeartMath phone app and ear sensor. The display responds to pulse timing during breathing practice.
 https://neurotherapy.here/devices/heartmath.webp
 
 DAVID Premier. DAVID light-and-sound and ear-clip system. Check which mode is in use when describing a session.
@@ -345,7 +361,7 @@ https://neurotherapy.here/devices/david.webp
 Neuradiant 1070. Office near-infrared helmet. Use for tPBM device recognition.
 https://neurotherapy.here/devices/neuradiant.webp
 
-Pulsetto. Neck-worn electrical stimulation device. This is the cervical device discussed for home use.
+Pulsetto. Pulsetto neckband, companion app and conductive gel.
 https://neurotherapy.here/devices/pulsetto.webp
 
 inHarmony. Meditation Cushion used for seated music and vibration.

@@ -1,0 +1,20 @@
+# Photic stimulation and audiovisual entrainment
+
+On this menu, photic stimulation usually means a DAVID eyeset that delivers rhythmic visible light. Audiovisual entrainment (AVE) pairs the light with sound. The Neuradiant helmet delivers near-infrared light to the head. Mendi uses light to measure a signal. An EEG lab can use flashing light to look for photosensitivity. Ask which procedure the person means if the context is unclear. [Menu](https://neurotherapy.here/menu/sensory-sessions) · [Mind Alive manual collection](https://mindalive.org/pages/manuals-1)
+
+## What the studies tell us
+
+| Question | Study and result | What that supports |
+|---|---|---|
+| Does brain activity respond to a rhythm? | Chan and colleagues measured an EEG response during 40 Hz light and sound in a feasibility study. A separate randomized pilot enrolled 15 people with mild probable Alzheimer's dementia and examined feasibility and exploratory outcomes. [Original study](https://pubmed.ncbi.nlm.nih.gov/36454969/) | The brain can respond at the stimulation frequency. An EEG response alone tells us little about whether someone will sleep better, feel calmer or function better afterward. The research system and population matter. |
+| Does bedtime stimulation improve sleep? | Tang and colleagues randomized 30 older adults with insomnia and osteoarthritis pain to active or placebo audiovisual stimulation with a MindPlace Procyon for two weeks. Both groups reported improvement. The groups did not differ significantly on sleep, pain or depression. An exploratory subgroup was too small to settle the question. [Original trial](https://pubmed.ncbi.nlm.nih.gov/33878522/) | Appropriate to discuss early sleep research and its uncertainty. This trial cannot support a claim that the office session treats insomnia. |
+| What about seasonal depression? | Berg and Siever studied 74 participants. The AVE group received slow stimulation first and faster stimulation second. Depressive symptoms decreased more in the active phase. Both authors were affiliated with Mind Alive. [Original study](https://doi.org/10.1080/10874200903107314) | A preliminary positive finding. Fixed treatment order makes it difficult to separate stimulation effects from time and expectation. Do not extend it to all depression or equate AVE with bright-light therapy. |
+| Can we advertise benefits for attention, mood, trauma or dementia? | The studies above did not test the practice's DAVID Premier service for those indications. The practice has a separate research collection for locating other studies. | Before adding a condition claim, identify a relevant controlled study, its endpoints and the device used. A 40 Hz research device, a sound-only track and a DAVID preset need separate evidence. |
+
+## Wording for a service page
+
+During an audiovisual session, you wear an eyeset and headphones. The lights and sounds follow a rhythm. Researchers can measure how brain activity responds to that rhythm during stimulation. Whether that response helps with a particular symptom is a separate question. In one small study of older adults with insomnia and arthritis pain, people reported better sleep in both the active and comparison groups. The researchers could not show that active stimulation worked better. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Research on rhythmic light and sound](https://pubmed.ncbi.nlm.nih.gov/36454969/)
+
+Flashing light can trigger seizures in susceptible people. Before considering a session, the practice asks about past seizures, reactions to flickering light, migraines and head injuries. A history of seizures requires specialized review. A home-use suggestion is inappropriate while that question is open. If ear clips will deliver electrical stimulation, the separate CES screen also applies. AVE consent · [Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf)
+
+Reviewed 12-06-2026. The comparison above covers selected human studies.

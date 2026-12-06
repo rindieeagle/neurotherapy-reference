@@ -1,0 +1,1291 @@
+{
+  "version": "2026-12-06",
+  "rules_revision": "2",
+  "status": "draft for clinical review",
+  "options": [
+    "newmind",
+    "myndlift",
+    "mendi",
+    "heartmath",
+    "ave",
+    "ces",
+    "tpbm",
+    "pulsetto",
+    "inharmony",
+    "qeeg"
+  ],
+  "responses": [
+    "yes",
+    "no",
+    "unsure",
+    "skip"
+  ],
+  "answer_handling": {
+    "yes": "Apply the action for each affected option and use yes_next for the explanation or clinician handoff. A restriction takes priority over other answers.",
+    "no": "Continue to the next applicable question. This answer resolves only the item asked.",
+    "unsure": "Use unsure_next if present. Otherwise offer to clarify the question once. If still uncertain, hold the affected options for clinician review.",
+    "skip": "Respect the choice and offer general information. Hold the affected options without requesting the same information again.",
+    "missing": "Ask the question when it becomes applicable. If the visitor ends the screen with no answer, treat it as unknown and hold the affected options.",
+    "conflicting": "Clarify once. If answers remain inconsistent, keep any definite restriction and hold the affected options. Use the emergency route any time immediate danger is reported."
+  },
+  "action_meanings": {
+    "urgent": "End screening and direct the person to emergency help. In the US, call 911 for immediate danger or a possible medical emergency.",
+    "suppress": "Omit the option for the stated device, model, setting or condition. Explain the specific restriction if asked.",
+    "hold": "Refer to the practice or appropriate treating professional before use. Offer general information about the option.",
+    "discuss": "Explain the relevant limitation. Continue the other applicable questions.",
+    "information_only": "Provide information and an invitation to discuss the option with the practice."
+  },
+  "precedence": [
+    "urgent",
+    "suppress",
+    "hold",
+    "discuss",
+    "information_only"
+  ],
+  "missing_or_unsure": "Hold only options for which the question applies in the current setting, model and phase. An unanswered emergency question does not establish an emergency.",
+  "scope": "Ask only about options of interest. Use the setting, model and phase to select questions. Apply all applicable rules, including both components of a combined session. Results never grant clearance.",
+  "phases": {
+    "menu": "Ask when screening an option of interest. Omitted phase means menu.",
+    "before_use": "Use for a near-term session, recording or start of a home program. Include menu rules and check only new or changed answers from the prior screen."
+  },
+  "setting_by_option": {
+    "newmind": {
+      "office": "listed",
+      "home": "confirm_with_practice"
+    },
+    "myndlift": {
+      "home": "listed"
+    },
+    "heartmath": {
+      "office": "listed",
+      "home": "practice_or_personal_sensor"
+    },
+    "mendi": {
+      "office": "listed",
+      "home": "personal_device"
+    },
+    "ave": {
+      "office": "listed",
+      "home": "requires_clinician_guide"
+    },
+    "ces": {
+      "office": "listed"
+    },
+    "tpbm": {
+      "office": "listed"
+    },
+    "pulsetto": {
+      "home": "device_for_discussion"
+    },
+    "inharmony": {
+      "office": "listed"
+    },
+    "qeeg": {
+      "office": "assessment"
+    }
+  },
+  "setting_source": "Practice setting notes in the device and assessment guide",
+  "model_scope": {
+    "ces": [
+      "premier",
+      "delight_pro"
+    ]
+  },
+  "default_model_by_option": {
+    "ces": "premier"
+  },
+  "interest_topics": {
+    "EEG feedback with a clinician": [
+      "newmind",
+      "myndlift"
+    ],
+    "A focus exercise using a forehead sensor": [
+      "mendi"
+    ],
+    "Seeing a response to breathing practice": [
+      "heartmath"
+    ],
+    "Rhythmic visible light and sound": [
+      "ave"
+    ],
+    "Ear-clip electrical stimulation": [
+      "ces"
+    ],
+    "Near-infrared light from a helmet": [
+      "tpbm"
+    ],
+    "A neck-worn stimulation device": [
+      "pulsetto"
+    ],
+    "Music and vibration through a seat": [
+      "inharmony"
+    ],
+    "Understanding a brain map or assessment cost": [
+      "qeeg"
+    ]
+  },
+  "sources": {
+    "practice": "Intake crosswalk and routing section in this file",
+    "eeg": "client-consent-drafts.md",
+    "premier": "premier_manual_v1r9.pdf",
+    "pulsetto": "https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto",
+    "pulsetto-manual": "pulsetto_fcc.pdf",
+    "tpbm-model": "https://neuronic.com/getting-started/neuradiant-1070",
+    "tpbm-general": "https://neuronic.com/help-center/neuronic-help-center-find-your-answers?cat=about-neuronic",
+    "tpbm-practice": "Screening Checklist.md",
+    "cushion": "https://iaminharmony.com/pages/contraindications",
+    "hrv": "https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers",
+    "stroke": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+    "crisis": "https://988lifeline.org/get-help/",
+    "ces-consent": "Practice consent draft for option ces",
+    "heartmath-consent": "Practice consent draft for option heartmath",
+    "ave-consent": "Practice consent draft for option ave",
+    "inharmony-consent": "Practice consent draft for option inharmony",
+    "tpbm-consent": "Practice consent draft for option tpbm",
+    "mendi-consent": "Practice consent draft for option mendi",
+    "ave-handout": "audio-visual-entrainment.pdf",
+    "delight-pro": "https://mindalive.com/pages/delight-pro-welcome",
+    "mendi-safety": "https://help.mendi.io/hc/en-gb/articles/23412047508252-Is-Mendi-Safe",
+    "newmind-manual": "HOME TRAINING MANUAL Ver 4.1.1.pdf",
+    "myndlift-assessment": "Myndlift Assessment Best Practices.pdf",
+    "qeeg-day-form": "qeeg-assessment-day-screener.docx",
+    "qeeg-preparation": "edit",
+    "eeg-unwanted-effects": "https://pubmed.ncbi.nlm.nih.gov/26008757/",
+    "tpbm-manual": "neuronic_manual.pdf",
+    "tpbm-monitor": "Session Monitoring and Actions.md",
+    "ave-light-study": "https://pubmed.ncbi.nlm.nih.gov/36454969/"
+  },
+  "questions": [
+    {
+      "id": "urgent_now",
+      "question": "Are you having a possible medical emergency now, such as sudden trouble speaking, new one-sided weakness, or an immediate risk of harm to yourself or someone else?",
+      "basis": "Immediate danger takes priority over the menu.",
+      "sources": [
+        "stroke",
+        "crisis"
+      ],
+      "yes": {
+        "urgent": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Stop matching. If in the US, call 911 for immediate danger or a possible medical emergency. For a crisis without immediate danger, the 988 Lifeline is available in the US.",
+      "unsure_next": "If immediate danger is possible, give emergency direction. Otherwise pause matching until the concern is clarified."
+    },
+    {
+      "id": "minor",
+      "question": "Is this inquiry for someone under 18?",
+      "basis": "Pulsetto has not evaluated pediatric use. Omit it from age-based matching under the proposed practice rule. The other services need age, consent, fit or supervision review.",
+      "sources": [
+        "pulsetto",
+        "tpbm-practice",
+        "practice"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ],
+        "hold": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "inharmony",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Omit Pulsetto. For other options, have the practice verify age, consent authority, supervision and equipment fit when relevant."
+    },
+    {
+      "id": "avoidance",
+      "question": "Has a treating professional advised you to avoid this particular activity or device?",
+      "basis": "Ask for each candidate separately.",
+      "sources": [
+        "practice",
+        "mendi-consent"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Hold the specific option. Ask the practice to review the restriction with the treating professional."
+    },
+    {
+      "id": "seizures",
+      "question": "Have you ever had a seizure, including one triggered by flashing light, or been diagnosed with epilepsy?",
+      "basis": "Mind Alive requires specialized supervision for AVE. Premier CES calls for qualified supervision. See the separate Delight Pro CES question. Other methods require evaluation for different reasons.",
+      "sources": [
+        "premier",
+        "ave-consent",
+        "ces-consent",
+        "tpbm-practice",
+        "pulsetto",
+        "cushion",
+        "mendi-consent",
+        "eeg",
+        "delight-pro"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "mendi",
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      },
+      "yes_next": "For AVE, omit unsupervised use and refer to a professional qualified in seizure detection. For CES, check the exact DAVID model. For the other affected options, arrange appropriate clinical review. Explain that the practice qEEG does not diagnose seizures."
+    },
+    {
+      "id": "unexplained_events",
+      "question": "Have you had unexplained blackouts or episodes of lost awareness, or been told an event may have been a nonepileptic seizure?",
+      "basis": "Clarify the event clinically. A PNES history alone does not establish epilepsy.",
+      "sources": [
+        "eeg",
+        "tpbm-practice",
+        "pulsetto",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "tpbm",
+          "pulsetto",
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Ask whether a treating professional has evaluated the episodes. Hold the affected options while the clinician clarifies what happened. Use the emergency route if the event is happening now and may be an emergency."
+    },
+    {
+      "id": "flicker",
+      "question": "Have flashing lights, moving screen images or patterned light ever caused a migraine, visual symptoms or marked discomfort?",
+      "basis": "Check the planned visual feedback and the person’s previous reactions.",
+      "sources": [
+        "ave-consent",
+        "eeg",
+        "tpbm-practice",
+        "ave-light-study"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "newmind",
+          "myndlift",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Ask what triggered the symptoms. Hold AVE for review and have the clinician check the visual feedback for EEG training and light tolerance for the helmet."
+    },
+    {
+      "id": "flicker_sound",
+      "question": "Are you especially sensitive to sound or headphones?",
+      "basis": "The AVE and cushion consents ask about sound tolerance.",
+      "sources": [
+        "ave-consent",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "inharmony"
+        ]
+      },
+      "yes_next": "Ask whether it is the headphones, the sound itself or both. Discuss tolerability with the practice before scheduling."
+    },
+    {
+      "id": "pacer",
+      "question": "Do you have a cardiac pacemaker?",
+      "basis": "The Premier CES warning and Pulsetto implant contraindication differ from HeartMath score interpretation.",
+      "sources": [
+        "premier",
+        "pulsetto",
+        "hrv",
+        "tpbm-practice",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "ces",
+          "pulsetto"
+        ],
+        "hold": [
+          "tpbm",
+          "inharmony"
+        ],
+        "discuss": [
+          "heartmath"
+        ]
+      },
+      "yes_next": "Omit CES and Pulsetto. Check compatibility for the helmet or cushion. For HeartMath, explain that pacing can affect the score and apply any other cardiac or breathing precautions.",
+      "unsure_next": "Ask whether the implanted device is a pacemaker, a defibrillator or something else. Keep affected options on hold while the device is unidentified."
+    },
+    {
+      "id": "electronic_implant",
+      "question": "Do you have an implanted electronic device other than a pacemaker, such as a defibrillator, cochlear implant or implanted stimulator?",
+      "basis": "Confirm type, location and compatibility.",
+      "sources": [
+        "pulsetto",
+        "ces-consent",
+        "tpbm-practice",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ],
+        "hold": [
+          "ces",
+          "tpbm",
+          "inharmony"
+        ]
+      },
+      "yes_next": "Omit Pulsetto. For CES, the helmet or cushion, ask the practice to verify type, location and compatibility. Head metal also has a separate helmet restriction."
+    },
+    {
+      "id": "cranial_hardware",
+      "question": "Do you have metal implanted in your head, including metal in a brain stimulator? If you have an implant and do not know its material, choose Not sure.",
+      "basis": "Model-specific restriction. Do not assume compatibility based on metal type.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Omit the 1070 helmet for confirmed implanted head metal. Ask the practice or manufacturer about uncertain material, dental work or location. Do not infer an exception based on titanium.",
+      "unsure_next": "Say that material and location need to be verified before considering the helmet."
+    },
+    {
+      "id": "neck_metal",
+      "question": "Do you have metal hardware or a stent in or near your neck?",
+      "basis": "Cervical device exclusion.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit Pulsetto. If the location is unclear, defer until the implant and location can be verified."
+    },
+    {
+      "id": "other_stimulator",
+      "question": "Would you use a TENS unit, muscle stimulator or other portable electronic device at the same time as Pulsetto, apart from the phone needed to control its app?",
+      "basis": "The label restricts concurrent equipment and also requires an app. Verify the current instructions for the model before assuming what other equipment is allowed.",
+      "sources": [
+        "pulsetto",
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit concurrent use and check the exact Pulsetto instructions and planned equipment before reconsidering."
+    },
+    {
+      "id": "neck_skin",
+      "question": "Is there a wound, rash, infection, swelling, surgical scar or medication patch where the neck electrodes would sit?",
+      "basis": "Placement restriction.",
+      "sources": [
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit Pulsetto at the affected site. The practice can review the skin issue and current device instructions before use is reconsidered."
+    },
+    {
+      "id": "ear_skin",
+      "question": "Do you have a cut, rash, sore, sunburn or recent scar where the CES ear clips would sit?",
+      "basis": "Premier electrode placement restriction.",
+      "sources": [
+        "premier",
+        "ces-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "ces"
+        ]
+      },
+      "yes_next": "Skip CES when the clips would contact affected skin. Apply the AVE questions separately for light-only AVE."
+    },
+    {
+      "id": "head_wounds",
+      "question": "Do you have an open wound or sore where the cap, scalp sensors or helmet would touch?",
+      "basis": "Manufacturer guidance and practice hold. Confirm location for contact sensors.",
+      "sources": [
+        "tpbm-general",
+        "tpbm-consent",
+        "mendi-consent",
+        "eeg"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Omit the helmet if the head has an open wound. Speak with the clinician about the contact site for EEG sensors or the cap before placement."
+    },
+    {
+      "id": "forehead_skin",
+      "question": "Is the skin where the Mendi band touches your forehead broken, irritated, infected or sunburned?",
+      "basis": "Use only on intact skin at the contact site.",
+      "sources": [
+        "mendi-safety",
+        "mendi-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "mendi"
+        ]
+      },
+      "yes_next": "Skip the Mendi headset while the forehead contact area is affected. Check skin before reconsidering."
+    },
+    {
+      "id": "skin_contact",
+      "question": "Do you have a skin sensitivity or allergy to sensor materials, gels or adhesives?",
+      "basis": "Clarify contact material and planned placement.",
+      "sources": [
+        "eeg",
+        "mendi-consent",
+        "tpbm-consent",
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "qeeg",
+          "mendi",
+          "tpbm",
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Ask the clinician to check the planned contact materials and skin. Collect the specific allergy or reaction privately."
+    },
+    {
+      "id": "sensory_light",
+      "question": "Does red or near-infrared light cause symptoms for you, or is pressure from a headband or helmet difficult to tolerate?",
+      "basis": "Optical and fit questions are separate from a history of seizures triggered by flashing light.",
+      "sources": [
+        "mendi-consent",
+        "tpbm-consent"
+      ],
+      "yes": {
+        "hold": [
+          "mendi",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Ask which exposure or pressure caused symptoms. Review optical sensitivity and fit before trying the device."
+    },
+    {
+      "id": "pregnancy",
+      "question": "Are you pregnant or could you be pregnant?",
+      "basis": "Neuronic sources differ. Hold for resolution. Other manufacturers or practice consents request review. The ERC AVE client handout asks about pregnancy as a precaution.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-general",
+        "ces-consent",
+        "cushion",
+        "pulsetto",
+        "ave-handout"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm",
+          "ces",
+          "inharmony",
+          "pulsetto",
+          "ave"
+        ]
+      },
+      "yes_next": "Hold the affected options. For the 1070, have the practice resolve the manufacturer’s differing guidance. For AVE and CES, apply the practice precautions."
+    },
+    {
+      "id": "photosensitizer",
+      "question": "Have you been told that a medicine, supplement or skin treatment you use increases sensitivity to light?",
+      "basis": "Confirm exact product with the prescriber or pharmacist.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Hold the helmet. The practice can check the particular product with the prescriber or pharmacist and ask the manufacturer about compatibility. Keep medications as prescribed."
+    },
+    {
+      "id": "hyperthyroid",
+      "question": "Have you been diagnosed with an overactive thyroid, or do you have a thyroid condition whose type is unclear?",
+      "basis": "Model FAQ and general guidance differ.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-general"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Hold the helmet while the practice confirms the thyroid diagnosis and current device guidance."
+    },
+    {
+      "id": "brain_bleed",
+      "question": "Have you had bleeding in the brain that is active or recent?",
+      "basis": "The 1070 manufacturer advises against use with active or recent brain bleeding. A bleed of uncertain timing needs clarification. Pulsetto has not evaluated a history of brain bleeding.",
+      "sources": [
+        "tpbm-model",
+        "pulsetto"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit the 1070 with active or recent bleeding. Hold Pulsetto for medical review. A remote or undated brain bleed requires separate review before any use.",
+      "unsure_next": "Keep the 1070 and Pulsetto on hold until the treating clinician confirms whether a bleed occurred and when."
+    },
+    {
+      "id": "cancer",
+      "question": "Do you have active cancer or a brain tumor?",
+      "basis": "Neuronic restriction. Pulsetto has not established safety in cancer. Any brain tumor also needs CES review.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-consent",
+        "pulsetto",
+        "ces-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit the 1070 with active cancer or a brain tumor. Hold Pulsetto for medical review. Apply the specific CES rule if there is a brain tumor."
+    },
+    {
+      "id": "brain_tumor",
+      "question": "Have you ever been diagnosed with a brain tumor?",
+      "basis": "Both DAVID manuals address brain tumors for CES. Pulsetto has not evaluated people with this history. Neuronic advises against use with a known brain tumor.",
+      "sources": [
+        "pulsetto",
+        "ces-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "ces",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Check the exact DAVID model for CES. Hold Pulsetto for medical review. Omit the helmet for a current tumor and hold it for review if the tumor was treated in the past or its status is unclear.",
+      "unsure_next": "Hold the affected options until the tumor history is clarified."
+    },
+    {
+      "id": "metastasis",
+      "question": "Do you currently have cancer that has spread to another part of your body?",
+      "basis": "inHarmony asks for medical consultation.",
+      "sources": [
+        "cushion",
+        "tpbm-model",
+        "pulsetto"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "inharmony",
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Omit the 1070. Have the practice review the cushion and Pulsetto with the treating clinician."
+    },
+    {
+      "id": "cancer_remission",
+      "question": "Have you been treated for cancer that is now in remission?",
+      "basis": "Pulsetto has not evaluated cancer in remission. General Neuronic guidance asks for review of prior cancer.",
+      "sources": [
+        "pulsetto",
+        "tpbm-general"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Review the cancer history with the treating professional before Pulsetto or the helmet. A remission report leaves device suitability open."
+    },
+    {
+      "id": "neck_history",
+      "question": "Have you had vagus nerve surgery in the neck, significant neck injury or an unusual neck anatomy?",
+      "basis": "Pulsetto safety and efficacy not established.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Hold Pulsetto while the clinician confirms the procedure, injury or anatomical concern."
+    },
+    {
+      "id": "head_injury",
+      "question": "Have you had a head or brain injury, brain surgery, stroke or new neurological symptoms?",
+      "basis": "Clinician clarifies timing, symptoms and underlying condition. Acute symptoms use the emergency route.",
+      "sources": [
+        "premier",
+        "eeg",
+        "tpbm-practice",
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "ces",
+          "newmind",
+          "myndlift",
+          "tpbm",
+          "pulsetto",
+          "qeeg"
+        ]
+      },
+      "yes_next": "Ask whether it is recent or ongoing and whether it has been medically evaluated. Hold the affected options for review and use emergency direction for acute warning signs."
+    },
+    {
+      "id": "neurological",
+      "question": "Do you have a significant neurological condition other than those already mentioned?",
+      "basis": "Further clinical review for these methods.",
+      "sources": [
+        "mendi-consent",
+        "tpbm-consent",
+        "inharmony-consent",
+        "ave-consent",
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "mendi",
+          "tpbm",
+          "inharmony",
+          "ave",
+          "ces"
+        ]
+      },
+      "yes_next": "Ask the practice whether it needs information from the treating clinician before the selected session."
+    },
+    {
+      "id": "heart_lung",
+      "question": "Do you have significant heart or lung disease, or a history of heart attack or heart failure?",
+      "basis": "Review breathing tolerance, stimulation safety and cushion suitability.",
+      "sources": [
+        "pulsetto",
+        "heartmath-consent",
+        "inharmony-consent",
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "heartmath",
+          "inharmony",
+          "ces"
+        ]
+      },
+      "yes_next": "Review the condition with the treating clinician. Discuss whether paced breathing is appropriate and separately check vibration and electrical-stimulation precautions."
+    },
+    {
+      "id": "bp_rhythm",
+      "question": "Have you been told you have an irregular heartbeat, an unusually slow or fast heart rate, an abnormal ECG or long QT?",
+      "basis": "Pulsetto lists these cardiovascular findings. HeartMath specifically discusses irregular rhythms and the coherence score.",
+      "sources": [
+        "pulsetto",
+        "hrv",
+        "heartmath-consent"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ],
+        "discuss": [
+          "heartmath"
+        ]
+      },
+      "yes_next": "Hold Pulsetto for review. For HeartMath, explain that an irregular rhythm can make the score unreliable. Follow any separate heart disease or breathing precautions."
+    },
+    {
+      "id": "faint",
+      "question": "Have you fainted, become dizzy with breathing exercises, or had marked lightheadedness when standing?",
+      "basis": "Clarify fainting and breathing tolerance.",
+      "sources": [
+        "heartmath-consent",
+        "pulsetto",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "heartmath",
+          "pulsetto",
+          "ave"
+        ]
+      },
+      "yes_next": "Hold the affected activities until the clinician can clarify what triggers the faintness or fainting. Apply emergency direction when indicated."
+    },
+    {
+      "id": "interoception",
+      "question": "Does paying close attention to your breath or body bring on distress?",
+      "basis": "Discuss comfort and alternatives to paced breathing.",
+      "sources": [
+        "heartmath-consent"
+      ],
+      "yes": {
+        "hold": [
+          "heartmath"
+        ]
+      },
+      "yes_next": "Pause if breath focus is causing distress. The practice can discuss a comfortable alternative without requiring a breathing exercise."
+    },
+    {
+      "id": "mood_sleep",
+      "question": "Have you had a recent major change in mood or sleep, or a history of mania or psychosis?",
+      "basis": "Clinical review. Current danger takes precedence.",
+      "sources": [
+        "eeg",
+        "ave-consent",
+        "inharmony-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "ave",
+          "inharmony",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Hold the affected training and stimulation while the clinician reviews timing, severity and treatment. If there is immediate danger, use the emergency route."
+    },
+    {
+      "id": "psychiatric",
+      "question": "Do you have another mental health condition or a medication, substance use or alcohol concern for the clinician to review before a light-and-sound session?",
+      "basis": "DAVID manual calls for qualified supervision in these circumstances. Avoid use during intoxication.",
+      "sources": [
+        "premier",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave"
+        ]
+      },
+      "yes_next": "Arrange review and supervision with the practice before AVE. If the person is intoxicated today, skip the session."
+    },
+    {
+      "id": "clot",
+      "question": "Do you have a blood clot, deep vein thrombosis or active bleeding?",
+      "basis": "Manufacturer lists medical review for vibration. Clarify bleeding location and urgency.",
+      "sources": [
+        "cushion"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      },
+      "yes_next": "Hold cushion use for medical evaluation. Address acute symptoms or immediate danger before continuing the screen."
+    },
+    {
+      "id": "inflammation",
+      "question": "Do you have an acute inflammatory condition or diagnosed low muscle tone?",
+      "basis": "Manufacturer caution.",
+      "sources": [
+        "cushion"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      },
+      "yes_next": "Ask the clinician to review the current inflammation or low muscle tone and whether vibration or the seating position is appropriate."
+    },
+    {
+      "id": "surgery_balance",
+      "question": "Have you recently had surgery or a significant injury, or is it difficult to sit securely on a vibrating surface?",
+      "basis": "Cushion position, stability and recovery need review.",
+      "sources": [
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      },
+      "yes_next": "Hold cushion use while the clinician checks recovery restrictions and safe seating."
+    },
+    {
+      "id": "vibration",
+      "question": "Does vibration cause marked discomfort, or is sitting on a vibrating surface painful?",
+      "basis": "A sensory preference can rule an option out for the visitor.",
+      "sources": [
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      },
+      "yes_next": "Discuss tolerance before a cushion session. Offer general information about options that do not use vibration."
+    },
+    {
+      "id": "ces_tolerance",
+      "question": "Have you had vertigo or an unusual reaction to electrical stimulation?",
+      "basis": "ERC CES precautions.",
+      "sources": [
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ces"
+        ]
+      },
+      "yes_next": "Tell the clinician about the prior response. Pause if symptoms occur and review before repeating CES."
+    },
+    {
+      "id": "tpbm_extra",
+      "question": "Do you use a wearable medical device, take blood thinners, have a bleeding disorder, or have ongoing neurological treatment that the clinician should know about?",
+      "basis": "Practice precautions. Confirm device and medication individually.",
+      "sources": [
+        "tpbm-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Ask the practice to review the specific device, treatment or bleeding concern privately before using the helmet."
+    },
+    {
+      "id": "cardiac_implant_hrv",
+      "question": "Do you have an implanted cardiac device other than a pacemaker?",
+      "basis": "HeartMath consent asks about other cardiac implants. The type and its effect on the pulse need review.",
+      "sources": [
+        "heartmath-consent",
+        "hrv"
+      ],
+      "yes": {
+        "discuss": [
+          "heartmath"
+        ]
+      },
+      "yes_next": "Ask the clinician how the device affects pulse readings. Apply any separate heart or breathing precautions."
+    },
+    {
+      "id": "delight_ces_restriction",
+      "question": "Have you been diagnosed with epilepsy or a brain tumor, or have you had a recent stroke?",
+      "basis": "The Delight Pro manual gives a do-not-use instruction for CES in these circumstances.",
+      "sources": [
+        "delight-pro"
+      ],
+      "yes": {
+        "suppress": [
+          "ces"
+        ]
+      },
+      "yes_next": "Leave out Delight Pro CES. If stroke timing or the diagnosis is uncertain, keep CES on hold for model-specific review.",
+      "models": [
+        "delight_pro"
+      ]
+    },
+    {
+      "id": "ave_distress",
+      "question": "Have flashing light, rhythmic sound or deep relaxation caused panic, disorientation or distressing memories for you?",
+      "basis": "ERC AVE consent and manufacturer precautions ask about tolerance. Discuss the reaction without collecting trauma details.",
+      "sources": [
+        "ave-consent",
+        "premier"
+      ],
+      "yes": {
+        "hold": [
+          "ave"
+        ]
+      },
+      "yes_next": "Ask which part of the experience was difficult. Let the practice discuss whether to omit that exposure and whether a different approach would be more comfortable."
+    },
+    {
+      "id": "ave_impairment",
+      "question": "Are you intoxicated or too impaired to participate today?",
+      "basis": "AVE consent excludes participation while intoxicated. Training and recording also require a usable baseline and ability to follow instructions.",
+      "sources": [
+        "ave-consent",
+        "eeg",
+        "qeeg-day-form",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "suppress": [
+          "ave"
+        ],
+        "hold": [
+          "newmind",
+          "myndlift",
+          "qeeg",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Skip AVE today. Defer the other affected sessions and contact the practice about rescheduling. Address immediate danger first.",
+      "phase": "before_use"
+    },
+    {
+      "id": "training_reaction",
+      "question": "Have you had a concerning reaction during or after the type of training you are asking about, such as headaches, dizziness, unusual fatigue, agitation or worse sleep?",
+      "basis": "Practice consents and session monitoring ask about unwanted effects that can occur during or after training.",
+      "sources": [
+        "eeg",
+        "eeg-unwanted-effects",
+        "mendi-consent",
+        "heartmath-consent",
+        "ave-consent",
+        "ces-consent",
+        "tpbm-monitor",
+        "pulsetto-manual",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony"
+        ]
+      },
+      "yes_next": "Pause the affected activity if it is in progress. Contact the practice or the appropriate treating professional before repeating it. Report what changed and when through the clinical contact route."
+    },
+    {
+      "id": "home_setup",
+      "question": "Would you have trouble setting up the assigned EEG sensors and checking contact at home, or would you need someone to help?",
+      "basis": "Home EEG training depends on usable sensor contact and a reliable setup.",
+      "sources": [
+        "eeg",
+        "newmind-manual",
+        "myndlift-assessment"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift"
+        ]
+      },
+      "yes_next": "Arrange setup help or supervised practice before independent home training. Pause a session if contact cannot be restored using the assigned instructions.",
+      "settings": [
+        "home"
+      ]
+    },
+    {
+      "id": "home_monitoring",
+      "question": "Would you need someone to watch the session live, or have trouble pausing it and reaching your clinician if you felt unwell?",
+      "basis": "The practice home EEG drafts describe remote review and scheduled follow-up. They do not provide continuous live observation.",
+      "sources": [
+        "eeg"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift"
+        ]
+      },
+      "yes_next": "Review supervision and follow-up with the practice before starting at home. A home platform is not an emergency monitoring service.",
+      "settings": [
+        "home"
+      ]
+    },
+    {
+      "id": "qeeg_diagnostic_goal",
+      "question": "Are you looking for an EEG to diagnose or rule out seizures, a brain injury or another medical condition?",
+      "basis": "The practice qEEG consent describes a passive planning assessment and excludes deliberate seizure provocation.",
+      "sources": [
+        "eeg",
+        "qeeg-preparation"
+      ],
+      "yes": {
+        "hold": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Explain the scope of the practice qEEG and refer the diagnostic question to the appropriate medical professional. Let the practice review any separate treatment-planning goal."
+    },
+    {
+      "id": "qeeg_position",
+      "question": "Would keeping still or keeping your eyes open or closed during recording be difficult or distressing?",
+      "basis": "The cap recording includes eyes-open and eyes-closed conditions. Accommodation and recording quality need review.",
+      "sources": [
+        "eeg",
+        "qeeg-preparation"
+      ],
+      "yes": {
+        "hold": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Ask the practice about accommodations before recording. The person can request a pause or stop."
+    },
+    {
+      "id": "qeeg_sleep",
+      "question": "Was your sleep very different from usual last night, or are you unusually drowsy today?",
+      "basis": "Day-of form documents sleep and alertness as recording conditions.",
+      "sources": [
+        "qeeg-day-form"
+      ],
+      "yes": {
+        "discuss": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Tell the recording clinician. They decide whether to record, document the change or reschedule.",
+      "phase": "before_use"
+    },
+    {
+      "id": "qeeg_substances",
+      "question": "Have you had caffeine, nicotine, alcohol, cannabis or another substance within the time windows on your preparation form?",
+      "basis": "The day-of screener asks about caffeine and nicotine today, alcohol in the past 48 hours and cannabis or other substances in the past 72 hours.",
+      "sources": [
+        "qeeg-day-form"
+      ],
+      "yes": {
+        "discuss": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Record type, amount and timing on the private day-of form. The clinician decides whether and how to record.",
+      "phase": "before_use"
+    },
+    {
+      "id": "eeg_med_change",
+      "question": "Have any medicines or supplements changed recently, or did you miss or take an extra dose?",
+      "basis": "The day-of recording screener and neurofeedback consents ask about medication changes that may affect recording or training.",
+      "sources": [
+        "qeeg-day-form",
+        "eeg"
+      ],
+      "yes": {
+        "discuss": [
+          "qeeg"
+        ],
+        "hold": [
+          "newmind",
+          "myndlift"
+        ]
+      },
+      "yes_next": "Review timing and effects privately with the clinician. For qEEG the clinician decides whether to note the change or reschedule. Review the home training plan before the next session. Follow the prescriber’s instructions.",
+      "phase": "before_use"
+    },
+    {
+      "id": "qeeg_day_health",
+      "question": "Are you ill, in unusual pain or distress, dizzy, or recovering from a recent procedure or other change that could affect how you feel today?",
+      "basis": "The day-of form records symptoms and recent events that affect tolerability or interpretation.",
+      "sources": [
+        "qeeg-day-form"
+      ],
+      "yes": {
+        "discuss": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Report the change to the recording clinician before cap placement. Apply emergency and neurological rules separately.",
+      "phase": "before_use"
+    },
+    {
+      "id": "qeeg_scalp_prep",
+      "question": "Have you used hair products or recently dyed or chemically treated your hair, or do you have scalp irritation or stitches?",
+      "basis": "The day-of form checks preparation and scalp integrity for electrode contact.",
+      "sources": [
+        "qeeg-day-form",
+        "eeg"
+      ],
+      "yes": {
+        "discuss": [
+          "qeeg"
+        ]
+      },
+      "yes_next": "Tell the clinician before placing sensors. They check skin and signal quality. Open wounds or sores follow the separate contact-site rule.",
+      "phase": "before_use"
+    },
+    {
+      "id": "helmet_scalp",
+      "question": "Is there infection, significant irritation or a healing surgical site where the helmet would sit?",
+      "basis": "The Neuradiant practice screen checks skin under the helmet. Open wounds use a separate restriction.",
+      "sources": [
+        "tpbm-practice",
+        "tpbm-consent"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Defer the session until the practice checks the scalp and decides whether medical review is needed."
+    },
+    {
+      "id": "helmet_equipment",
+      "question": "Is the helmet or its power equipment damaged, wet or unusually hot, or does the helmet fit poorly or cause pressure pain?",
+      "basis": "The 1070 manual and practice screen require an equipment and fit check before exposure.",
+      "sources": [
+        "tpbm-manual",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Skip this exposure. Have staff check the equipment and fit before any further use.",
+      "phase": "before_use"
+    },
+    {
+      "id": "helmet_concurrent",
+      "question": "Are you also using another light treatment or brain stimulation, or have you had trouble tolerating one?",
+      "basis": "The tPBM practice checklist asks about other exposures and prior reactions.",
+      "sources": [
+        "tpbm-practice",
+        "tpbm-monitor"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      },
+      "yes_next": "Review the other exposures, timing and reactions with the practice before scheduling or combining sessions."
+    },
+    {
+      "id": "pulsetto_use_context",
+      "question": "Would you use the neckband while driving, operating equipment, in or just out of water, or with wet skin?",
+      "basis": "Pulsetto instructions prohibit use in these circumstances.",
+      "sources": [
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Leave out Pulsetto for that situation. The owner’s current instructions cover other prohibited environments and damaged equipment.",
+      "phase": "before_use"
+    },
+    {
+      "id": "pulsetto_gel",
+      "question": "Have you previously had a reaction to the gel or to a neck electrode?",
+      "basis": "The manual identifies skin irritation and a need to stop for excessive irritation.",
+      "sources": [
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Check the gel ingredients and reaction with the practice or treating professional before applying the device again."
+    },
+    {
+      "id": "aneurysm_or_prior_bleed",
+      "question": "Have you had a brain aneurysm or a prior brain bleed?",
+      "basis": "Pulsetto lists aneurysm and bleeding history among populations not evaluated. A prior brain bleed needs 1070 review. A known aneurysm also requires clinical review before helmet exposure.",
+      "sources": [
+        "pulsetto",
+        "tpbm-practice",
+        "tpbm-general"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Review the history with the treating clinician. Omit the helmet if a bleed is active or recent. If timing is uncertain, defer exposure until the history is verified."
+    },
+    {
+      "id": "uncontrolled_bp",
+      "question": "Have you been told that your blood pressure is too high or too low and is not adequately controlled?",
+      "basis": "Pulsetto lists uncontrolled high or low blood pressure among situations not evaluated.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Hold Pulsetto and refer to the treating clinician. Assess low blood pressure or lightheadedness for AVE separately."
+    },
+    {
+      "id": "ave_low_pressure",
+      "question": "Do you have low blood pressure or a marked drop in blood pressure when you stand?",
+      "basis": "The Premier manual and practice consent discuss postural blood pressure and faintness.",
+      "sources": [
+        "premier",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave"
+        ]
+      },
+      "yes_next": "Discuss the symptoms and history with the clinician before AVE."
+    }
+  ]
+}

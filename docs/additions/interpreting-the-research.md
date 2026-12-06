@@ -1,0 +1,25 @@
+# Matching an evidence claim to the service
+
+## EEG neurofeedback for attention and PTSD
+
+For ADHD, a meta-analysis found little overall improvement in core symptoms when ratings came from people likely unaware of group assignment. A smaller effect appeared in studies using established protocols. This supports a specific conversation about the protocol, the person's goal and how progress would be measured. It offers little support for promising that any home EEG system will improve ADHD symptoms. [Westwood and colleagues](https://pubmed.ncbi.nlm.nih.gov/39661381/)
+
+The comparison group changes how we interpret PTSD research. Van der Kolk and colleagues randomized 52 adults with chronic PTSD to neurofeedback or a waitlist. Of those assessed after treatment, 6 of 22 in the training group and 15 of 22 in the waitlist group still met PTSD criteria. A waitlist cannot control for the time, attention and expectations involved in training. In a separate sham-controlled study of 36 participants, symptoms improved over time, but symptom change did not differ significantly between groups. Both findings matter when describing the evidence to a prospective client. [Waitlist trial](https://pubmed.ncbi.nlm.nih.gov/27992435/) · [Sham-controlled trial](https://pubmed.ncbi.nlm.nih.gov/33395981/)
+
+A randomized study of 30 healthy students documented temporary unwanted effects during different forms of EEG feedback. That supports asking directly about adverse experiences and delayed changes. A small student study cannot supply an individual risk estimate for a client using NewMind or Myndlift. [Rogel and colleagues](https://pubmed.ncbi.nlm.nih.gov/26008757/)
+
+## Breathing practice, Mendi and what a sensor measures
+
+In a sham-controlled study of healthy adults, HRV biofeedback improved some self-reported mood measures relative to sham. The researchers did not find corresponding changes in autonomic responses at rest, during a challenge or during recovery. That distinction matters when someone asks whether a good HeartMath score proves their nervous system has recovered. A score during breathing practice cannot answer that question. [Minjoz and colleagues](https://pubmed.ncbi.nlm.nih.gov/41905438/) · [HeartMath score interpretation](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
+
+Mendi has device-specific measurement research. Researchers tested whether the forehead sensor could distinguish working-memory demands. That helps answer “Does it measure a response?” A treatment study would also need to show that practicing with it improves a meaningful outcome compared with a suitable alternative. [Mendi validation](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
+
+## Light, electrical stimulation and vibration
+
+| Visitor's question | Relevant evidence | Limit to retain in an answer |
+|---|---|---|
+| Will flashing light improve my sleep? | An audiovisual pilot in 30 older adults with insomnia and osteoarthritis pain found improvement in both active and comparison groups. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) | The trial used a MindPlace Procyon. It did not demonstrate better sleep from an office DAVID session. |
+| Will a 1070 nm helmet improve my memory? | A sham comparison in eight healthy adults found differences on selected cognitive tasks. A separate dementia study used different helmet hardware. [Healthy-adult study](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Dementia study](https://pubmed.ncbi.nlm.nih.gov/34221541/) | Match the model, population and outcome. Wavelength alone does not make two treatments equivalent. |
+| Can CES treat anxiety or depression? | An Alpha-Stim anxiety trial found a benefit over sham. A larger Alpha-Stim trial in major depression found no advantage over sham. [Anxiety trial](https://pubmed.ncbi.nlm.nih.gov/24856571/) · [Depression trial](https://pubmed.ncbi.nlm.nih.gov/36724796/) | Different conditions can have different results even with the same device family. Neither result establishes an indication for the DAVID Premier. |
+| Does Pulsetto treat insomnia? | A conference abstract described improvements over time in healthy adults assigned to stimulation on one or both sides of the neck. [Study abstract](https://doi.org/10.1192/j.eurpsy.2026.11663) | Both groups received stimulation. The comparison cannot distinguish a treatment effect from expectation or change over time. |
+| Will a vibration cushion help my pain? | Only two people in an inHarmony preliminary report used the Meditation Cushion. Controlled fibromyalgia research used a vibrating mattress over a different exposure period. [inHarmony report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Mattress study](https://pubmed.ncbi.nlm.nih.gov/31200775/) | Explain what the cushion feels like. Neither source establishes that a brief office session treats chronic pain. |

@@ -1,6 +1,27 @@
 # Neurotherapy reference
 
-[Read the complete AI knowledge base](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/neurotherapy-reference.txt).
+Public device guides, evidence, screening questions, and images from Encouraging Results Counseling.
+
+[Open the complete reference as one text file](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/neurotherapy-reference.txt). Use that link when sharing the knowledge base with an AI.
+
+## Browse by topic
+
+- [Devices and qEEG assessment](docs/options.md)
+- [Screening and intake questions](docs/screening.md)
+- [Structured screening rules](docs/screening.json)
+- [Evidence on photic stimulation](docs/photic-stimulation.md)
+- [Questions before reaching out](docs/public-questions.md)
+- [Standard images for posts and explainers](docs/image-guide.md)
+- [Instructions for AI tools working in this repository](AGENTS.md)
+
+## More guides
+
+- [Home training questions for a first consultation](docs/additions/Home%20training%20questions%20for%20a%20first%20consultation.gdoc.md)
+- [Device screening and what to do with the answers](docs/additions/device-screening-guide.md)
+- [Questions that change the menu discussion](docs/additions/device-selection-examples.md)
+- [Matching an evidence claim to the service](docs/additions/interpreting-the-research.md)
+- [What happens during a session and what to report afterward](docs/additions/sessions-and-follow-up.md)
+- [Understanding a qEEG recording and report](docs/additions/understanding-a-brain-map.md)
 
 ## Standard images for neurotherapy posts and explainers
 

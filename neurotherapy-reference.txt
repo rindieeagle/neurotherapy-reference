@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: e6e0d1e47aa4
+Content revision: d82c86d0ab90
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -22,7 +22,7 @@ Use the device photo when the reader needs to recognize the equipment. Use the p
 | Neuradiant 1070 | [Neuradiant 1070 helmet](https://neurotherapy.here/devices/neuradiant.webp) | [Targeted stimulation menu art](https://neurotherapy.here/art/stimulation.webp) | Use the helmet photo when the model matters. Use general illustration for an overview of near-infrared light and label the method in the caption. |
 | Pulsetto | [Pulsetto neckband, app and gel](https://neurotherapy.here/devices/pulsetto.webp) | [Golden line at the neck](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/golden-nerve-quiet-current.png) | Use the neck illustration as decorative art. Its line is illustrative. For placement instructions, use the exact model's manufacturer material. |
 | inHarmony | [inHarmony Meditation Cushion](https://neurotherapy.here/devices/inharmony.webp) | [Seated sensory session](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/sensory-modulation-meditation-cushion.png) | The cushion photo identifies the product. The seated illustration works for a post about music and vibration. |
-| qEEG and brain mapping | Equipment photo still needed for the public collection | [Golden brain illustration](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/02-golden-brain.png) | Use the illustration for a general brain-map explainer. For an equipment post, use a practice photo of the actual cap and recording setup when available. A post explaining how to read a map needs an approved fictional or demo example with a legend. |
+| qEEG and brain mapping | Equipment photo still needed for the public collection | [Fictional map with a legend](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/qeeg-color-map-example.png) · [Golden brain illustration](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/02-golden-brain.png) | Use the fictional map to show how a legend works and label it as fictional. Use a practice photo of the actual cap and recording setup for equipment posts when one is available. |
 
 For a general service post, use the [Brain Spa overview artwork](https://neurotherapy.here/art/lounge.webp). For a comparison post, use [Choosing an option](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/08-choosing-options-guiding-hand.png). For a study or evidence post, use [Research open book](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/09-research-open-book.png). The full gallery includes the alternate covers and earlier designs for reference.
 
@@ -221,6 +221,8 @@ You sit or recline on the cushion while listening to music. The cushion lets you
 
 ### What happens if I want to learn more?
 
+For the appointment request form, home training details and what to ask about fees, see booking and what the practice offers.
+
 You can ask about a particular device or describe what you hope to work on. The practice can explain what a session involves, what it costs and which health questions need review first. Use the practice contact route for individual questions about medical history, medications or symptoms. [Contact the practice](https://neurotherapy.here/)
 
 # Intake crosswalk for a future menu quiz
@@ -356,6 +358,22 @@ These are examples for writers and quiz designers. The screening questions and p
 
 **“My map showed an unusual value. Which menu item fixes it?”** Ask what measure differed, under what recording condition, and whether the finding was present in clean EEG. Discuss symptoms, history and everyday function with the clinician. A higher or lower value alone cannot select a device, set a frequency or establish a medical diagnosis. [Technical guidance](https://iqcb.org/wp-content/uploads/QEEG-Minimum-Guidelines-ECNS.pdf)
 
+# Research by goal
+
+Use this guide when someone asks about a symptom or goal before they know the name of a device. These are selected studies from the practice’s evidence collection. Match the study equipment and protocol to the service being discussed. The examples are factual descriptions of the research.
+
+| Goal or question | What the research describes | Wording for an FAQ or post |
+|---|---|---|
+| Attention or ADHD | A neurofeedback meta-analysis found little overall benefit on ADHD ratings by observers likely unaware of which treatment people received. A subgroup using established protocols showed a small effect. A retrospective Myndlift study reported changes on some attention and symptom measures before and after training, without a comparison group. The Mendi study tested whether the sensor could distinguish different working-memory demands. [ADHD review](https://pubmed.ncbi.nlm.nih.gov/39661381/) · [Myndlift study](https://formative.jmir.org/2022/7/e35636) · [Mendi measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469) | “EEG neurofeedback has been studied for attention. Results depend on the training protocol and how improvement is measured. Mendi uses a different type of sensor, and its measurement study tested the signal it picks up.” |
+| Sleep or winding down | In a small randomized study of older adults with insomnia and arthritis pain, both the active and comparison groups reported improvement. Active audiovisual stimulation showed no significant advantage. The study used a MindPlace Procyon. A Pulsetto conference abstract compared two active groups, which leaves any added benefit for sleep unclear. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Pulsetto abstract](https://doi.org/10.1192/j.eurpsy.2026.11663) | “Some people ask about a light-and-sound session as part of winding down. In a small sleep study, researchers couldn’t show that active stimulation worked better than the comparison. That study used a different device from the office DAVID.” |
+| Stress or anxiety | In a trial in musicians, slow breathing helped control physical arousal before a performance. The researchers did not find added benefit from biofeedback in that single session. A separate CES anxiety trial used an Alpha-Stim device. Its results do not establish the effect of a DAVID CES session. [Breathing study](https://pubmed.ncbi.nlm.nih.gov/23056361/) · [Alpha-Stim anxiety study](https://pubmed.ncbi.nlm.nih.gov/24856571/) | “HeartMath lets you see how the timing between heartbeats changes while you practice comfortable breathing. The coherence score describes the feedback during practice and cannot diagnose anxiety.” |
+| Trauma symptoms or PTSD | One randomized EEG neurofeedback trial found greater symptom improvement than a waitlist in adults with chronic PTSD. A separate small sham-controlled EEG trial found improvement over time, with no statistically significant group difference in symptom change. [Waitlist trial](https://pubmed.ncbi.nlm.nih.gov/27992435/) · [Sham trial](https://pubmed.ncbi.nlm.nih.gov/33395981/) | “EEG neurofeedback has been studied for PTSD. The findings differ depending on the comparison. A conversation about adding it to care should start with what the person wants to change.” |
+| Low mood or seasonal symptoms | Preliminary seasonal-symptom AVE research used a fixed order of exposure. A multicenter trial of Alpha-Stim AID for major depression found no advantage over sham, and a separate low-dose transcranial light study also found no group difference on depression scales. [Seasonal symptoms study](https://doi.org/10.1080/10874200903107314) · [Alpha-Stim depression trial](https://pubmed.ncbi.nlm.nih.gov/36724796/) · [Transcranial light trial](https://pubmed.ncbi.nlm.nih.gov/35950904/) | “Seasonal symptoms and major depression have been studied using different methods. The available results do not establish what a session with this practice’s device would do for low mood.” |
+| Memory or brain fog | The Neuradiant 1070 evidence file includes a small sham comparison of cognition in healthy adults. A separate dementia study used different helmet hardware. The cognitive tasks in these studies differ from someone’s experience of brain fog in daily life. [Healthy-adult pilot](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Dementia study](https://pubmed.ncbi.nlm.nih.gov/34221541/) | “Researchers are studying near-infrared helmets and cognition. Early findings on particular tasks don’t tell us whether this helmet will improve someone’s memory or everyday brain fog.” |
+| Pain or sensory comfort | The inHarmony preliminary project pooled several products and included two cushion users. A separate fibromyalgia trial used a vibrating mattress. Its results cannot establish what a short session with the inHarmony Meditation Cushion does for pain. [inHarmony report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Mattress study](https://pubmed.ncbi.nlm.nih.gov/31200775/) | “During a cushion session, you hear music and feel some of its lower notes as vibration. You can tell the clinician how it feels and ask to pause or stop.” |
+
+Treat “What could I ask about?” as a separate question from “What has been shown to improve this symptom?” A person’s goal starts the conversation. Health and device screening still apply before choosing a session.
+
 # Matching an evidence claim to the service
 
 ## EEG neurofeedback for attention and PTSD
@@ -381,6 +399,22 @@ Mendi has device-specific measurement research. Researchers tested whether the f
 | Can CES treat anxiety or depression? | An Alpha-Stim anxiety trial found a benefit over sham. A larger Alpha-Stim trial in major depression found no advantage over sham. [Anxiety trial](https://pubmed.ncbi.nlm.nih.gov/24856571/) · [Depression trial](https://pubmed.ncbi.nlm.nih.gov/36724796/) | Different conditions can have different results even with the same device family. Neither result establishes an indication for the DAVID Premier. |
 | Does Pulsetto treat insomnia? | A conference abstract described improvements over time in healthy adults assigned to stimulation on one or both sides of the neck. [Study abstract](https://doi.org/10.1192/j.eurpsy.2026.11663) | Both groups received stimulation. The comparison cannot distinguish a treatment effect from expectation or change over time. |
 | Will a vibration cushion help my pain? | Only two people in an inHarmony preliminary report used the Meditation Cushion. Controlled fibromyalgia research used a vibrating mattress over a different exposure period. [inHarmony report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Mattress study](https://pubmed.ncbi.nlm.nih.gov/31200775/) | Explain what the cushion feels like. Neither source establishes that a brief office session treats chronic pain. |
+
+# Booking and what the practice offers
+
+The Brain Spa is the neurotherapy menu for Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative. The Otsego office is at 9201 Quaday Ave NE, Suite 205, Otsego, MN 55330. Use the appointment request form and ask for Rindie Eagle in Otsego. Tell the practice what you’d like help with or which service you’re asking about. [Request a visit](https://parasolwellness.com/appointment-request/) · [Practice profile](https://parasolwellness.com/staff/rindie-eagle-lpcc/)
+
+| Question | What the practice site says |
+|---|---|
+| How does a first visit work? | The practice discusses what you want to change, what you’ve tried, which options may be worth exploring, and what it costs before you decide. [First visit information](https://www.neurotherapy.here/#visit) |
+| Can I explore before contacting you? | The website has a five-question quiz that points to session descriptions based on what interests you. It collects preferences on the page and does not assess your health. Health history is discussed with the practice before choosing a session. [Interest quiz](https://www.neurotherapy.here/#quiz) |
+| How does in-office EEG training work? | The Brain Spa menu lists NewMind for office sessions. It describes training sessions of about 20 to 40 minutes, usually once or twice a week. The practice discusses what schedule makes sense for each person. [Brain training menu](https://www.neurotherapy.here/menu/brain-training) |
+| Which home EEG option is described? | The public site lists Myndlift. It describes 15- to 30-minute home sessions up to three times a week and a weekly 15-minute video check-in in the home package. The site says the headset is purchased separately. Confirm current costs and terms with the practice. [Before you book](https://www.neurotherapy.here/#visit) |
+| Can I try a device before buying it? | The menu says you can try Mendi in the office before considering a home device. If you are considering Pulsetto, the practice invites you to ask questions before purchasing it. [Brain training](https://www.neurotherapy.here/menu/brain-training) · [Targeted stimulation](https://www.neurotherapy.here/menu/targeted-stimulation) |
+| How is it billed? | Standalone Brain Spa services are self-pay. Ask for the session fee or package total before scheduling. The practice discusses psychotherapy charges separately. [Before you book](https://www.neurotherapy.here/#visit) |
+| What does a qEEG fee include? | Ask whether the quote includes a recording, written report, results visit and any repeat recording. The public materials reviewed do not list a current qEEG price or define one package for every client. [Request a visit](https://parasolwellness.com/appointment-request/) |
+
+These are the practice’s published descriptions. Confirm current fees and appointment availability through the request form. If someone asks about a NewMind home loan, age limits, or special supervision, refer the question to the practice.
 
 # What happens during a session and what to report afterward
 
@@ -416,6 +450,8 @@ An EEG is a recording of changes in electrical potential over time. Electrodes o
 | A source estimate such as LORETA | A model estimates possible sources of scalp signals. The spatial precision depends on the data and assumptions. | Is the finding supported by the original EEG and other clinical information? |
 
 Eye blinks can introduce slow activity near the front of the scalp. Jaw or forehead tension can add fast activity. Drowsiness changes rhythms even when the electrodes have excellent contact. That is why looking at a color map is only part of interpreting a qEEG. The clinician needs the underlying signal and the circumstances of the recording. [IQCB technical guidance](https://iqcb.org/wp-content/uploads/QEEG-Minimum-Guidelines-ECNS.pdf)
+
+In this [fictional example](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/qeeg-color-map-example.png), the color scale shows values below, at and above a reference mean for one measure. Real reports may use different colors, scales and measures. Read the legend and the measure label together before interpreting a map.
 
 **What can I learn?** A report can describe features that were present during the recording and whether they were consistent across conditions. Those observations can inform a conversation about training, the limits of the assessment or a referral. It cannot determine from a single pattern why a person has anxiety or attention problems. The American Academy of Neurology specifically advises against using the theta/beta ratio to confirm ADHD in routine practice. The American Clinical Neurophysiology Society found insufficient evidence to use qEEG to diagnose mild traumatic brain injury. [ADHD advisory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5135022/) · [mTBI guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/)
 
@@ -543,6 +579,9 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
 
 Profile with a blue flourish. A left-facing profile with ribbons trailing to the right. Practice artwork.
 https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/ivory-profile-with-sweeping-blue-flourish.png
+
+Fictional qEEG color map. A synthetic scalp map and a three-part legend showing values below, at and above a reference mean. Use to explain how to read a legend.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/qeeg-color-map-example.png
 
 Seated sensory session. A seated figure against colorful waves. Illustration of a sensory session.
 https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/sensory-modulation-meditation-cushion.png

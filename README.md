@@ -19,7 +19,9 @@ Public device guides, evidence, screening questions, and images from Encouraging
 - [Home training questions for a first consultation](docs/additions/Home%20training%20questions%20for%20a%20first%20consultation.gdoc.md)
 - [Device screening and what to do with the answers](docs/additions/device-screening-guide.md)
 - [Questions that change the menu discussion](docs/additions/device-selection-examples.md)
+- [Research by goal](docs/additions/evidence-by-goal.md)
 - [Matching an evidence claim to the service](docs/additions/interpreting-the-research.md)
+- [Booking and what the practice offers](docs/additions/practice-details.md)
 - [What happens during a session and what to report afterward](docs/additions/sessions-and-follow-up.md)
 - [Understanding a qEEG recording and report](docs/additions/understanding-a-brain-map.md)
 
@@ -38,7 +40,7 @@ Use the device photo when the reader needs to recognize the equipment. Use the p
 | Neuradiant 1070 | [Neuradiant 1070 helmet](https://neurotherapy.here/devices/neuradiant.webp) | [Targeted stimulation menu art](https://neurotherapy.here/art/stimulation.webp) | Use the helmet photo when the model matters. Use general illustration for an overview of near-infrared light and label the method in the caption. |
 | Pulsetto | [Pulsetto neckband, app and gel](https://neurotherapy.here/devices/pulsetto.webp) | [Golden line at the neck](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/golden-nerve-quiet-current.png) | Use the neck illustration as decorative art. Its line is illustrative. For placement instructions, use the exact model's manufacturer material. |
 | inHarmony | [inHarmony Meditation Cushion](https://neurotherapy.here/devices/inharmony.webp) | [Seated sensory session](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/sensory-modulation-meditation-cushion.png) | The cushion photo identifies the product. The seated illustration works for a post about music and vibration. |
-| qEEG and brain mapping | Equipment photo still needed for the public collection | [Golden brain illustration](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/02-golden-brain.png) | Use the illustration for a general brain-map explainer. For an equipment post, use a practice photo of the actual cap and recording setup when available. A post explaining how to read a map needs an approved fictional or demo example with a legend. |
+| qEEG and brain mapping | Equipment photo still needed for the public collection | [Fictional map with a legend](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/qeeg-color-map-example.png) · [Golden brain illustration](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/02-golden-brain.png) | Use the fictional map to show how a legend works and label it as fictional. Use a practice photo of the actual cap and recording setup for equipment posts when one is available. |
 
 For a general service post, use the [Brain Spa overview artwork](https://neurotherapy.here/art/lounge.webp). For a comparison post, use [Choosing an option](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/08-choosing-options-guiding-hand.png). For a study or evidence post, use [Research open book](https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/09-research-open-book.png). The full gallery includes the alternate covers and earlier designs for reference.
 
@@ -279,6 +281,12 @@ A profile with a golden line descending through the neck. Decorative art; use a 
 A left-facing profile with ribbons trailing to the right. Practice artwork.
 
 ![Profile with a blue flourish](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/ivory-profile-with-sweeping-blue-flourish.png>)
+
+### Fictional qEEG color map
+
+A synthetic scalp map and a three-part legend showing values below, at and above a reference mean. Use to explain how to read a legend.
+
+![Fictional qEEG color map](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/qeeg-color-map-example.png>)
 
 ### Seated sensory session
 

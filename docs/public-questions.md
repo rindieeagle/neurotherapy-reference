@@ -52,4 +52,6 @@ You sit or recline on the cushion while listening to music. The cushion lets you
 
 ### What happens if I want to learn more?
 
+For the appointment request form, home training details and what to ask about fees, see [booking and what the practice offers](additions/practice-details.md).
+
 You can ask about a particular device or describe what you hope to work on. The practice can explain what a session involves, what it costs and which health questions need review first. Use the practice contact route for individual questions about medical history, medications or symptoms. [Contact the practice](https://neurotherapy.here/)

@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: f4d41c7b1e30
+Content revision: b95de5b13af6
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -383,6 +383,36 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
 Research. An open book with colored shapes rising from it. Use for evidence summaries.
 https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/09-research-open-book.png
 
+Alternate cover: 01-Connected-Mind. Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/01-connected-mind.png
+
+Alternate cover: 02-Light-and-Energy. Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/02-light-and-energy.png
+
+Alternate cover: 03-Mind-in-Color. Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/03-mind-in-color.png
+
+Alternate cover: 04-Neural-Rhythms. Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/04-neural-rhythms.png
+
+Alternate cover: Alt 5 · Page 1 · Front cover@1x. Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/alt-5-page-1-front-cover-1x.png
+
+Original artwork sheet: Four-cover-concepts-master. Booklet design archive. Original artwork sheet supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/four-cover-concepts-master.png
+
+Earlier illustration: Mind-in-Color-purple-cover. Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/mind-in-color-purple-cover.png
+
+Original artwork sheet: Nine-illustration-master. Booklet design archive. Original artwork sheet supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/nine-illustration-master.png
+
+Earlier illustration: Peacock-teal-cover. Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/peacock-teal-cover.png
+
+Earlier illustration: Sensory-modulation-earlier-meditation. Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/sensory-modulation-earlier-meditation.png
+
 Neurotherapy Menu cover. Cover of the practice's neurotherapy menu booklet.
 https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/blumine-front-cover.png
 
@@ -451,7 +481,8 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
     "ave-consent": "Practice consent draft for option ave",
     "inharmony-consent": "Practice consent draft for option inharmony",
     "tpbm-consent": "Practice consent draft for option tpbm",
-    "mendi-consent": "Practice consent draft for option mendi"
+    "mendi-consent": "Practice consent draft for option mendi",
+    "ave-handout": "audio-visual-entrainment.pdf"
   },
   "questions": [
     {
@@ -796,20 +827,22 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
     {
       "id": "pregnancy",
       "question": "Are you pregnant or could you be pregnant?",
-      "basis": "Neuronic sources differ. Hold for resolution. Other manufacturers or practice consents request review.",
+      "basis": "Neuronic sources differ. Hold for resolution. Other manufacturers or practice consents request review. The ERC AVE client handout asks about pregnancy as a precaution.",
       "sources": [
         "tpbm-model",
         "tpbm-general",
         "ces-consent",
         "cushion",
-        "pulsetto"
+        "pulsetto",
+        "ave-handout"
       ],
       "yes": {
         "hold": [
           "tpbm",
           "ces",
           "inharmony",
-          "pulsetto"
+          "pulsetto",
+          "ave"
         ]
       }
     },

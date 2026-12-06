@@ -150,6 +150,66 @@ An open book with colored shapes rising from it. Use for evidence summaries.
 
 ![Research](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/09-research-open-book.png>)
 
+### Alternate cover: 01-Connected-Mind
+
+Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Alternate cover: 01-Connected-Mind](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/01-connected-mind.png>)
+
+### Alternate cover: 02-Light-and-Energy
+
+Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Alternate cover: 02-Light-and-Energy](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/02-light-and-energy.png>)
+
+### Alternate cover: 03-Mind-in-Color
+
+Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Alternate cover: 03-Mind-in-Color](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/03-mind-in-color.png>)
+
+### Alternate cover: 04-Neural-Rhythms
+
+Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Alternate cover: 04-Neural-Rhythms](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/04-neural-rhythms.png>)
+
+### Alternate cover: Alt 5 · Page 1 · Front cover@1x
+
+Booklet design archive. Alternate cover supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Alternate cover: Alt 5 · Page 1 · Front cover@1x](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/alt-5-page-1-front-cover-1x.png>)
+
+### Original artwork sheet: Four-cover-concepts-master
+
+Booklet design archive. Original artwork sheet supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Original artwork sheet: Four-cover-concepts-master](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/four-cover-concepts-master.png>)
+
+### Earlier illustration: Mind-in-Color-purple-cover
+
+Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Earlier illustration: Mind-in-Color-purple-cover](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/mind-in-color-purple-cover.png>)
+
+### Original artwork sheet: Nine-illustration-master
+
+Booklet design archive. Original artwork sheet supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Original artwork sheet: Nine-illustration-master](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/nine-illustration-master.png>)
+
+### Earlier illustration: Peacock-teal-cover
+
+Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Earlier illustration: Peacock-teal-cover](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/peacock-teal-cover.png>)
+
+### Earlier illustration: Sensory-modulation-earlier-meditation
+
+Booklet design archive. Earlier illustration supplied with the custom artwork. Use the current artwork for the present menu.
+
+![Earlier illustration: Sensory-modulation-earlier-meditation](<https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/archive/sensory-modulation-earlier-meditation.png>)
+
 ### Neurotherapy Menu cover
 
 Cover of the practice's neurotherapy menu booklet.

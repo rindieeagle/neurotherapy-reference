@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: a5a34394891e
+Content revision: e6e0d1e47aa4
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -271,6 +271,9 @@ Ask which equipment is purchased or loaned, whether the assessment is included, 
 
 
 Bring one everyday goal and a way to track it. Reading for ten minutes without repeatedly losing your place gives the clinician more useful information than an isolated score in an app.
+
+
+Ask what to report if you stop a session early or notice a change later that day.
 
 
 Practice menu: https://neurotherapy.here/menu/brain-training

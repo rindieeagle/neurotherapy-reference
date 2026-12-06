@@ -10,6 +10,9 @@ Ask which equipment is purchased or loaned, whether the assessment is included, 
 Bring one everyday goal and a way to track it. Reading for ten minutes without repeatedly losing your place gives the clinician more useful information than an isolated score in an app.
 
 
+Ask what to report if you stop a session early or notice a change later that day.
+
+
 Practice menu: https://neurotherapy.here/menu/brain-training
 Myndlift program: https://www.myndlift.com/individuals
 NewMind home training: https://newmind.tech/neurofeedback-home-training/

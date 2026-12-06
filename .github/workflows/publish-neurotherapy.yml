@@ -32,7 +32,7 @@ jobs:
       - name: Publish public reference
         env:
           NEUROTHERAPY_DRIVE_TOKEN: ${{ steps.google.outputs.access_token }}
-          NEUROTHERAPY_DRIVE_FILES: ${{ vars.NEUROTHERAPY_DRIVE_FILES }}
+          NEUROTHERAPY_DRIVE_FILES: ${{ secrets.NEUROTHERAPY_DRIVE_FILES }}
         run: |
           command -v pdftotext >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
           python3 -B .github/neurotherapy/cloud_sync.py

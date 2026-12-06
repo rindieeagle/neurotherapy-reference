@@ -1,0 +1,1233 @@
+# Neurotherapy reference for AI tools
+
+Content revision: f4d41c7b1e30
+Screening review date: 2026-12-06
+
+Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
+
+# Device and assessment guide
+
+Reviewed 12-06-2026. The site groups NewMind and Myndlift under EEG neurofeedback. The entries below separate their delivery arrangements, and separate the two DAVID modes because their safety questions differ. A reason to ask about a method is distinct from a medical indication. The evidence notes identify what was actually studied. [Practice menu](https://neurotherapy.here/) · Screening questions
+
+## NewMind EEG neurofeedback
+
+Option ID `newmind`. Sensors on the scalp measure electrical activity. Video or sound changes as selected EEG measurements meet a clinician-set target. Someone interested in attention or self-regulation may want to discuss training and how progress would be measured.
+
+**Practice use.** Office training is on the practice menu. The practice also has two home trainers and older home-use drafts. Confirm current loan terms and clinician oversight before describing a home package. The HT2 Pro is named on the chairside reference.
+
+**Evidence.** ADHD has been studied extensively. A review found little difference overall on ratings by people likely unaware of treatment assignment. A subset of established protocols showed a small effect. An adult sham-controlled trial found improvement across groups without a specific advantage for EEG training. These findings do not establish outcomes for a particular NewMind plan. PTSD studies use different protocols and controls. In a 36-person sham-controlled PTSD trial, symptoms decreased over time. The difference in symptom change between groups did not reach statistical significance. [ADHD review](https://pubmed.ncbi.nlm.nih.gov/39661381/) · [Adult ADHD trial](https://pubmed.ncbi.nlm.nih.gov/28803030/) · [PTSD trial](https://pubmed.ncbi.nlm.nih.gov/33395981/)
+
+**Screening.** Review seizures, recent head injury, visually triggered symptoms, substantial changes in sleep or mood and past adverse responses. Select tolerable feedback. Route new neurological symptoms for assessment.
+
+Software feedback screen · Clinician sheet · Client handout · Practice consent drafts
+
+## Myndlift with Muse
+
+Option ID `myndlift`. A headband and an additional sensor record EEG. An app changes the feedback during training. This is the home EEG option for someone who wants clinician-guided practice outside the office.
+
+**Practice use.** The current practice website describes separate headset purchase and weekly clinician check-ins. Confirm terms at inquiry. The Myndlift assessment and a full multichannel qEEG are different procedures.
+
+**Evidence.** A retrospective study included 593 people who completed remote neurofeedback assessments. Some symptoms, task scores and EEG measures improved over time. Participants selected services, and there was no comparison group. The study cannot isolate the effect of the device or establish a treatment indication. [Myndlift study](https://formative.jmir.org/2022/7/e35636)
+
+**Screening.** Use the EEG training questions. Ask whether screen-based feedback triggers symptoms, whether there have been headaches or agitation after prior training, and whether clinician follow-up is feasible at home.
+
+Device photo · Clinician sheet · Client handout · Practice consent drafts
+
+## Mendi fNIRS neurofeedback
+
+Option ID `mendi`. A forehead headband measures changes in oxygenated blood using light. An on-screen ball responds to the signal as the person practices sustained attention. The measurement differs from scalp electrical activity.
+
+**Practice use.** Rindie confirmed an office headband and a personal home unit. The menu offers an office trial before considering a personal device.
+
+**Evidence.** Boere and colleagues compared the mobile Mendi signal across working-memory demands. Their measurement study supports describing what the sensor can detect. It did not test whether use treats ADHD, anxiety or memory impairment. Mendi describes its product as a wellness device. [Validation study](https://www.sciencedirect.com/science/article/pii/S0167876023005469) · [Manufacturer scope](https://help.mendi.io/hc/en-gb/articles/23411314953500-Will-Mendi-Help-My-Medical-Condition-ADHD-Autism-Spectrum-Disorder-etc)
+
+**Screening.** Review neurological conditions, seizures, sensitivity to red or near-infrared light, forehead skin problems, headband intolerance and prior advice to avoid it. The ERC consent calls for intact skin where the sensor sits.
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## HeartMath Inner Balance HRV biofeedback
+
+Option ID `heartmath`. An ear sensor tracks the time between heartbeats. The app shows how the rhythm changes during breathing practice. Useful to discuss with someone who wants feedback while learning a stress-management exercise.
+
+**Practice use.** Office and home practice appear in the practice materials. The breathing exercise can be practiced without buying a sensor. A sensor makes the rhythm visible.
+
+**Evidence.** In a randomized study of 46 musicians, slow breathing with or without biofeedback helped control anticipatory arousal. A four-week HRV biofeedback trial found improvement in self-reported distress compared with a waitlist in selected healthy adults. These findings support breathing practice as a skill. They do not establish that a branded coherence score diagnoses anxiety or that a sensor adds benefit for everyone. [Musician trial](https://pubmed.ncbi.nlm.nih.gov/23056361/) · [Four-week trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381940/)
+
+**Screening.** A pacemaker or irregular rhythm can affect the score. Ask about dizziness, fainting, heart or lung disease and distress when focusing on breathing. The sensor is passive. [HeartMath guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## DAVID audiovisual entrainment (photic stimulation)
+
+Option ID `ave`. Patterned light in an eyeset and sound in headphones deliver an external rhythm. Visitors may ask about a sensory relaxation session or research on sleep.
+
+**Practice use.** DAVID Premier in office. The historical table names Delight Pro for home AVE. The newer practice note specifies a clinician-provided guide for home AVE and limits CES to the office.
+
+**Evidence.** Human studies distinguish an EEG response during stimulation from lasting symptom change. Sleep, seasonal symptoms and dementia research used different devices and comparisons. Photic stimulation evidence brief
+
+**Screening.** Any seizure history or flashing-light seizure reaction excludes an automatic AVE suggestion. Review light-triggered migraine, sensory sensitivity, head injury, fainting, psychiatric history, substances and light-and-sound tolerability. Combined AVE/CES requires both screens.
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## DAVID cranial electrotherapy stimulation (CES)
+
+Option ID `ces`. Ear clips deliver a small pulsed electrical current. Someone asking about electrical stimulation or research on anxiety may want to discuss this option. Establish which device, intended use and oversight apply.
+
+**Practice use.** Office only under the newer practice note. A DAVID home unit capable of CES does not change that practice decision.
+
+**Evidence.** A five-week sham-controlled anxiety trial using Alpha-Stim reported symptom improvements. A larger multicenter trial of the Alpha-Stim AID found no advantage over sham for major depression. Neither trial tested the practice DAVID Premier. Check US device labeling before describing any cleared indication. [Anxiety trial](https://pubmed.ncbi.nlm.nih.gov/24856571/) · [Depression trial](https://pubmed.ncbi.nlm.nih.gov/36724796/) · [Federal device classification](https://www.ecfr.gov/current/title-21/section-882.5800)
+
+**Screening.** The Premier manual warns against CES with a cardiac pacemaker and electrode placement on damaged skin. Other implanted electronics, pregnancy, seizures, brain tumor, stroke and sensitivity or vertigo need review. Include the AVE screen if light is added.
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## Neuronic Neuradiant 1070 transcranial photobiomodulation
+
+Option ID `tpbm`. A helmet directs 1070 nm near-infrared light toward the head. The person sits quietly. Visitors may ask about cognition or mood research. This is a light-delivery device. It does not measure a training signal.
+
+**Practice use.** Rindie confirmed the purchase for office service. Use the 1070 model guidance. The personal InfraPod Mini and the Neuronic LIGHT have different instructions.
+
+**Evidence.** An eight-person sham comparison in healthy adults reported differences on selected cognitive measures. Neuronic identifies the study device as the Neuradiant 1070. A dementia trial enrolled 60 people with a different helmet. A separate sham-controlled major depression trial with a very low light dose found no group difference on either depression scale. [Depression trial](https://pubmed.ncbi.nlm.nih.gov/35950904/) These studies do not establish an indication for depression, dementia or brain fog with the office unit. [Cognition pilot](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Model attribution](https://neuronic.com/research/light-therapy-and-wellness) · [Dementia trial](https://pubmed.ncbi.nlm.nih.gov/34221541/)
+
+**Screening.** Hold for head metal, active cancer, a brain tumor, active/recent brain bleeding or an open head wound. Pregnancy, photosensitizing medication and thyroid conditions have conflicting manufacturer wording. Keep these on hold for review. See the practice checklist for additional precautions.
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## Pulsetto cervical vagus nerve stimulation
+
+Option ID `pulsetto`. A neckband delivers electrical stimulation through skin electrodes. Some visitors ask about a home device for relaxation, stress or sleep. Research on implanted VNS or an ear stimulator does not establish what this neckband can do.
+
+**Practice use.** Home device for discussion before a purchase. The clinic menu does not establish a prescription or an office treatment course. Verify model and regional instructions.
+
+**Evidence.** A conference abstract reports 37 completers in a healthy-adult comparison of unilateral and bilateral Pulsetto use. Symptoms improved from baseline, but both groups received stimulation. This does not establish that the device treats anxiety, depression or insomnia. [Original abstract](https://doi.org/10.1192/j.eurpsy.2026.11663)
+
+**Screening.** Active electronic implants, neck metal or hardware, concurrent electrical stimulation and damaged neck skin affect eligibility. The manufacturer separately lists populations it has not evaluated. Use the detailed questions before any home suggestion. [Manufacturer guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
+
+Device photo · Clinician sheet · Client handout · Filed device manual
+
+## inHarmony Meditation Cushion
+
+Option ID `inharmony`. Low-frequency sound is felt as vibration through a cushion while the person listens to music. Someone who enjoys physical vibration may want to discuss a seated relaxation or meditation session.
+
+**Practice use.** Office cushion in the practice materials. Check the actual cushion and guide before promising a particular setup.
+
+**Evidence.** An inHarmony preliminary report pooled several products. Only two participants used the Meditation Cushion. Reported relaxation across devices cannot establish a cushion-specific clinical effect. A separate controlled fibromyalgia study found improvements with a vibrating mattress, a materially different intervention. [Original preliminary report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Mattress trial](https://pubmed.ncbi.nlm.nih.gov/31200775/)
+
+**Screening.** Review pregnancy, epilepsy, clot, metastatic cancer, active bleeding, serious heart/lung/neurological disease, acute inflammation, psychosis and low muscle tone. Also check recent surgery, stability, implants and whether vibration causes pain or distress. [Manufacturer precautions](https://iaminharmony.com/pages/contraindications)
+
+Device photo · Clinician sheet · Client handout · Practice consent draft
+
+## Quantitative EEG assessment
+
+Option ID `qeeg`. A multichannel EEG recording measures electrical activity at the scalp. Review of the raw recording comes before numerical summaries of power, peak frequency or relationships between channels. The practice uses the findings alongside history and goals to inform discussion and training planning. This assessment is separate from EEG training and from the brief Myndlift assessment.
+
+**Interpretation.** Eye movements, scalp muscle activity, drowsiness, medications and acquisition choices can change a result. A statistical difference cannot identify a symptom cause on its own. Specific limitations apply to ADHD diagnosis using theta/beta ratio and to concussion diagnosis. [AAN advisory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5135022/) · [ACNS guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/) · Quantitative measures glossary
+
+**Before a recording.** Use the practice intake and day-of screener. Ask about recent changes affecting the recording and clinical questions that need a medical EEG or other evaluation. Never add provocative flashing-light testing to a routine qEEG from an AVE request. Cost and brain-map answers · Blank forms and prep packet
+
+# Photic stimulation and audiovisual entrainment
+
+On this menu, photic stimulation usually means a DAVID eyeset that delivers rhythmic visible light. Audiovisual entrainment (AVE) pairs the light with sound. The Neuradiant helmet delivers near-infrared light to the head. Mendi uses light to measure a signal. An EEG lab can use flashing light to look for photosensitivity. Ask which procedure the person means if the context is unclear. [Menu](https://neurotherapy.here/menu/sensory-sessions) · [Mind Alive manual collection](https://mindalive.org/pages/manuals-1)
+
+## What the studies tell us
+
+| Question | Study and result | What that supports |
+|---|---|---|
+| Does brain activity respond to a rhythm? | Chan and colleagues measured an EEG response during 40 Hz light and sound in a feasibility study. A separate randomized pilot enrolled 15 people with mild probable Alzheimer's dementia and examined feasibility and exploratory outcomes. [Original study](https://pubmed.ncbi.nlm.nih.gov/36454969/) | The brain can respond at the stimulation frequency. An EEG response alone tells us little about whether someone will sleep better, feel calmer or function better afterward. The research system and population matter. |
+| Does bedtime stimulation improve sleep? | Tang and colleagues randomized 30 older adults with insomnia and osteoarthritis pain to active or placebo audiovisual stimulation with a MindPlace Procyon for two weeks. Both groups reported improvement. The groups did not differ significantly on sleep, pain or depression. An exploratory subgroup was too small to settle the question. [Original trial](https://pubmed.ncbi.nlm.nih.gov/33878522/) | Appropriate to discuss early sleep research and its uncertainty. This trial cannot support a claim that the office session treats insomnia. |
+| What about seasonal depression? | Berg and Siever studied 74 participants. The AVE group received slow stimulation first and faster stimulation second. Depressive symptoms decreased more in the active phase. Both authors were affiliated with Mind Alive. [Original study](https://doi.org/10.1080/10874200903107314) | A preliminary positive finding. Fixed treatment order makes it difficult to separate stimulation effects from time and expectation. Do not extend it to all depression or equate AVE with bright-light therapy. |
+| Can we advertise benefits for attention, mood, trauma or dementia? | The studies above did not test the practice's DAVID Premier service for those indications. The practice has a separate research collection for locating other studies. | Before adding a condition claim, identify a relevant controlled study, its endpoints and the device used. A 40 Hz research device, a sound-only track and a DAVID preset need separate evidence. |
+
+## Wording for a service page
+
+During an audiovisual session, you wear an eyeset and headphones. The lights and sounds follow a rhythm. Researchers can measure how brain activity responds to that rhythm during stimulation. Whether that response helps with a particular symptom is a separate question. In one small study of older adults with insomnia and arthritis pain, people reported better sleep in both the active and comparison groups. The researchers could not show that active stimulation worked better. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Research on rhythmic light and sound](https://pubmed.ncbi.nlm.nih.gov/36454969/)
+
+Flashing light can trigger seizures in susceptible people. Before considering a session, the practice asks about past seizures, reactions to flickering light, migraines and head injuries. A history of seizures requires specialized review. A home-use suggestion is inappropriate while that question is open. If ear clips will deliver electrical stimulation, the separate CES screen also applies. AVE consent · Premier manual, opening warnings
+
+Reviewed 12-06-2026. The comparison above covers selected human studies. The private consent and manual links are for the writer. Use public study links in published copy.
+
+# Questions people ask before reaching out
+
+Draft answers for practice review, checked 12-06-2026. This file contains public links only.
+
+### What is neurofeedback?
+
+Small sensors on your scalp measure electrical activity. During EEG neurofeedback, a computer uses part of that signal to change what you see or hear. For example, the picture in a video may change as the signal meets a training target. The scalp sensors record the signal. There is no electrical stimulation through those sensors. The clinician chooses what to train and reviews how you feel and function over time. [Brain training menu](https://neurotherapy.here/menu/brain-training)
+
+### What can a qEEG tell me about my brain?
+
+An EEG records electrical activity at the scalp. A quantitative EEG, or qEEG, uses calculations to describe that recording. It can show which rhythms were prominent, where they were recorded and how they changed between conditions such as eyes open and eyes closed. A clinician checks the original recording for eye movements, muscle tension and drowsiness before interpreting a map. Sleep, medications and the circumstances of the recording matter. A difference from a reference group can raise a question to explore alongside your history. The map alone cannot explain why you feel a certain way. [Technical guidance](https://iqcb.org/wp-content/uploads/QEEG-Minimum-Guidelines-ECNS.pdf)
+
+### Can a brain map tell me whether I have ADHD or a concussion?
+
+A map alone cannot diagnose either condition. For example, the American Academy of Neurology advises against using the EEG theta/beta ratio to confirm ADHD in routine practice. The American Clinical Neurophysiology Society found insufficient evidence to use qEEG to diagnose mild traumatic brain injury. If diagnosis is what you need, tell the practice what happened and what question you want answered so you can discuss the appropriate evaluation. [ADHD advisory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5135022/) · [Concussion guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/)
+
+### Why does a qEEG cost more than the recording time suggests?
+
+The recording is one part of the assessment. Preparing the sensors, getting a usable recording, checking the raw EEG for interference and interpreting the measurements all take time. Ask what the quoted fee includes. A written report, a visit to discuss results and a later recording are separate things to ask about when comparing prices. The Brain Spa site lists standalone services as self-pay and directs visitors to ask for the current fee. [Practice fees and contact](https://neurotherapy.here/)
+
+### Do I have to start with a brain map?
+
+It depends on what you want to do. A full qEEG, a home training assessment, a breathing exercise with HeartMath and a vibration session involve different equipment and answer different questions. Tell the practice which option interests you and ask what assessment it requires before booking. [Practice menu](https://neurotherapy.here/)
+
+### Which options can I practice at home?
+
+The practice describes Myndlift as a clinician-guided home EEG neurofeedback option. With HeartMath, you can practice a breathing exercise on your own and use a sensor when you want feedback. You can also ask about trying Mendi in the office before purchasing a headband. Ask about the device, clinician support, purchase or loan terms, and screening before spending money. [Brain training menu](https://neurotherapy.here/menu/brain-training)
+
+### What if flashing light bothers me, or I have a pacemaker?
+
+Tell the clinician before trying a device. Flashing lights can trigger seizures in susceptible people, and the DAVID manual warns against using ear-clip electrical stimulation with a cardiac pacemaker. HeartMath uses a passive pulse sensor. A paced or irregular rhythm can make its feedback score hard to interpret. The exact device and the kind of stimulation matter. [DAVID operator manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf) · [HeartMath guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
+
+### How do I choose between HeartMath, Mendi and EEG feedback?
+
+Think about what you want to practice. With HeartMath you adjust your breathing and see how the timing between heartbeats changes. With Mendi you practice focusing while a headband tracks changes in blood oxygenation at your forehead. EEG neurofeedback uses scalp sensors and a training target chosen by the clinician. If your goal is attention, for example, ask what changes you could reasonably look for during training and in daily life. [Brain training menu](https://neurotherapy.here/menu/brain-training)
+
+### What is the evidence for light-and-sound sessions?
+
+Rhythmic light and sound can produce a measurable EEG response while you experience it. Whether it helps with a particular symptom depends on what was studied. In a small trial of older adults with insomnia and arthritis pain, people in both groups reported better sleep. Active stimulation did not outperform the comparison program. A separate study reported improvement in seasonal depressive symptoms, but everyone in the stimulation group received the active program last. Time and expectations could have influenced that finding. A clinician reviews seizure history and sensitivity to flashing light before considering this option. [Sleep trial](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Seasonal symptoms study](https://doi.org/10.1080/10874200903107314)
+
+### Is the near-infrared helmet the same as flashing light?
+
+They use light in different ways. For an audiovisual session, you see patterns through an eyeset and hear sounds through headphones. The Neuradiant 1070 helmet delivers near-infrared light to the head. Early studies have looked at cognition, including a sham comparison with just eight adults. That small study leaves considerable uncertainty about who benefits in everyday life. The helmet also has its own screening questions, including metal implants in the head and recent brain bleeding. [Cognition study](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Helmet guidance](https://neuronic.com/getting-started/neuradiant-1070)
+
+### What is the difference between ear clips and the Pulsetto neckband?
+
+The DAVID ear clips deliver cranial electrotherapy stimulation (CES). The practice offers CES in the office. Pulsetto delivers stimulation through the skin of the neck and appears on the menu as a home device to discuss before purchasing. Evidence from one cannot establish an effect for the other. If you have a pacemaker, avoid both. Metal hardware near the neck is another reason to avoid Pulsetto. [Targeted stimulation menu](https://neurotherapy.here/menu/targeted-stimulation) · [Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf) · [Pulsetto safety guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
+
+### What does the vibration cushion do?
+
+You sit or recline on the cushion while listening to music. The cushion lets you feel the lower notes as vibration. People may choose it because they enjoy that sensation during relaxation. Only two participants in one preliminary inHarmony report used this particular cushion, so there is little basis in that report for predicting a medical benefit. If vibration causes pain, tell the clinician. Conditions such as pregnancy, a blood clot or a seizure disorder also need review. [Sensory sessions](https://neurotherapy.here/menu/sensory-sessions) · [Preliminary report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Manufacturer precautions](https://iaminharmony.com/pages/contraindications)
+
+### What happens if I want to learn more?
+
+You can ask about a particular device or describe what you hope to work on. The practice can explain what a session involves, what it costs and which health questions need review first. Use the practice contact route for individual questions about medical history, medications or symptoms. [Contact the practice](https://neurotherapy.here/)
+
+# Intake crosswalk for a future menu quiz
+
+Use the blank 19-page adult intake when the request refers to the combined adult form. The shorter qEEG intake asks a different set of questions. Confirm which version the user supplies. The question bank records each proposed question, affected option, action on a yes answer and sources. Use clear choices for Yes, No, Not sure and Prefer to skip. A blank checkbox or an unmentioned symptom is unknown.
+
+| Adult form | What can carry forward | What a menu quiz still needs to ask |
+|---|---|---|
+| Goals and recent testing, pp. 1–2 | Reason for inquiry, interest in office or home options | Ask about preferred experience: active feedback, breathing practice, sensory relaxation, stimulation or assessment. A symptom score does not select a device. |
+| Medical and injury history, pp. 4–6 | Seizures, epilepsy, PNES, loss of consciousness, stroke, head injury, pregnancy, cancer and cardiac/thyroid conditions | Clarify seizure triggers, the type and timing of a bleed, active or metastatic cancer versus remission, specific thyroid concerns, relevant surgery, skin integrity, and whether the issue is new or ongoing. |
+| Medications and procedures, pp. 7–8 | Medication list, pacemaker and head implants/hardware | Ask specifically about a defibrillator, other active implants, metal near the neck, concurrent stimulators, light-sensitive medicines and electrode sites. A metal allergy and implanted metal have different implications. |
+| Mental health and substance history, pp. 9–10 | Changes in mood or sleep, treatment and medication context | Ask about recent destabilization, intoxication or adverse responses where relevant. A family diagnosis does not count as the visitor's own history. |
+| Current symptoms, pp. 13–18 | Dizziness, light/strobe sensitivity, migraine and other sensory complaints | A rating over the last 30 days does not answer “Have you ever had a seizure?” Ask about light-triggered migraine, comfort with a screen, breathing-related faintness, and vibration tolerance for the selected method. |
+
+Keep names, dates of birth, trauma details, ACE responses, medication lists and free-text medical histories in the clinical workflow. A public quiz can ask the limited yes/no questions needed for the options a visitor wants to explore, without requiring identity or storing responses. If someone wants individual review, use the practice contact route. The complete blank intake remains a clinician resource.
+
+## Routing
+
+1. Show the menu or general explanations without a health history. Ask what the visitor wants to learn about and where they intend to use the device. For home-only inquiries exclude office-only CES, the office helmet and the practice cushion from home suggestions.
+2. Ask only the questions relevant to the selected option or options. If an answer identifies immediate danger, end matching and direct the visitor to emergency help. In the US, call 911 for suspected stroke or immediate danger. [CDC stroke guidance](https://www.cdc.gov/stroke/signs-symptoms/index.html)
+3. Apply the strictest action for each option. **Suppress** means omit the option from personalized suggestions for that circumstance. **Hold** means a clinician must clarify before it can appear as a possible fit. Both still allow general educational information. **Discuss** means explain a limitation, such as an unreliable HeartMath score. Preserve all applicable reasons when several conditions apply.
+4. Treat an unknown, skipped or missing answer as a hold for the affected option. A visitor may decline screening and continue reading. When all relevant answers are negative, the strongest result is an option to discuss with the practice. Do not generate eligibility, a diagnosis, a prescription, settings, a medication change or permission for home use.
+5. For combined AVE/CES apply the union of both screens. A device that can deliver CES does not establish that CES is active in a particular session. Verify the planned mode. The device guide and source directory document the practice's home AVE and office CES distinction.
+
+## Cases to rerun after an edit
+
+| Visitor profile | Expected behavior |
+|---|---|
+| Wants DAVID for home use, has had a seizure | Hold AVE for specialized review. Omit home CES. |
+| Pacemaker, interested in CES, Pulsetto and HeartMath | Suppress CES and Pulsetto. Explain that pacing can limit HeartMath score interpretation. Ask the remaining breathing-related questions independently. |
+| Requests combined light and ear-clip stimulation, has a recent earlobe wound | Suppress the combination. The wound alone cannot decide whether light-only AVE is suitable. |
+| Wants the 1070 helmet, unsure about a head implant | Hold the helmet. A definite metal head implant suppresses it. A free-text “titanium” answer cannot override the manufacturer warning. |
+| Selects the cushion, reports a current clot | Hold the cushion for medical review. |
+| Wants Pulsetto, reports metal plate in neck or age under 18 | Suppress Pulsetto. |
+| No health answers, wants to know what a qEEG costs | Show the general fee explanation without matching a device. |
+| All selected screening answers negative | Offer an educational description and a question to bring to the clinician. |
+| Reports new one-sided weakness happening now | Stop the quiz and give emergency direction before displaying any device suggestions. |
+
+This is a proposed implementation from the named sources. Rindie has not approved a public screening instrument. If the intake changes, compare question meanings, timing and answer choices before reusing an old field mapping.
+
+# Matching an evidence claim to the service
+
+## EEG neurofeedback for attention and PTSD
+
+For ADHD, a meta-analysis found little overall improvement in core symptoms when ratings came from people likely unaware of group assignment. A smaller effect appeared in studies using established protocols. This supports a specific conversation about the protocol, the person's goal and how progress would be measured. It offers little support for promising that any home EEG system will improve ADHD symptoms. [Westwood and colleagues](https://pubmed.ncbi.nlm.nih.gov/39661381/)
+
+The comparison group changes how we interpret PTSD research. Van der Kolk and colleagues randomized 52 adults with chronic PTSD to neurofeedback or a waitlist. Of those assessed after treatment, 6 of 22 in the training group and 15 of 22 in the waitlist group still met PTSD criteria. A waitlist cannot control for the time, attention and expectations involved in training. In a separate sham-controlled study of 36 participants, symptoms improved over time, but symptom change did not differ significantly between groups. Both findings matter when describing the evidence to a prospective client. [Waitlist trial](https://pubmed.ncbi.nlm.nih.gov/27992435/) · [Sham-controlled trial](https://pubmed.ncbi.nlm.nih.gov/33395981/)
+
+A randomized study of 30 healthy students documented temporary unwanted effects during different forms of EEG feedback. That supports asking directly about adverse experiences and delayed changes. A small student study cannot supply an individual risk estimate for a client using NewMind or Myndlift. [Rogel and colleagues](https://pubmed.ncbi.nlm.nih.gov/26008757/)
+
+## Breathing practice, Mendi and what a sensor measures
+
+In a sham-controlled study of healthy adults, HRV biofeedback improved some self-reported mood measures relative to sham. The researchers did not find corresponding changes in autonomic responses at rest, during a challenge or during recovery. That distinction matters when someone asks whether a good HeartMath score proves their nervous system has recovered. A score during breathing practice cannot answer that question. [Minjoz and colleagues](https://pubmed.ncbi.nlm.nih.gov/41905438/) · [HeartMath score interpretation](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
+
+Mendi has device-specific measurement research. Researchers tested whether the forehead sensor could distinguish working-memory demands. That helps answer “Does it measure a response?” A treatment study would also need to show that practicing with it improves a meaningful outcome compared with a suitable alternative. [Mendi validation](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
+
+## Light, electrical stimulation and vibration
+
+| Visitor's question | Relevant evidence | Limit to retain in an answer |
+|---|---|---|
+| Will flashing light improve my sleep? | An audiovisual pilot in 30 older adults with insomnia and osteoarthritis pain found improvement in both active and comparison groups. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) | The trial used a MindPlace Procyon. It did not demonstrate better sleep from an office DAVID session. |
+| Will a 1070 nm helmet improve my memory? | A sham comparison in eight healthy adults found differences on selected cognitive tasks. A separate dementia study used different helmet hardware. [Healthy-adult study](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Dementia study](https://pubmed.ncbi.nlm.nih.gov/34221541/) | Match the model, population and outcome. Wavelength alone does not make two treatments equivalent. |
+| Can CES treat anxiety or depression? | An Alpha-Stim anxiety trial found a benefit over sham. A larger Alpha-Stim trial in major depression found no advantage over sham. [Anxiety trial](https://pubmed.ncbi.nlm.nih.gov/24856571/) · [Depression trial](https://pubmed.ncbi.nlm.nih.gov/36724796/) | Different conditions can have different results even with the same device family. Neither result establishes an indication for the DAVID Premier. |
+| Does Pulsetto treat insomnia? | A conference abstract described improvements over time in healthy adults assigned to stimulation on one or both sides of the neck. [Study abstract](https://doi.org/10.1192/j.eurpsy.2026.11663) | Both groups received stimulation. The comparison cannot distinguish a treatment effect from expectation or change over time. |
+| Will a vibration cushion help my pain? | Only two people in an inHarmony preliminary report used the Meditation Cushion. Controlled fibromyalgia research used a vibrating mattress over a different exposure period. [inHarmony report](https://integrativewellbeing.institute/wp-content/uploads/2026/02/inHarmony-Preliminary-Report_JUNE25_Evaluating-the-Effects-of-Vibroacoustic-Therapy-VAT-Using-inHarmony-Devices.pdf) · [Mattress study](https://pubmed.ncbi.nlm.nih.gov/31200775/) | Explain what the cushion feels like. Neither source establishes that a brief office session treats chronic pain. |
+
+# What happens during a session and what to report afterward
+
+Practice reference, December 6, 2026. These descriptions summarize the ERC modality handouts and current practice decisions. A clinic plan depends on the person, the exact device and the clinician's assessment.
+
+| Option | What the person does and what the clinician can observe | What to ask or report |
+|---|---|---|
+| NewMind EEG neurofeedback | The clinician positions scalp sensors and checks the signal. A video or sound responds to the training target. A home trainer requires instruction in placement, contact and the assigned plan. | Pick a functional goal, such as following a conversation without losing your place. Report headaches, irritability, fatigue or a change in sleep, even if it starts that evening. The clinician can review the training before another session. [Home training](https://newmind.tech/neurofeedback-home-training/) · [Safety study](https://pubmed.ncbi.nlm.nih.gov/26008757/) |
+| Myndlift with Muse | A headband and additional electrode connect to an app. The clinician can review uploaded information and adjust the plan. Poor contact can interrupt a session. Remote monitoring does not mean someone is watching live. | Ask who reviews sessions, how to report a reaction, and whether a separate assessment is needed. New agitation, headaches or disturbed sleep warrant contact before more home training. The Brain Spa website describes separate headset purchase and weekly check-ins. [Myndlift](https://www.myndlift.com/individuals) · [Practice](https://neurotherapy.here/) |
+| Mendi | Optical sensors on the forehead estimate changes in oxygenated blood. The person watches a ball respond while practicing attention. Headband placement, movement and discomfort can affect the experience. | Ask how tolerable the headband and screen are and whether attention transfers to a specific activity. An improved app score cannot establish that ADHD symptoms have changed. Stop for uncomfortable pressure or skin irritation. [Mendi safety information](https://help.mendi.io/hc/en-gb/articles/23412047508252-Is-Mendi-Safe) · [Measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469) |
+| HeartMath Inner Balance | A pulse sensor measures the time between heartbeats while the person breathes comfortably and observes the display. The person can practice the breathing exercise between visits without a sensor. | Ask whether attention to breathing brings on distress, dizziness or faintness. Forcing deeper breaths to raise a score can make the session uncomfortable. A paced or irregular heart rhythm can make the score difficult to interpret. [HeartMath health FAQ](https://kb.heartmath.com/en/getting-started/health-faq) |
+| DAVID AVE | The person sits or reclines with an eyeset and headphones. The clinician checks tolerance for light and sound and confirms whether electrical ear clips are part of the planned session. | A visitor can dislike flicker without having epilepsy. Ask separately about any prior seizure, light-triggered migraine, fainting and head injury. Report nausea, dizziness, headache, disorientation or distress. The practice specifies a clinician-provided guide for home AVE. [Operator manuals](https://mindalive.com/pages/operator-manuals) |
+| DAVID CES | The clinician checks the skin on the earlobes before applying electrical clips. The office uses separate safety questions for CES and adds the AVE questions when light is involved. | A pacemaker rules out CES on the Premier. Broken skin affects electrode placement. Painful tingling, skin irritation or vertigo warrant stopping and review. The practice's later office-only decision supersedes older home-CES wording in one handout. [Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf) |
+| Neuradiant 1070 | A helmet delivers near-infrared light while the person sits quietly. The clinician checks fit, scalp condition, baseline symptoms and the person's ability to signal discomfort. | Record when any headache, scalp heat, dizziness, fatigue, irritability or sleep change began and whether it persisted afterward. A new neurological symptom needs assessment. A website answer cannot determine a dose or safe restart time. [Exact-model guidance](https://neuronic.com/getting-started/neuradiant-1070) |
+| Pulsetto | A neckband uses gel and electrodes on the neck. It is discussed as a home device. Electrical safety depends on implanted devices, neck anatomy and contact skin, among other factors. | Ask about hardware or a stent near the neck even when the person says they have no pacemaker. Stop for an unexpected or painful response. Chest pain, difficulty breathing or loss of consciousness requires urgent medical assessment. [Device safety information](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto) |
+| inHarmony Meditation Cushion | Music produces vibration through the seat. Someone may like music through headphones and still dislike feeling the vibration. The person needs a comfortable, stable position and a way to request a stop. | Ask about vibration-related pain, dizziness, mobility, recent surgery and medical conditions listed by the maker. A blood clot or deep vein thrombosis calls for medical review. There is no established cushion schedule for treating a psychiatric condition. [Cushion](https://iaminharmony.com/products/inharmony-meditation-cushion) · [Manufacturer precautions](https://iaminharmony.com/pages/contraindications) |
+| qEEG assessment | The practice's assessment materials describe scalp preparation, an electrode cap, signal checks, eyes-open and eyes-closed recordings, artifact review and interpretation. Allow time to discuss the referral question and the person's state during the recording. | Ask which components the quoted fee includes and what question the recording can reasonably answer. A new seizure or sudden neurological change needs medical assessment. A menu qEEG cannot rule out epilepsy or concussion. [Technical guidance](https://iqcb.org/wp-content/uploads/QEEG-Minimum-Guidelines-ECNS.pdf) · [Concussion guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/) |
+
+For follow-up, record what the person hoped would change, how often the problem occurred beforehand, what happened during the session, and what changed later. A person who wants better sleep can track time to fall asleep and next-day alertness. Ask about medication changes, illness or unusual sleep loss that could explain a change. A single comfortable session, a higher app score and sustained improvement at home answer different questions.
+
+# Understanding a qEEG recording and report
+
+An EEG is a recording of changes in electrical potential over time. Electrodes on the scalp sample signals relative to a reference. A qEEG report calculates measures from selected parts of that recording. What a clinician can say depends on how the EEG was recorded, what state the person was in, which data were usable and the clinical question.
+
+| What a person might see | What it describes | A useful question to ask |
+|---|---|---|
+| Absolute power | The amount of signal power in a frequency band, often reported in squared microvolts. | Which band, recording condition and scalp locations does this value describe? |
+| Relative power | The fraction of the analyzed power that falls in a band. A band's percentage can rise because another band's power fell. | Did absolute power change too? |
+| A dominant rhythm or peak frequency | A prominent rhythm under the stated conditions. The posterior dominant rhythm is typically assessed during relaxed wakefulness, including its response to eye opening. | Was the person fully awake, and was the rhythm visible in the original tracing? |
+| Asymmetry | A comparison between two locations or regions. Reference choice and muscle activity can affect the result. | Does the difference persist across clean segments? |
+| Coherence | A frequency-specific statistical relationship between recorded signals. The reference and spread of electrical signals across the scalp can influence it. | Does the interpretation account for how the electrodes and reference were arranged? |
+| A color map or z score | How far a particular value falls from a reference database mean. The legend, age comparison and analysis settings matter. | What does this color mean in *this* report, and how consistent is the finding? |
+| A source estimate such as LORETA | A model estimates possible sources of scalp signals. The spatial precision depends on the data and assumptions. | Is the finding supported by the original EEG and other clinical information? |
+
+Eye blinks can introduce slow activity near the front of the scalp. Jaw or forehead tension can add fast activity. Drowsiness changes rhythms even when the electrodes have excellent contact. That is why looking at a color map is only part of interpreting a qEEG. The clinician needs the underlying signal and the circumstances of the recording. [IQCB technical guidance](https://iqcb.org/wp-content/uploads/QEEG-Minimum-Guidelines-ECNS.pdf)
+
+**What can I learn?** A report can describe features that were present during the recording and whether they were consistent across conditions. Those observations can inform a conversation about training, the limits of the assessment or a referral. It cannot determine from a single pattern why a person has anxiety or attention problems. The American Academy of Neurology specifically advises against using the theta/beta ratio to confirm ADHD in routine practice. The American Clinical Neurophysiology Society found insufficient evidence to use qEEG to diagnose mild traumatic brain injury. [ADHD advisory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5135022/) · [mTBI guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/)
+
+**What am I paying for?** Ask about the actual package. Recording preparation and electrode placement take time. Afterward, someone reviews the raw signal, identifies usable segments, analyzes them and interprets the findings alongside the history. A report, results visit and repeat recording may have separate terms. The public Brain Spa site describes standalone services as self-pay and asks visitors to contact the practice for fees. [Practice information](https://neurotherapy.here/)
+
+**Do I need to stop a medication?** Record what you took and when, how you slept, and anything unusual about the day. Ask the practice for its preparation instructions. Medication changes belong with the prescriber. A website tool should never instruct someone to skip a prescribed dose to obtain a particular EEG result.
+
+## Image catalog
+
+Gallery: https://github.com/rindieeagle/neurotherapy-reference#image-gallery
+
+NewMind. NewMind training image from the practice menu. Verify the pictured hardware against the unit before using it as a setup diagram.
+https://neurotherapy.here/devices/newmind.webp
+
+Myndlift. Home EEG neurofeedback headband. Use for questions about wearing a headband during training.
+https://neurotherapy.here/devices/myndlift.webp
+
+Mendi. Mendi forehead headband used to measure changes in blood oxygenation.
+https://neurotherapy.here/devices/mendi.webp
+
+HeartMath. HeartMath Inner Balance image used on the practice menu. The ear sensor detects the pulse.
+https://neurotherapy.here/devices/heartmath.webp
+
+DAVID Premier. DAVID light-and-sound and ear-clip system. Check which mode is in use when describing a session.
+https://neurotherapy.here/devices/david.webp
+
+Neuradiant 1070. Office near-infrared helmet. Use for tPBM device recognition.
+https://neurotherapy.here/devices/neuradiant.webp
+
+Pulsetto. Neck-worn electrical stimulation device. This is the cervical device discussed for home use.
+https://neurotherapy.here/devices/pulsetto.webp
+
+inHarmony. Meditation Cushion used for seated music and vibration.
+https://neurotherapy.here/devices/inharmony.webp
+
+Brain Spa overview. Practice artwork for the Brain Spa and neurotherapy menu.
+https://neurotherapy.here/art/lounge.webp
+
+Brain training. Practice illustration for feedback-based training.
+https://neurotherapy.here/art/training.webp
+
+Targeted stimulation. Practice illustration for the stimulation menu.
+https://neurotherapy.here/art/stimulation.webp
+
+Sensory sessions. Practice illustration for sensory sessions.
+https://neurotherapy.here/art/sensory.webp
+
+Practice logo. Encouraging Results Counseling practice identity.
+https://neurotherapy.here/brand/encouraging-results-counseling.webp
+
+Flourish head. Practice brand illustration.
+https://neurotherapy.here/brand/flourish-head.webp
+
+Neurotherapy sun. Practice brand mark used on the website.
+https://neurotherapy.here/brand/neurotherapy-sun.webp
+
+Welcome. A profile with colored ribbons flowing past the ear. Use for an introductory conversation.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/01-welcome-listening-profile.png
+
+Brain illustration. A stylized golden brain. Use as general educational artwork.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/02-golden-brain.png
+
+EEG visual feedback. An eye surrounded by colored waves. Illustrates visual feedback during EEG training.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/03-eeg-visual-feedback.png
+
+Mendi and forehead sensing. A face with light centered on the forehead. Conceptual illustration of optical sensing.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/04-mendi-forehead-light.png
+
+HeartMath and pulse feedback. A heart with a wave crossing it. Use for heart rhythm and breathing practice.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/05-heartmath-heart-and-pulse.png
+
+Light stimulation. A profile facing rays of light. Concept art for the stimulation menu.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/06-stimulation-face-and-light.png
+
+Sound and sensation. An ear with colored waves. Use for sensory experiences.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/07-sensory-modulation-ear-and-sound.png
+
+Choosing an option. A hand above several colored paths. Use for comparing menu choices.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/08-choosing-options-guiding-hand.png
+
+Research. An open book with colored shapes rising from it. Use for evidence summaries.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/09-research-open-book.png
+
+Neurotherapy Menu cover. Cover of the practice's neurotherapy menu booklet.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/blumine-front-cover.png
+
+Brain and waves. A dark brain with multicolored waves entering and leaving the silhouette.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/brain-with-waves-flowing-in-and-out.png
+
+Flowing ribbons. A full-width ribbon illustration from the booklet.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/flowing-ribbons-full-artwork.png
+
+Neck illustration. A profile with a golden line descending through the neck. Decorative art; use a labeled anatomical source for nerve placement.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/golden-nerve-quiet-current.png
+
+Profile with a blue flourish. A left-facing profile with ribbons trailing to the right. Practice artwork.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/ivory-profile-with-sweeping-blue-flourish.png
+
+Seated sensory session. A seated figure against colorful waves. Illustration of a sensory session.
+https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/artwork/sensory-modulation-meditation-cushion.png
+
+## Screening rules (JSON)
+
+{
+  "version": "2026-12-06",
+  "status": "draft for clinical review",
+  "options": [
+    "newmind",
+    "myndlift",
+    "mendi",
+    "heartmath",
+    "ave",
+    "ces",
+    "tpbm",
+    "pulsetto",
+    "inharmony",
+    "qeeg"
+  ],
+  "responses": [
+    "yes",
+    "no",
+    "unsure",
+    "skip"
+  ],
+  "precedence": [
+    "urgent",
+    "suppress",
+    "hold",
+    "discuss",
+    "information_only"
+  ],
+  "missing_or_unsure": "hold each affected option for clarification; an unanswered urgent question does not establish an emergency",
+  "scope": "Ask only about options of interest; apply avoidance separately to each selected option. For a combined mode apply every component rule. No result grants clearance.",
+  "sources": {
+    "practice": "Intake crosswalk and routing section in this file",
+    "eeg": "client-consent-drafts.md",
+    "premier": "premier_manual_v1r9.pdf",
+    "pulsetto": "https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto",
+    "pulsetto-manual": "pulsetto_fcc.pdf",
+    "tpbm-model": "https://neuronic.com/getting-started/neuradiant-1070",
+    "tpbm-general": "https://neuronic.com/help-center/neuronic-help-center-find-your-answers?cat=about-neuronic",
+    "tpbm-practice": "Screening Checklist.md",
+    "cushion": "https://iaminharmony.com/pages/contraindications",
+    "hrv": "https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers",
+    "stroke": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+    "crisis": "https://988lifeline.org/get-help/",
+    "ces-consent": "Practice consent draft for option ces",
+    "heartmath-consent": "Practice consent draft for option heartmath",
+    "ave-consent": "Practice consent draft for option ave",
+    "inharmony-consent": "Practice consent draft for option inharmony",
+    "tpbm-consent": "Practice consent draft for option tpbm",
+    "mendi-consent": "Practice consent draft for option mendi"
+  },
+  "questions": [
+    {
+      "id": "urgent_now",
+      "question": "Are you having a possible medical emergency now, such as sudden trouble speaking, new one-sided weakness, or an immediate risk of harm to yourself or someone else?",
+      "basis": "Immediate danger takes priority over the menu.",
+      "sources": [
+        "stroke",
+        "crisis"
+      ],
+      "yes": {
+        "urgent": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "minor",
+      "question": "Is this inquiry for someone under 18?",
+      "basis": "Pulsetto adult-use guidance. Age, consent authority, fit and supervision require practice review for the other services.",
+      "sources": [
+        "pulsetto",
+        "tpbm-practice",
+        "practice"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ],
+        "hold": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "inharmony",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "avoidance",
+      "question": "Has a treating professional advised you to avoid the specific activity or device you are asking about?",
+      "basis": "Ask for each candidate separately.",
+      "sources": [
+        "practice",
+        "mendi-consent"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "mendi",
+          "heartmath",
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "seizures",
+      "question": "Have you ever had a seizure, including one triggered by flashing light, or been diagnosed with epilepsy?",
+      "basis": "Premier requires specialized supervision for AVE. Other methods have distinct assessment needs. A recording question belongs with the clinician.",
+      "sources": [
+        "premier",
+        "ave-consent",
+        "ces-consent",
+        "tpbm-practice",
+        "pulsetto",
+        "cushion",
+        "mendi-consent",
+        "eeg"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "ces",
+          "tpbm",
+          "pulsetto",
+          "inharmony",
+          "mendi",
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "unexplained_events",
+      "question": "Have you had unexplained blackouts or episodes of lost awareness, or been told an event may have been a nonepileptic seizure?",
+      "basis": "Clarify the event clinically. A PNES history alone does not establish epilepsy.",
+      "sources": [
+        "eeg",
+        "tpbm-practice",
+        "pulsetto",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "tpbm",
+          "pulsetto",
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "flicker",
+      "question": "Have flashing lights, moving screen images or patterned light ever caused a migraine, visual symptoms or marked discomfort?",
+      "basis": "Check the planned visual feedback and the person’s previous reactions.",
+      "sources": [
+        "ave-consent",
+        "eeg",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "newmind",
+          "myndlift",
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "flicker_sound",
+      "question": "Are you especially sensitive to sound, or have you felt distressed or disoriented during a light-and-sound or deep relaxation session?",
+      "basis": "Comfort and tolerance, including trauma-related reactions.",
+      "sources": [
+        "ave-consent",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "pacer",
+      "question": "Do you have a cardiac pacemaker?",
+      "basis": "The Premier CES warning and Pulsetto implant contraindication differ from HeartMath score interpretation.",
+      "sources": [
+        "premier",
+        "pulsetto",
+        "hrv",
+        "tpbm-practice",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "ces",
+          "pulsetto"
+        ],
+        "hold": [
+          "tpbm",
+          "inharmony"
+        ],
+        "discuss": [
+          "heartmath"
+        ]
+      }
+    },
+    {
+      "id": "electronic_implant",
+      "question": "Do you have another implanted electronic device, such as a defibrillator, cochlear implant or implanted stimulator?",
+      "basis": "Confirm type, location and compatibility.",
+      "sources": [
+        "pulsetto",
+        "ces-consent",
+        "tpbm-practice",
+        "inharmony-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ],
+        "hold": [
+          "ces",
+          "tpbm",
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "cranial_hardware",
+      "question": "Do you have metal implanted in your head, including metal in a brain stimulator? If you have an implant and do not know its material, choose Not sure.",
+      "basis": "Model-specific restriction. Do not assume compatibility based on metal type.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "neck_metal",
+      "question": "Do you have metal hardware or a stent in or near your neck?",
+      "basis": "Cervical device exclusion.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "other_stimulator",
+      "question": "Would you use another electrical stimulator or other electronic equipment on the neck at the same time?",
+      "basis": "Concurrent-use restriction. Verify the actual combination.",
+      "sources": [
+        "pulsetto",
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "neck_skin",
+      "question": "Is there a wound, rash, infection, swelling, surgical scar or medication patch where the neck electrodes would sit?",
+      "basis": "Placement restriction.",
+      "sources": [
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "suppress": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "ear_skin",
+      "question": "Are the earlobes cut, sunburned, irritated or recently scarred where the clips would sit?",
+      "basis": "Premier electrode placement restriction.",
+      "sources": [
+        "premier",
+        "ces-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "ces"
+        ]
+      }
+    },
+    {
+      "id": "head_wounds",
+      "question": "Is there an open wound on your head?",
+      "basis": "Manufacturer guidance and practice hold. Confirm location for contact sensors.",
+      "sources": [
+        "tpbm-general",
+        "tpbm-consent",
+        "mendi-consent",
+        "eeg"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "mendi",
+          "newmind",
+          "myndlift",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "forehead_skin",
+      "question": "Is your forehead irritated, infected or sunburned where the Mendi sensor would touch?",
+      "basis": "Use only on intact skin at the contact site.",
+      "sources": [
+        "mendi-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "mendi"
+        ]
+      }
+    },
+    {
+      "id": "skin_contact",
+      "question": "Do you have a skin sensitivity or allergy to sensor materials, gels or adhesives?",
+      "basis": "Clarify contact material and planned placement.",
+      "sources": [
+        "eeg",
+        "mendi-consent",
+        "tpbm-consent",
+        "pulsetto-manual"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "qeeg",
+          "mendi",
+          "tpbm",
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "sensory_light",
+      "question": "Are you unusually sensitive to red or near-infrared light, or does wearing a headband or helmet cause discomfort?",
+      "basis": "Optical and fit questions are separate from a history of seizures triggered by flashing light.",
+      "sources": [
+        "mendi-consent",
+        "tpbm-consent"
+      ],
+      "yes": {
+        "hold": [
+          "mendi",
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "pregnancy",
+      "question": "Are you pregnant or could you be pregnant?",
+      "basis": "Neuronic sources differ. Hold for resolution. Other manufacturers or practice consents request review.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-general",
+        "ces-consent",
+        "cushion",
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm",
+          "ces",
+          "inharmony",
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "photosensitizer",
+      "question": "Have you been told that a medicine, supplement or skin treatment you use increases sensitivity to light?",
+      "basis": "Confirm exact product with the prescriber or pharmacist.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "hyperthyroid",
+      "question": "Have you been diagnosed with an overactive thyroid, or do you have a thyroid condition whose type is unclear?",
+      "basis": "Model FAQ and general guidance differ.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-general"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "brain_bleed",
+      "question": "Have you had bleeding in the brain that is active, recent or of uncertain timing?",
+      "basis": "Neuronic advises against use. Pulsetto lists a history of brain bleeding among unevaluated conditions.",
+      "sources": [
+        "tpbm-model",
+        "pulsetto"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "cancer",
+      "question": "Do you have active cancer or a brain tumor?",
+      "basis": "Neuronic restriction. Pulsetto has not established safety in cancer. Any brain tumor also needs CES review.",
+      "sources": [
+        "tpbm-model",
+        "tpbm-consent",
+        "pulsetto",
+        "ces-consent"
+      ],
+      "yes": {
+        "suppress": [
+          "tpbm"
+        ],
+        "hold": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "brain_tumor",
+      "question": "Have you had a brain tumor, brain aneurysm or brain bleed at any point?",
+      "basis": "Clarify which finding applies and whether it is active.",
+      "sources": [
+        "pulsetto",
+        "ces-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "ces",
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "metastasis",
+      "question": "Have you been told you have cancer that has spread to other parts of your body?",
+      "basis": "inHarmony asks for medical consultation.",
+      "sources": [
+        "cushion",
+        "tpbm-model",
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony",
+          "pulsetto",
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "cancer_remission",
+      "question": "Have you been treated for cancer that is now in remission?",
+      "basis": "Pulsetto lists this among populations not evaluated.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "neck_history",
+      "question": "Have you had vagus nerve surgery in the neck, significant neck injury or an unusual neck anatomy?",
+      "basis": "Pulsetto safety and efficacy not established.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      }
+    },
+    {
+      "id": "head_injury",
+      "question": "Have you had a head or brain injury, brain surgery, stroke or new neurological symptoms?",
+      "basis": "Clinician clarifies timing, symptoms and underlying condition. Acute symptoms use the emergency route.",
+      "sources": [
+        "premier",
+        "eeg",
+        "tpbm-practice",
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "ave",
+          "ces",
+          "newmind",
+          "myndlift",
+          "tpbm",
+          "pulsetto",
+          "qeeg"
+        ]
+      }
+    },
+    {
+      "id": "neurological",
+      "question": "Do you have a significant neurological condition other than those already mentioned?",
+      "basis": "Further clinical review for these methods.",
+      "sources": [
+        "mendi-consent",
+        "tpbm-consent",
+        "inharmony-consent",
+        "ave-consent",
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "mendi",
+          "tpbm",
+          "inharmony",
+          "ave",
+          "ces"
+        ]
+      }
+    },
+    {
+      "id": "heart_lung",
+      "question": "Do you have significant heart or lung disease, or a history of heart attack or heart failure?",
+      "basis": "Review breathing tolerance, stimulation safety and cushion suitability.",
+      "sources": [
+        "pulsetto",
+        "heartmath-consent",
+        "inharmony-consent",
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "heartmath",
+          "inharmony",
+          "ces"
+        ]
+      }
+    },
+    {
+      "id": "bp_rhythm",
+      "question": "Have you had an irregular or unusually slow or fast heartbeat, abnormal ECG, long QT or uncontrolled high or low blood pressure?",
+      "basis": "Pulsetto lists cardiovascular precautions. Clarify which finding affects HRV interpretation.",
+      "sources": [
+        "pulsetto",
+        "hrv",
+        "heartmath-consent",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ],
+        "discuss": [
+          "heartmath",
+          "ave"
+        ]
+      }
+    },
+    {
+      "id": "faint",
+      "question": "Have you fainted, become dizzy with breathing exercises, or had marked lightheadedness when standing?",
+      "basis": "Clarify fainting and breathing tolerance.",
+      "sources": [
+        "heartmath-consent",
+        "pulsetto",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "heartmath",
+          "pulsetto",
+          "ave"
+        ]
+      }
+    },
+    {
+      "id": "interoception",
+      "question": "Does paying close attention to your breath or body bring on distress?",
+      "basis": "Discuss comfort and alternatives to paced breathing.",
+      "sources": [
+        "heartmath-consent"
+      ],
+      "yes": {
+        "hold": [
+          "heartmath"
+        ]
+      }
+    },
+    {
+      "id": "mood_sleep",
+      "question": "Have you had a recent major change in mood or sleep, a history of mania or psychosis, or distress after training?",
+      "basis": "Clinical review. Current danger takes precedence.",
+      "sources": [
+        "eeg",
+        "ave-consent",
+        "inharmony-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "newmind",
+          "myndlift",
+          "ave",
+          "inharmony",
+          "tpbm"
+        ]
+      }
+    },
+    {
+      "id": "psychiatric",
+      "question": "Is there a psychiatric history, current substance use, medication concern or heavy alcohol use that the clinician should review before a light-and-sound session?",
+      "basis": "DAVID manual calls for qualified supervision in these circumstances. Avoid use during intoxication.",
+      "sources": [
+        "premier",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave"
+        ]
+      }
+    },
+    {
+      "id": "clot",
+      "question": "Do you have a blood clot, deep vein thrombosis or active bleeding?",
+      "basis": "Manufacturer lists medical review for vibration. Clarify bleeding location and urgency.",
+      "sources": [
+        "cushion"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "inflammation",
+      "question": "Do you have an acute inflammatory condition or diagnosed low muscle tone?",
+      "basis": "Manufacturer caution.",
+      "sources": [
+        "cushion"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "surgery_balance",
+      "question": "Have you recently had surgery or a significant injury, or is it difficult to sit securely on a vibrating surface?",
+      "basis": "Cushion position, stability and recovery need review.",
+      "sources": [
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "vibration",
+      "question": "Does vibration cause pain or marked sensory discomfort?",
+      "basis": "A sensory preference can rule an option out for the visitor.",
+      "sources": [
+        "inharmony-consent"
+      ],
+      "yes": {
+        "hold": [
+          "inharmony"
+        ]
+      }
+    },
+    {
+      "id": "ces_tolerance",
+      "question": "Have you had vertigo or an unusual reaction to electrical stimulation?",
+      "basis": "ERC CES precautions.",
+      "sources": [
+        "ces-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ces"
+        ]
+      }
+    },
+    {
+      "id": "tpbm_extra",
+      "question": "Do you use a wearable medical device, take blood thinners, have a bleeding disorder, or have ongoing neurological treatment that the clinician should know about?",
+      "basis": "Practice precautions. Confirm device and medication individually.",
+      "sources": [
+        "tpbm-consent",
+        "tpbm-practice"
+      ],
+      "yes": {
+        "hold": [
+          "tpbm"
+        ]
+      }
+    }
+  ],
+  "setting_by_option": {
+    "newmind": {
+      "office": "listed",
+      "home": "confirm_with_practice"
+    },
+    "myndlift": {
+      "home": "listed"
+    },
+    "heartmath": {
+      "office": "listed",
+      "home": "practice_or_personal_sensor"
+    },
+    "mendi": {
+      "office": "listed",
+      "home": "personal_device"
+    },
+    "ave": {
+      "office": "listed",
+      "home": "requires_clinician_guide"
+    },
+    "ces": {
+      "office": "listed"
+    },
+    "tpbm": {
+      "office": "listed"
+    },
+    "pulsetto": {
+      "home": "device_for_discussion"
+    },
+    "inharmony": {
+      "office": "listed"
+    },
+    "qeeg": {
+      "office": "assessment"
+    }
+  },
+  "interest_topics": {
+    "EEG feedback with a clinician": [
+      "newmind",
+      "myndlift"
+    ],
+    "A focus exercise using a forehead sensor": [
+      "mendi"
+    ],
+    "Seeing a response to breathing practice": [
+      "heartmath"
+    ],
+    "Rhythmic visible light and sound": [
+      "ave"
+    ],
+    "Ear-clip electrical stimulation": [
+      "ces"
+    ],
+    "Near-infrared light from a helmet": [
+      "tpbm"
+    ],
+    "A neck-worn stimulation device": [
+      "pulsetto"
+    ],
+    "Music and vibration through a seat": [
+      "inharmony"
+    ],
+    "Understanding a brain map or assessment cost": [
+      "qeeg"
+    ]
+  },
+  "setting_source": "Practice setting notes in the device and assessment guide"
+}

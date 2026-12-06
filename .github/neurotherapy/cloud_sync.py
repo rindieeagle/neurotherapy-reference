@@ -3,6 +3,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
+import importlib
 import json
 import os
 from pathlib import Path
@@ -58,7 +59,7 @@ def request(url, params=None, content=None):
 def list_additions(folder, parent=Path()):
     """Enumerate actual children of the shared folder. Shortcuts are not followed."""
     params = {"q": f"'{file_id(folder)}' in parents and trashed=false", "pageSize": 100,
-              "fields": "nextPageToken,files(id,name,mimeType,version)"}
+              "fields": "nextPageToken,files(id,name,mimeType,modifiedTime,md5Checksum)"}
     seen = set()
     while True:
         result = json.loads(request(DRIVE, params))
@@ -88,7 +89,8 @@ def list_additions(folder, parent=Path()):
 def snapshot(config):
     def metadata(entry):
         name, ident = entry
-        data = json.loads(request(f"{DRIVE}/{file_id(ident)}", {"fields": "id,version,trashed,mimeType"}))
+        data = json.loads(request(f"{DRIVE}/{file_id(ident)}",
+                                  {"fields": "id,modifiedTime,md5Checksum,trashed,mimeType"}))
         if data.get("trashed") or data["mimeType"].startswith("application/vnd.google-apps."):
             raise ValueError(f"An expected publishing source changed type or was trashed: {name}")
         return Path(name), data
@@ -106,7 +108,7 @@ def snapshot(config):
 def fingerprint(files):
     digest = hashlib.sha256()
     for path, data in files:
-        digest.update(json.dumps([path.as_posix(), data["id"], data["version"]]).encode())
+        digest.update(json.dumps([path.as_posix(), data["id"], data["modifiedTime"], data.get("md5Checksum")]).encode())
     for code in sorted(STATE.parent.glob("*.py")):
         digest.update(code.read_bytes())
     return digest.hexdigest()
@@ -129,13 +131,15 @@ def download(root, files):
 def build(root, files):
     download(root, files)
     os.environ["NEUROTHERAPY_SOURCE_DIR"] = str(root)
-    from check_reference import verify_coverage, verify_examples
+    import check_reference
     from export_reference import public_bank, render
     from publication_assets import ADDITIONS, inventory
     from public_pages import build_pages, verify_pages
 
-    verify_coverage()
-    verify_examples()
+    # Re-read the screening bank when a source is edited during an earlier pass.
+    importlib.reload(check_reference)
+    check_reference.verify_coverage()
+    check_reference.verify_examples()
     bundle = inventory()
     images, additions, media = bundle
     bank = public_bank()
@@ -183,16 +187,25 @@ def main():
     config = json.loads(os.environ["NEUROTHERAPY_DRIVE_FILES"])
     if set(config["source_files"]) != CORE_FILES:
         raise ValueError("Expected the exact allowlist of maintained Drive source files")
-    files = snapshot(config)
-    source_revision = fingerprint(files)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     state_month = datetime.now(timezone.utc).strftime("%Y-%m")
-    if state.get("source_revision") != source_revision:
-        with tempfile.TemporaryDirectory(prefix="neurotherapy-drive-") as work:
-            pages, media = build(Path(work), files)
-            if snapshot(config) != files:
-                raise RuntimeError("Drive changed during the build. The next check will retry.")
-            write_generated(pages, media)
+    with tempfile.TemporaryDirectory(prefix="neurotherapy-drive-") as work:
+        root = Path(work) / "sources"
+        for _ in range(3):
+            files = snapshot(config)
+            source_revision = fingerprint(files)
+            if state.get("source_revision") == source_revision:
+                break
+            if root.exists():
+                shutil.rmtree(root)
+            pages, media = build(root, files)
+            if snapshot(config) == files:
+                write_generated(pages, media)
+                break
+            print("Drive changed during the build. Retrying with fresh source files.", flush=True)
+            time.sleep(3)
+        else:
+            raise RuntimeError("Drive did not settle after three reads. The next check will retry.")
     # One commit per month even without a content change keeps the public
     # repository active so GitHub does not suspend its scheduled workflow.
     if state.get("source_revision") != source_revision or state.get("checked_month") != state_month:

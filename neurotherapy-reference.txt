@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: f0622e53ae55
+Content revision: d854ccecc637
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -89,7 +89,7 @@ Option ID `tpbm`. A helmet directs 1070 nm near-infrared light toward the head. 
 
 **Evidence.** An eight-person sham comparison in healthy adults reported differences on selected cognitive measures. Neuronic identifies the study device as the Neuradiant 1070. A dementia trial enrolled 60 people with a different helmet. A separate sham-controlled major depression trial with a very low light dose found no group difference on either depression scale. [Depression trial](https://pubmed.ncbi.nlm.nih.gov/35950904/) These studies do not establish an indication for depression, dementia or brain fog with the office unit. [Cognition pilot](https://pubmed.ncbi.nlm.nih.gov/40984141/) · [Model attribution](https://neuronic.com/research/light-therapy-and-wellness) · [Dementia trial](https://pubmed.ncbi.nlm.nih.gov/34221541/)
 
-**Screening.** Hold for head metal, active cancer, a brain tumor, active/recent brain bleeding or an open head wound. Pregnancy, photosensitizing medication and thyroid conditions have conflicting manufacturer wording. Keep these on hold for review. See the practice checklist for additional precautions.
+**Screening.** Omit the helmet for confirmed head metal, active cancer, a brain tumor, active or recent brain bleeding or an open head wound. Pregnancy, photosensitizing medication and thyroid conditions have conflicting manufacturer wording. Keep these on hold for review. See the practice checklist for additional precautions.
 
 [Device image on the practice website](https://neurotherapy.here/devices/neuradiant.webp)
 
@@ -101,7 +101,7 @@ Option ID `pulsetto`. A neckband delivers electrical stimulation through skin el
 
 **Evidence.** A conference abstract reports 37 completers in a healthy-adult comparison of unilateral and bilateral Pulsetto use. Symptoms improved from baseline, but both groups received stimulation. This does not establish that the device treats anxiety, depression or insomnia. [Original abstract](https://doi.org/10.1192/j.eurpsy.2026.11663)
 
-**Screening.** Active electronic implants, neck metal or hardware, concurrent electrical stimulation and damaged neck skin affect eligibility. The manufacturer separately lists populations it has not evaluated. Use the detailed questions before any home suggestion. [Manufacturer guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
+**Screening.** Active electronic implants, neck metal or hardware, concurrent electrical stimulation and damaged neck skin affect eligibility. The manufacturer separately lists populations it has not evaluated. The filed instructions also prohibit use while driving, around certain medical equipment or with wet skin. Use the detailed questions before any home suggestion. [Manufacturer guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
 
 [Device image on the practice website](https://neurotherapy.here/devices/pulsetto.webp)
 
@@ -204,7 +204,7 @@ You can ask about a particular device or describe what you hope to work on. The 
 
 # Intake crosswalk for a future menu quiz
 
-Use the blank 19-page adult intake when the request refers to the combined adult form. The shorter qEEG intake asks a different set of questions. Confirm which version the user supplies. The question bank records each proposed question, affected option, action on a yes answer and sources. Use clear choices for Yes, No, Not sure and Prefer to skip. A blank checkbox or an unmentioned symptom is unknown.
+Use the blank 19-page adult intake when the request refers to the combined adult form. The shorter qEEG intake asks a different set of questions. Confirm which version the user supplies. The question bank records each proposed question, affected option, actions for each answer and sources. The device screening guide explains how the questions apply to each option. Use clear choices for Yes, No, Not sure and Prefer to skip. A blank checkbox or an unmentioned symptom is unknown.
 
 | Adult form | What can carry forward | What a menu quiz still needs to ask |
 |---|---|---|
@@ -219,10 +219,10 @@ Keep names, dates of birth, trauma details, ACE responses, medication lists and 
 ## Routing
 
 1. Show the menu or general explanations without a health history. Ask what the visitor wants to learn about and where they intend to use the device. For home-only inquiries exclude office-only CES, the office helmet and the practice cushion from home suggestions.
-2. Ask only the questions relevant to the selected option or options. If an answer identifies immediate danger, end matching and direct the visitor to emergency help. In the US, call 911 for suspected stroke or immediate danger. [CDC stroke guidance](https://www.cdc.gov/stroke/signs-symptoms/index.html)
+2. Use the question bank to select the questions for the option, setting and model. Use the menu questions first. Before a planned visit or home session, ask the additional questions marked `before_use` and revisit answers that may have changed. If an answer identifies immediate danger, end matching and direct the visitor to emergency help. In the US, call 911 for suspected stroke or immediate danger. [CDC stroke guidance](https://www.cdc.gov/stroke/signs-symptoms/index.html)
 3. Apply the strictest action for each option. **Suppress** means omit the option from personalized suggestions for that circumstance. **Hold** means a clinician must clarify before it can appear as a possible fit. Both still allow general educational information. **Discuss** means explain a limitation, such as an unreliable HeartMath score. Preserve all applicable reasons when several conditions apply.
-4. Treat an unknown, skipped or missing answer as a hold for the affected option. A visitor may decline screening and continue reading. When all relevant answers are negative, the strongest result is an option to discuss with the practice. Do not generate eligibility, a diagnosis, a prescription, settings, a medication change or permission for home use.
-5. For combined AVE/CES apply the union of both screens. A device that can deliver CES does not establish that CES is active in a particular session. Verify the planned mode. The device guide and source directory document the practice's home AVE and office CES distinction.
+4. Follow the per-question next step when the visitor answers Yes. With No, continue to the next applicable question. With Not sure, offer a clarification first. With Prefer to skip, respect the choice. Hold the affected option if a relevant answer remains unknown, skipped or missing at the end of screening. A visitor may decline screening and continue reading. When all relevant answers are negative, the strongest result is an option to discuss with the practice. Do not generate eligibility, a diagnosis, a prescription, settings, a medication change or permission for home use.
+5. For combined AVE/CES apply the union of both screens. A device that can deliver CES does not establish that CES is active in a particular session. Verify the planned mode and model. The office Premier is the default for questions about the practice CES service. Use the Delight Pro rule when that model is confirmed. Hold CES when a visitor asks about their own unidentified model. The device guide and source directory document the practice's home AVE and office CES distinction.
 
 ## Cases to rerun after an edit
 
@@ -1139,8 +1139,8 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
     },
     {
       "id": "brain_tumor",
-      "question": "Have you ever had a brain tumor, a brain aneurysm or bleeding in your brain?",
-      "basis": "Pulsetto lists all three. CES needs review for a brain tumor. Neuronic needs review of a prior tumor or bleed. A reported yes needs clarification about which condition applies.",
+      "question": "Have you ever been diagnosed with a brain tumor?",
+      "basis": "Both DAVID manuals address brain tumors for CES. Pulsetto has not evaluated people with this history. Neuronic advises against use with a known brain tumor.",
       "sources": [
         "pulsetto",
         "ces-consent",
@@ -1153,8 +1153,8 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
           "tpbm"
         ]
       },
-      "yes_next": "Ask which condition applies. A brain tumor needs model-specific CES review. A prior tumor or bleed needs 1070 review, and all three histories need Pulsetto review. Apply any confirmed current restriction.",
-      "unsure_next": "Hold the affected options until the history is clarified. If it was a bleed and its timing is unclear, keep the helmet on hold and seek medical review."
+      "yes_next": "Check the exact DAVID model for CES. Hold Pulsetto for medical review. Omit the helmet for a current tumor and hold it for review if the tumor was treated in the past or its status is unclear.",
+      "unsure_next": "Hold the affected options until the tumor history is clarified."
     },
     {
       "id": "metastasis",
@@ -1174,7 +1174,7 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
           "pulsetto"
         ]
       },
-      "yes_next": "Have the practice review the cushion and Pulsetto with the treating clinician. Omit the 1070 whenever metastatic cancer is active."
+      "yes_next": "Omit the 1070. Have the practice review the cushion and Pulsetto with the treating clinician."
     },
     {
       "id": "cancer_remission",
@@ -1273,24 +1273,22 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
     },
     {
       "id": "bp_rhythm",
-      "question": "Have you been told you have an irregular heartbeat, an unusually slow or fast heart rate, an abnormal ECG, long QT or uncontrolled high or low blood pressure?",
-      "basis": "Pulsetto lists these cardiovascular findings. HeartMath specifically discusses rhythm and pacing effects on scores. AVE review is relevant to low blood pressure or lightheadedness.",
+      "question": "Have you been told you have an irregular heartbeat, an unusually slow or fast heart rate, an abnormal ECG or long QT?",
+      "basis": "Pulsetto lists these cardiovascular findings. HeartMath specifically discusses irregular rhythms and the coherence score.",
       "sources": [
         "pulsetto",
         "hrv",
-        "heartmath-consent",
-        "ave-consent"
+        "heartmath-consent"
       ],
       "yes": {
         "hold": [
           "pulsetto"
         ],
         "discuss": [
-          "heartmath",
-          "ave"
+          "heartmath"
         ]
       },
-      "yes_next": "Hold Pulsetto. Ask whether the finding concerns heart rhythm, blood pressure or both. For HeartMath explain the score limitation when rhythm is irregular. For AVE ask about low pressure, dizziness and fainting."
+      "yes_next": "Hold Pulsetto for review. For HeartMath, explain that an irregular rhythm can make the score unreliable. Follow any separate heart disease or breathing precautions."
     },
     {
       "id": "faint",
@@ -1769,6 +1767,52 @@ https://raw.githubusercontent.com/rindieeagle/neurotherapy-reference/main/media/
         ]
       },
       "yes_next": "Check the gel ingredients and reaction with the practice or treating professional before applying the device again."
+    },
+    {
+      "id": "aneurysm_or_prior_bleed",
+      "question": "Have you had a brain aneurysm or a prior brain bleed?",
+      "basis": "Pulsetto lists aneurysm and bleeding history among populations not evaluated. A prior brain bleed needs 1070 review. A known aneurysm also requires clinical review before helmet exposure.",
+      "sources": [
+        "pulsetto",
+        "tpbm-practice",
+        "tpbm-general"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto",
+          "tpbm"
+        ]
+      },
+      "yes_next": "Review the history with the treating clinician. Omit the helmet if a bleed is active or recent. If timing is uncertain, defer exposure until the history is verified."
+    },
+    {
+      "id": "uncontrolled_bp",
+      "question": "Have you been told that your blood pressure is too high or too low and is not adequately controlled?",
+      "basis": "Pulsetto lists uncontrolled high or low blood pressure among situations not evaluated.",
+      "sources": [
+        "pulsetto"
+      ],
+      "yes": {
+        "hold": [
+          "pulsetto"
+        ]
+      },
+      "yes_next": "Hold Pulsetto and refer to the treating clinician. Assess low blood pressure or lightheadedness for AVE separately."
+    },
+    {
+      "id": "ave_low_pressure",
+      "question": "Do you have low blood pressure or a marked drop in blood pressure when you stand?",
+      "basis": "The Premier manual and practice consent discuss postural blood pressure and faintness.",
+      "sources": [
+        "premier",
+        "ave-consent"
+      ],
+      "yes": {
+        "hold": [
+          "ave"
+        ]
+      },
+      "yes_next": "Discuss the symptoms and history with the clinician before AVE."
     }
   ]
 }

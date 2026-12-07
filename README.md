@@ -17,6 +17,7 @@ Public device guides, evidence, screening questions, and images from Encouraging
 ## More guides
 
 - [Home training questions for a first consultation](docs/additions/Home%20training%20questions%20for%20a%20first%20consultation.gdoc.md)
+- [Client blurbs for the Brain Spa menu](docs/additions/client-blurbs.md)
 - [Device screening and what to do with the answers](docs/additions/device-screening-guide.md)
 - [Questions that change the menu discussion](docs/additions/device-selection-examples.md)
 - [Research by goal](docs/additions/evidence-by-goal.md)

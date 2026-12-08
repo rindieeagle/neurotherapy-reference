@@ -1,14 +1,14 @@
-# Brain Spa website copy
+# Neurotherapy website copy
 
 Drafts for practice review. These sections use the language and service arrangements described on the current site. Open the [device copy](device-marketing-copy.md) for exact names, safety language and image choices. [Copy library](marketing-copy.md) · [Practice details](practice-details.md)
 
 ## Homepage
 
-**Heading.** Brain Spa neurotherapy in Otsego
+**Heading.** Neurotherapy in Otsego
 
-If you’re curious about neurofeedback, light and sound, or what a brain map can tell you, start with what happens during each visit. You can see what the equipment looks like and what you’d be asked to do. Each page also covers what we’ll review before a session.
+Think of it as a spa for your brain. The menu includes neurofeedback, light and sound sessions, and music you can feel through a cushion. Each page explains what you do in a session and what we’ll go over before you try it.
 
-I’m Rindie Eagle, MA, LPCC. I offer the Brain Spa menu at Parasol Wellness Collaborative in Otsego, Minnesota. At a first visit we talk about what you’ve noticed and what you’ve tried. Then we can talk through the options. You can ask about costs and take time to decide.
+I’m Rindie Eagle, MA, LPCC. I offer neurotherapy at Parasol Wellness Collaborative in Otsego, Minnesota. At a first visit we talk about what you’ve noticed and what you’ve tried. Then we can talk through the options. You can ask about costs and take time to decide.
 
 **Buttons.** Browse the menu · Request a visit
 
@@ -28,7 +28,7 @@ I’m Rindie Eagle, MA, LPCC. I offer the Brain Spa menu at Parasol Wellness Col
 
 During EEG neurofeedback, a few small sensors pick up electrical activity at your scalp. You watch a video or listen to sound while the software follows a set of measurements in that signal. When those measurements meet the training target, something about the picture or sound changes.
 
-At the office, we use NewMind. The Brain Spa also lists Myndlift for home training, with a headset you buy separately and a weekly video check-in described in the home package. We talk through your health history and what an office or home session would involve. We also choose how to track any changes you want to see. [Neurofeedback page](https://www.neurotherapy.here/neurofeedback) · [Office and home comparison](https://www.neurotherapy.here/first-visit)
+At the office, we use NewMind. For home training, I offer Myndlift, with a headset you buy separately and a weekly video check-in described in the home package. We talk through your health history and what an office or home session would involve. We also choose how to track any changes you want to see. [Neurofeedback page](https://www.neurotherapy.here/neurofeedback) · [Office and home comparison](https://www.neurotherapy.here/first-visit)
 
 ## qEEG page
 
@@ -50,7 +50,7 @@ The report can describe patterns such as how much activity appears in a frequenc
 
 Bring the question you’re trying to answer. It could be about a device, something you’ve been noticing, or whether you’d be comfortable with the equipment. We’ll review health history, what you’ve already tried, and what the session would cost. You can ask to see the equipment and take time to decide. If you try a session, you can ask to stop.
 
-Standalone Brain Spa services are self-pay. Ask for the current session fee or package total and what it covers. Parasol discusses psychotherapy charges separately.
+Standalone neurotherapy services are self-pay. Ask for the current session fee or package total and what it covers. Parasol discusses psychotherapy charges separately.
 
 **Appointment text.** Request a visit through Parasol Wellness Collaborative. Ask for Rindie Eagle in Otsego and mention the service you want to discuss. [Request a visit](https://parasolwellness.com/appointment-request/)
 
@@ -65,7 +65,7 @@ Standalone Brain Spa services are self-pay. Ask for the current session fee or p
 | Future symptom-led quiz, health question requires review | This option needs a conversation with the practice before you consider trying it. You can read the general description or ask Rindie what information would help. |
 | Future symptom-led quiz, specific exclusion | Skip this option based on the answer you gave. You can speak with the practice if you’d like to talk through other options. |
 | Future symptom-led quiz, urgent situation | If you are having a medical emergency, call 911. |
-| Chat, appointment or fee inquiry | Standalone Brain Spa services are self-pay. Use the Parasol appointment form to ask for Rindie Eagle in Otsego, or ask the practice for the current fee and what it includes. |
+| Chat, appointment or fee inquiry | Standalone neurotherapy services are self-pay. Use the Parasol appointment form to ask for Rindie Eagle in Otsego, or ask the practice for the current fee and what it includes. |
 | Chat, personal EEG or medical history | Bring this question to the practice so Rindie can discuss it with you in context. You can use the appointment form to request a visit. |
 
 Use the future quiz wording with its applicable clinical rules after signoff. Urgent cases require the specific direction in the [structured screening rules](../screening.json). The chat can explain a service from the [prospective-client FAQ](../public-questions.md) and offer the practice link. Use the practice’s intake process for health history.
@@ -74,10 +74,10 @@ Use the future quiz wording with its applicable clinical rules after signoff. Ur
 
 | Page | Title | Description |
 |---|---|---|
-| Home | The Brain Spa \| Neurotherapy in Otsego, MN | Explore EEG neurofeedback, light and sound sessions, and qEEG with Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative. |
-| Brain training | Brain Training in Otsego, MN \| The Brain Spa | Learn what you see and do during EEG neurofeedback, Mendi forehead feedback and HeartMath breathing practice. |
-| Targeted stimulation | Light and Electrical Stimulation \| The Brain Spa | Learn how the near-infrared helmet, CES ear clips and Pulsetto neckband differ, and which safety questions to review. |
-| Sensory sessions | Light, Sound and Vibration Sessions \| The Brain Spa | Read what a DAVID light-and-sound session or an inHarmony cushion session feels like and what to ask before trying one. |
-| Neurofeedback | EEG Neurofeedback in Otsego, MN \| The Brain Spa | Compare in-office NewMind and guided Myndlift home training, from session length and equipment to what happens at a first visit. |
-| qEEG | qEEG Brain Mapping in Otsego, MN \| The Brain Spa | Find out how a qEEG is recorded, what a brain map measures, and what to ask about reports, results visits and fees. |
-| First visit | First Visit and Self-Pay Fees \| The Brain Spa | See what Rindie Eagle reviews at a first visit, how to ask about fees and what to include in a Parasol appointment request. |
+| Home | Neurotherapy in Otsego, MN | Explore EEG neurofeedback, light and sound sessions, and qEEG with Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative. |
+| Brain training | Brain Training in Otsego, MN | Learn what you see and do during EEG neurofeedback, Mendi forehead feedback and HeartMath breathing practice. |
+| Targeted stimulation | Light and Electrical Stimulation \| Neurotherapy in Otsego | Learn how the near-infrared helmet, CES ear clips and Pulsetto neckband differ, and which safety questions to review. |
+| Sensory sessions | Light, Sound and Vibration Sessions \| Neurotherapy in Otsego | Read what a DAVID light-and-sound session or an inHarmony cushion session feels like and what to ask before trying one. |
+| Neurofeedback | EEG Neurofeedback in Otsego, MN | Compare in-office NewMind and guided Myndlift home training, from session length and equipment to what happens at a first visit. |
+| qEEG | qEEG Brain Mapping in Otsego, MN | Find out how a qEEG is recorded, what a brain map measures, and what to ask about reports, results visits and fees. |
+| First visit | First Visit and Self-Pay Fees \| Neurotherapy in Otsego | See what Rindie Eagle reviews at a first visit, how to ask about fees and what to include in a Parasol appointment request. |

@@ -16,7 +16,7 @@ A map alone cannot diagnose either condition. For example, the American Academy 
 
 ### Why does a qEEG cost more than the recording time suggests?
 
-The recording is one part of the assessment. Preparing the sensors, getting a usable recording, checking the raw EEG for interference and interpreting the measurements all take time. Ask what the quoted fee includes. A written report, a visit to discuss results and a later recording are separate things to ask about when comparing prices. The Brain Spa site lists standalone services as self-pay and directs visitors to ask for the current fee. [Practice fees and contact](https://neurotherapy.here/)
+The recording is one part of the assessment. Preparing the sensors, getting a usable recording, checking the raw EEG for interference and interpreting the measurements all take time. Ask what the quoted fee includes. A written report, a visit to discuss results and a later recording are separate things to ask about when comparing prices. The practice website lists standalone services as self-pay and directs visitors to ask for the current fee. [Practice fees and contact](https://neurotherapy.here/)
 
 ### Do I have to start with a brain map?
 

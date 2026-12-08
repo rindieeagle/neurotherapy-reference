@@ -1,6 +1,6 @@
-# Brain Spa website and marketing copy
+# Neurotherapy website and marketing copy
 
-This is the copy library for Encouraging Results Counseling's Brain Spa menu. The entries are drafts for practice review, dated December 8, 2026. For wording that is already live, use the linked practice pages. Reuse the reviewed wording for its intended channel once it has been approved.
+This is the copy library for Encouraging Results Counseling’s neurotherapy services. The entries are drafts for practice review, dated December 8, 2026. For wording that is already live, use the linked practice pages. Reuse the reviewed wording for its intended channel once it has been approved.
 
 | I need to write | Start here |
 |---|---|
@@ -15,4 +15,4 @@ This is the copy library for Encouraging Results Counseling's Brain Spa menu. Th
 
 Use the same device name and factual description across formats. Write the difference a person can see or feel. Keep the specific safety language with any copy that invites people to try a device. The device page identifies which warnings apply to its model and setting. For research, check the original study before adapting the wording. Quote fees and package details from the practice at the time of inquiry.
 
-Use **The Brain Spa** for the menu and **Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative in Otsego, Minnesota** when identifying the clinician and location. Use **Request a visit** as the appointment button. [Practice website](https://www.neurotherapy.here/) · [Appointment request](https://parasolwellness.com/appointment-request/)
+Use **Neurotherapy in Otsego** for a page heading and **Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative in Otsego, Minnesota** to identify the clinician and location. In client copy, use “like a brain spa” or “a spa for your brain” as a comparison. Use the service name or device name for titles, listings and referrals. Use **Request a visit** as the appointment button. [Practice website](https://www.neurotherapy.here/) · [Appointment request](https://parasolwellness.com/appointment-request/)

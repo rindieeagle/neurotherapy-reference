@@ -1,4 +1,4 @@
-# Client blurbs for the Brain Spa menu
+# Client blurbs for the neurotherapy menu
 
 For shorter menu cards, website FAQs and captions, see [device marketing copy](device-marketing-copy.md). Pick photos and artwork from the [image guide](../image-guide.md).
 

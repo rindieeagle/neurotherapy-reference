@@ -18,7 +18,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Menu card.** Use a headset and an app for EEG neurofeedback at home, with a weekly video check-in through the practice’s home package.
 
-**Website.** Myndlift is the home option on the Brain Spa menu. I show you how to put the sensors on and see whether the app is picking up a usable signal. During training, a video or game changes as you go. The practice describes home sessions of 15 to 30 minutes and a weekly video check-in. You buy the headset separately. Tell me if you’ve had a seizure, a recent head injury, or symptoms triggered by screens. Pause and contact the practice if you feel worse after training. [First visit and home training](https://www.neurotherapy.here/first-visit)
+**Website.** Myndlift is the home option on the neurotherapy menu. I show you how to put the sensors on and see whether the app is picking up a usable signal. During training, a video or game changes as you go. The practice describes home sessions of 15 to 30 minutes and a weekly video check-in. You buy the headset separately. Tell me if you’ve had a seizure, a recent head injury, or symptoms triggered by screens. Pause and contact the practice if you feel worse after training. [First visit and home training](https://www.neurotherapy.here/first-visit)
 
 **FAQ. What comes with the home option?** The published home package includes a weekly video check-in. The headset is purchased separately. Ask for the current total and who to contact if you run into a sensor problem or notice a change after training.
 

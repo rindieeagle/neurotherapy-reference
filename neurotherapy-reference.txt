@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: 00b9da530b6a
+Content revision: 8bed8358e71c
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -28,7 +28,7 @@ For a general service post, use the [neurotherapy overview artwork](https://neur
 
 # Device and assessment guide
 
-Reviewed 12-06-2026. The site groups NewMind and Myndlift under EEG neurofeedback. The entries below separate their delivery arrangements, and separate the two DAVID modes because their safety questions differ. A reason to ask about a method is distinct from a medical indication. The evidence notes identify what was actually studied. [Practice menu](https://neurotherapy.here/) · Screening questions
+Reviewed 12-06-2026. The site groups NewMind and Myndlift under EEG neurofeedback. The entries below separate their delivery arrangements, and separate the two DAVID modes because their safety questions differ. A reason to ask about a method is distinct from a medical indication. The evidence notes identify what was actually studied. [Practice menu](https://neurotherapy.here/) · Screening questions · What happens during each kind of session
 
 ## NewMind EEG neurofeedback
 
@@ -213,7 +213,7 @@ Draft answers for practice review, checked 12-06-2026. This file contains public
 
 ### What is neurofeedback?
 
-Small sensors on your scalp measure electrical activity. During EEG neurofeedback, a computer uses part of that signal to change what you see or hear. For example, the picture in a video may change as the signal meets a training target. The scalp sensors record the signal. There is no electrical stimulation through those sensors. The clinician chooses what to train and reviews how you feel and function over time. [Brain training menu](https://neurotherapy.here/menu/brain-training)
+Neurofeedback is a noninvasive way to practice regulating a signal related to brain activity. In EEG neurofeedback, small sensors on your scalp record electrical activity. The sensors only record. A computer uses part of that signal to change a picture or sound as you practice. Think of it like practicing a physical skill. Feedback helps you learn as you go. We look at how the signal changes during training and what you notice outside the session. What neurofeedback is and how it fits with other neurotherapies · [Neurofeedback research consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/)
 
 ### What can a qEEG tell me about my brain?
 
@@ -646,6 +646,7 @@ This is the copy library for Encouraging Results Counseling’s neurotherapy ser
 |---|---|
 | A website page, listing preview, quiz handoff or general FAQ | [Website copy](website-copy.md) |
 | A specific device card, service description, FAQ or social caption | [Device copy](device-marketing-copy.md) or the [device index](../options.md) |
+| A definition of neurofeedback or a comparison of neurotherapy methods | [Neurofeedback and other neurotherapies](neurofeedback-and-neurotherapy.md) |
 | A longer description for a client or handout | [Client blurbs](client-blurbs.md) |
 | An email, referral note, print piece or general social post | [Outreach copy](outreach-copy.md) |
 | A photo, illustration, help with captions or permission guidance | [Standard images](../image-guide.md) |
@@ -656,6 +657,45 @@ This is the copy library for Encouraging Results Counseling’s neurotherapy ser
 Use the same device name and factual description across formats. Write the difference a person can see or feel. Keep the specific safety language with any copy that invites people to try a device. The device page identifies which warnings apply to its model and setting. For research, check the original study before adapting the wording. Quote fees and package details from the practice at the time of inquiry.
 
 Use **Neurotherapy in Otsego** for a page heading and **Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative in Otsego, Minnesota** to identify the clinician and location. In client copy, use “like a brain spa” or “a spa for your brain” as a comparison. Use the service name or device name for titles, listings and referrals. Use **Request a visit** as the appointment button. [Practice website](https://www.neurotherapy.here/) · [Appointment request](https://parasolwellness.com/appointment-request/)
+
+# What neurofeedback is and how it fits with other neurotherapies
+
+## What is neurofeedback?
+
+Neurofeedback is a noninvasive way to practice regulating a signal related to brain activity. In EEG neurofeedback, small sensors on your scalp record electrical activity. A computer turns part of that signal into feedback you can see or hear as you practice. A video might brighten when the signal meets the training target.
+
+Think of it like practicing a physical skill. Feedback helps you learn as you go. In many EEG protocols, the software makes the picture or sound respond when the signal moves in the target direction. That gives the person repeated chances to learn. The clinician can check whether the signal changes during training and whether anything the person wants to work on changes in daily life. Those are two separate measures. [Neurofeedback research consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/)
+
+## What happens during each option?
+
+| What you do | What the equipment does | Examples from the practice |
+|---|---|---|
+| Practice with feedback from a brain signal | A sensor records a signal. The software uses it to change what you see or hear. | NewMind and Myndlift use electrical activity recorded at the scalp. Mendi uses light to estimate changes in blood oxygenation near the forehead. |
+| Practice with feedback from your body | A sensor measures a body signal and makes it easier to notice. | HeartMath shows how the time between heartbeats changes while you breathe. |
+| Receive light or electrical stimulation | A device delivers light or a low electrical current during the session. | The Neuradiant helmet delivers near-infrared light. DAVID CES uses earlobe clips. Pulsetto is a home neckband you can ask the practice about. |
+| Listen to or feel a sensory pattern | A device delivers a pattern of light, sound or vibration. | DAVID AVE delivers patterned light and sound. The inHarmony cushion turns the bass in music into vibration you can feel through the seat. |
+| Have a recording taken for assessment | Sensors record electrical activity. A clinician reviews the signal and explains the findings afterward. | qEEG brain mapping. |
+
+The menu puts light and sound sessions under sensory options because that describes what you experience. Rhythmic light and sound also act as sensory stimulation. The AVE program supplies the rhythm. In EEG neurofeedback, the feedback changes in response to what the sensors record. [Device index](../options.md) · [Photic stimulation research](../photic-stimulation.md) · [Device screening and answers](device-screening-guide.md)
+
+## Terms you may see in training or research
+
+| Term | Meaning |
+|---|---|
+| Biofeedback and neurofeedback | Biofeedback gives you information about a body signal. Neurofeedback is a type of biofeedback that uses a signal related to brain activity. Heart rate variability (HRV) biofeedback uses timing between heartbeats. |
+| Brain-computer interface and operant conditioning | In neurofeedback, software translates a measured signal into feedback in real time or near real time. In protocols that use operant conditioning, the feedback depends on how the signal moves relative to a target. The person may learn the pattern without deliberately changing a specific brain wave. [Research consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/) |
+| ILF, ISF and SCP | Infra-low frequency (ILF), infra-slow frequency (ISF) and slow cortical potential (SCP) refer to specific families of EEG training. Use the name of the protocol actually described. Research on one protocol has its own methods and findings. [Research consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/) |
+| Real-time fMRI and optical feedback | Real-time functional MRI can provide feedback based on blood oxygenation changes measured by a scanner. Optical methods such as functional near-infrared spectroscopy (fNIRS) use light to estimate changes in blood oxygenation. Hemoencephalography (HEG) refers to related blood-flow or oxygenation feedback approaches. For an optical device, check whether it is measuring a signal for feedback or delivering light for stimulation. [fNIRS feedback experiment](https://pubmed.ncbi.nlm.nih.gov/29782968/) · [Real-time fMRI experiment](https://pubmed.ncbi.nlm.nih.gov/14741680/) |
+| Electrical and magnetic stimulation | Transcranial electrical stimulation (tES) includes direct-current (tDCS) and alternating-current (tACS) approaches. Repetitive transcranial magnetic stimulation (rTMS) uses an external magnetic coil. Pulsed electromagnetic field (PEMF) devices deliver changing magnetic fields. Techniques that use equipment outside the body can deliver energy and still be noninvasive. Electroconvulsive therapy (ECT) is a distinct medical procedure performed under anesthesia. [Electrical stimulation terminology](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851475/) · [NIMH brain stimulation guide](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies) |
+| LENS and optogenetics | The Low Energy Neurofeedback System (LENS) couples an EEG measurement with delivery of a signal. Ordinary EEG feedback through a screen or speakers works differently. Optogenetics uses light-responsive cells to study or control specific circuits in research. A light eyeset or near-infrared helmet uses a different process. [LENS description by its developer](https://bcbtherapy.com/Portals/0/PDF/LENS-by-LEN-OCHS.pdf) · [Optogenetics research](https://doi.org/10.1038/nn1525) |
+
+Noninvasive describes how equipment is used. It leaves separate questions about whether a device delivers stimulation, whether it requires medical supervision, and what screening applies. The broader methods in the glossary provide context. Check the practice menu for current offerings.
+
+## Neuroplasticity, neuromodulation and symptoms
+
+**Neuroplasticity** is the nervous system’s capacity to change throughout life. Change can involve connections between cells (synapses), how neurons respond, and myelin, the insulation around many nerve fibers. These are examples of how the nervous system changes. An EEG training signal alone can’t show which of those changes took place. [Synaptic changes during motor learning](https://pubmed.ncbi.nlm.nih.gov/19946267/) · [Myelin and motor learning study](https://pubmed.ncbi.nlm.nih.gov/25324381/)
+
+**Neuromodulation** refers to changing activity in the nervous system. Use the more specific term whenever you know how the device works. Feeling foggy, for example, gives us a reason to ask what is happening and when. An EEG may add observations. Understanding the cause takes more than matching a symptom to a pattern. If we train, we can agree on what to look for in daily life, such as how often you lose your place while reading. [Questions about qEEG and symptoms](../public-questions.md) · [Interpreting the research](interpreting-the-research.md)
 
 # Neurotherapy emails, referrals and posts
 
@@ -805,6 +845,8 @@ I’m Rindie Eagle, MA, LPCC. I offer neurotherapy at Parasol Wellness Collabora
 
 ## Menu sections
 
+See [what happens during each option](neurofeedback-and-neurotherapy.md#what-happens-during-each-option) for a comparison of feedback, stimulation, sensory sessions and qEEG.
+
 **Brain training.** A sensor picks up a signal while you practice. During EEG neurofeedback, the feedback changes in response to electrical activity recorded at the scalp. Mendi follows a signal near the forehead. HeartMath shows changes in the timing of your heartbeats as you breathe.
 
 **Targeted stimulation.** You sit while a device delivers light or a low electrical current. The helmet, ear clips and neckband each have their own purpose and precautions. See which ones we use in the office and which one is a home device you can ask us about.
@@ -817,7 +859,7 @@ I’m Rindie Eagle, MA, LPCC. I offer neurotherapy at Parasol Wellness Collabora
 
 **Heading.** EEG neurofeedback in the office or at home
 
-During EEG neurofeedback, a few small sensors pick up electrical activity at your scalp. You watch a video or listen to sound while the software follows a set of measurements in that signal. When those measurements meet the training target, something about the picture or sound changes.
+Neurofeedback is a noninvasive way to practice regulating a signal related to brain activity. In EEG neurofeedback, small sensors on your scalp record electrical activity. The computer uses part of that signal to change a picture or sound as you practice. Think of it like practicing a physical skill. Feedback helps you learn as you go. We look at what changes during training and what you notice outside the session. [How neurofeedback works](neurofeedback-and-neurotherapy.md#what-is-neurofeedback)
 
 At the office, we use NewMind. For home training, I offer Myndlift, with a headset you buy separately and a weekly video check-in described in the home package. We talk through your health history and what an office or home session would involve. We also choose how to track any changes you want to see. [Neurofeedback page](https://www.neurotherapy.here/neurofeedback) · [Office and home comparison](https://www.neurotherapy.here/first-visit)
 

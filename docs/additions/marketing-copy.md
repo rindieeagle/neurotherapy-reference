@@ -6,6 +6,7 @@ This is the copy library for Encouraging Results Counseling’s neurotherapy ser
 |---|---|
 | A website page, listing preview, quiz handoff or general FAQ | [Website copy](website-copy.md) |
 | A specific device card, service description, FAQ or social caption | [Device copy](device-marketing-copy.md) or the [device index](../options.md) |
+| A definition of neurofeedback or a comparison of neurotherapy methods | [Neurofeedback and other neurotherapies](neurofeedback-and-neurotherapy.md) |
 | A longer description for a client or handout | [Client blurbs](client-blurbs.md) |
 | An email, referral note, print piece or general social post | [Outreach copy](outreach-copy.md) |
 | A photo, illustration, help with captions or permission guidance | [Standard images](../image-guide.md) |

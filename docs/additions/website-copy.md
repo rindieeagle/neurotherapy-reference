@@ -14,6 +14,8 @@ I’m Rindie Eagle, MA, LPCC. I offer neurotherapy at Parasol Wellness Collabora
 
 ## Menu sections
 
+See [what happens during each option](neurofeedback-and-neurotherapy.md#what-happens-during-each-option) for a comparison of feedback, stimulation, sensory sessions and qEEG.
+
 **Brain training.** A sensor picks up a signal while you practice. During EEG neurofeedback, the feedback changes in response to electrical activity recorded at the scalp. Mendi follows a signal near the forehead. HeartMath shows changes in the timing of your heartbeats as you breathe.
 
 **Targeted stimulation.** You sit while a device delivers light or a low electrical current. The helmet, ear clips and neckband each have their own purpose and precautions. See which ones we use in the office and which one is a home device you can ask us about.
@@ -26,7 +28,7 @@ I’m Rindie Eagle, MA, LPCC. I offer neurotherapy at Parasol Wellness Collabora
 
 **Heading.** EEG neurofeedback in the office or at home
 
-During EEG neurofeedback, a few small sensors pick up electrical activity at your scalp. You watch a video or listen to sound while the software follows a set of measurements in that signal. When those measurements meet the training target, something about the picture or sound changes.
+Neurofeedback is a noninvasive way to practice regulating a signal related to brain activity. In EEG neurofeedback, small sensors on your scalp record electrical activity. The computer uses part of that signal to change a picture or sound as you practice. Think of it like practicing a physical skill. Feedback helps you learn as you go. We look at what changes during training and what you notice outside the session. [How neurofeedback works](neurofeedback-and-neurotherapy.md#what-is-neurofeedback)
 
 At the office, we use NewMind. For home training, I offer Myndlift, with a headset you buy separately and a weekly video check-in described in the home package. We talk through your health history and what an office or home session would involve. We also choose how to track any changes you want to see. [Neurofeedback page](https://www.neurotherapy.here/neurofeedback) · [Office and home comparison](https://www.neurotherapy.here/first-visit)
 

@@ -4,7 +4,7 @@ Draft answers for practice review, checked 12-06-2026. This file contains public
 
 ### What is neurofeedback?
 
-Small sensors on your scalp measure electrical activity. During EEG neurofeedback, a computer uses part of that signal to change what you see or hear. For example, the picture in a video may change as the signal meets a training target. The scalp sensors record the signal. There is no electrical stimulation through those sensors. The clinician chooses what to train and reviews how you feel and function over time. [Brain training menu](https://neurotherapy.here/menu/brain-training)
+Neurofeedback is a noninvasive way to practice regulating a signal related to brain activity. In EEG neurofeedback, small sensors on your scalp record electrical activity. The sensors only record. A computer uses part of that signal to change a picture or sound as you practice. Think of it like practicing a physical skill. Feedback helps you learn as you go. We look at how the signal changes during training and what you notice outside the session. [What neurofeedback is and how it fits with other neurotherapies](additions/neurofeedback-and-neurotherapy.md) · [Neurofeedback research consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/)
 
 ### What can a qEEG tell me about my brain?
 

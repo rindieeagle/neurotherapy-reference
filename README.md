@@ -24,6 +24,7 @@ Public device guides, evidence, screening questions, and images from Encouraging
 - [Research by goal](docs/additions/evidence-by-goal.md)
 - [Matching an evidence claim to the service](docs/additions/interpreting-the-research.md)
 - [Neurotherapy website and marketing copy](docs/additions/marketing-copy.md)
+- [What neurofeedback is and how it fits with other neurotherapies](docs/additions/neurofeedback-and-neurotherapy.md)
 - [Neurotherapy emails, referrals and posts](docs/additions/outreach-copy.md)
 - [Booking and what the practice offers](docs/additions/practice-details.md)
 - [What happens during a session and what to report afterward](docs/additions/sessions-and-follow-up.md)

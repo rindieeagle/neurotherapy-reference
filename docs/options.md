@@ -1,6 +1,6 @@
 # Device and assessment guide
 
-Reviewed 12-06-2026. The site groups NewMind and Myndlift under EEG neurofeedback. The entries below separate their delivery arrangements, and separate the two DAVID modes because their safety questions differ. A reason to ask about a method is distinct from a medical indication. The evidence notes identify what was actually studied. [Practice menu](https://neurotherapy.here/) · [Screening questions](screening.md)
+Reviewed 12-06-2026. The site groups NewMind and Myndlift under EEG neurofeedback. The entries below separate their delivery arrangements, and separate the two DAVID modes because their safety questions differ. A reason to ask about a method is distinct from a medical indication. The evidence notes identify what was actually studied. [Practice menu](https://neurotherapy.here/) · [Screening questions](screening.md) · [What happens during each kind of session](additions/neurofeedback-and-neurotherapy.md#what-happens-during-each-option)
 
 ## Find a device or assessment
 

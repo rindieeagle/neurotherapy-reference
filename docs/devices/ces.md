@@ -10,4 +10,8 @@ Option ID `ces`. Ear clips deliver a small pulsed electrical current. Someone as
 
 [Device image on the practice website](https://neurotherapy.here/devices/david.webp)
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#david-ear-clip-stimulation-ces) · [Website and social copy](../additions/device-marketing-copy.md#david-ear-clip-stimulation-ces) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#ces-with-ear-clips) · [Research by goal](../additions/evidence-by-goal.md)
+
 [Back to the device index](../options.md)

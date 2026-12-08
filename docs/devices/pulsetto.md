@@ -10,4 +10,8 @@ Option ID `pulsetto`. A neckband delivers electrical stimulation through skin el
 
 [Device image on the practice website](https://neurotherapy.here/devices/pulsetto.webp)
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#pulsetto-neckband) · [Website and social copy](../additions/device-marketing-copy.md#pulsetto-neckband) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#pulsetto-neckband) · [Research by goal](../additions/evidence-by-goal.md)
+
 [Back to the device index](../options.md)

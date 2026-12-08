@@ -6,4 +6,8 @@ Option ID `qeeg`. A multichannel EEG recording measures electrical activity at t
 
 **Before a recording.** Use the practice intake and day-of screener. Ask about recent changes affecting the recording and clinical questions that need a medical EEG or other evaluation. Never add provocative flashing-light testing to a routine qEEG from an AVE request. [Cost and brain-map answers](../public-questions.md) · Blank forms and prep packet
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#qeeg-brain-mapping) · [Website and social copy](../additions/device-marketing-copy.md#qeeg-brain-mapping) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#qeeg-assessment) · [Research by goal](../additions/evidence-by-goal.md) · [Brain map explainer](../additions/understanding-a-brain-map.md)
+
 [Back to the device index](../options.md)

@@ -10,4 +10,8 @@ Option ID `mendi`. A forehead headband measures changes in oxygenated blood usin
 
 [Device image on the practice website](https://neurotherapy.here/devices/mendi.webp)
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#mendi-forehead-feedback) · [Website and social copy](../additions/device-marketing-copy.md#mendi-forehead-feedback) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#mendi-fnirs) · [Research by goal](../additions/evidence-by-goal.md)
+
 [Back to the device index](../options.md)

@@ -10,4 +10,8 @@ Option ID `newmind`. Sensors on the scalp measure electrical activity. Video or 
 
 [Device image on the practice website](https://neurotherapy.here/devices/newmind.webp)
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#newmind-eeg-neurofeedback) · [Website and social copy](../additions/device-marketing-copy.md#newmind-eeg-neurofeedback) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#newmind-eeg-neurofeedback) · [Research by goal](../additions/evidence-by-goal.md)
+
 [Back to the device index](../options.md)

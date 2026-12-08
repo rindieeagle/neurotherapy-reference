@@ -10,4 +10,8 @@ Option ID `tpbm`. A helmet directs 1070 nm near-infrared light toward the head. 
 
 [Device image on the practice website](https://neurotherapy.here/devices/neuradiant.webp)
 
+**Client and marketing materials**
+
+[Client blurb](../additions/client-blurbs.md#neuradiant-1070-near-infrared-helmet) · [Website and social copy](../additions/device-marketing-copy.md#neuradiant-1070-near-infrared-helmet) · [Standard images](../image-guide.md#standard-images-for-neurotherapy-posts-and-explainers) · [Screening and answer guidance](../additions/device-screening-guide.md#neuradiant-1070-helmet) · [Research by goal](../additions/evidence-by-goal.md)
+
 [Back to the device index](../options.md)

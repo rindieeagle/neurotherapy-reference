@@ -12,7 +12,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Social.** During EEG neurofeedback, the picture or sound can change while you sit and watch. The software uses the signal picked up by the scalp sensors to change the feedback. One of the things we talk about before starting is what you’d look for in an ordinary week to see whether the training is doing something you care about.
 
-**Image.** Use the practice EEG feedback illustration for this post. Suggested alt text “Illustration of a person with scalp sensors watching a video.” The catalog’s NewMind photo shows the home trainer. Confirm equipment before using that photo in an office caption. [Client blurb](client-blurbs.md#newmind-eeg-neurofeedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/newmind.md)
+**Image.** Use the practice EEG feedback illustration for this post. Suggested alt text “Illustrated eye surrounded by colored waves.” The catalog’s NewMind photo shows the home trainer. Confirm equipment before using that photo in an office caption. [Client blurb](client-blurbs.md#newmind-eeg-neurofeedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/newmind.md)
 
 ## Myndlift home EEG neurofeedback
 
@@ -32,11 +32,11 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Website.** Mendi uses light sensors to estimate changes in blood oxygenation near your forehead. The app uses the signal to move a ball while you pay attention to the exercise. Trying it in the office gives you a chance to see how the band fits and what the exercise is like. Tell me about light sensitivity or a seizure history, and wait if you have broken or irritated skin where the band would sit.
 
-**FAQ. What does the Mendi score tell me?** The score comes from how the signal changed during the exercise. If you want to know how you’re doing with focus in daily life, pick a task you can follow over time. The app score alone can’t answer that question. [Mendi measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
+**FAQ. What does the Mendi score tell me?** The score comes from how the signal changed during the exercise. To see whether focusing gets easier in daily life, pick a task you can follow over time. You might track how often you lose your place when you’re reading. [Mendi measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
 
 **Social.** With Mendi, you wear a band across your forehead and watch a ball move in the app. The band senses changes in blood oxygenation near the forehead. There’s an office trial if you want to know how the band feels and what you’d be doing with it before you buy one.
 
-**Image.** Use the forehead-sensing illustration. Suggested alt text “Illustration showing where the Mendi headband sits on the forehead.” [Client blurb](client-blurbs.md#mendi-forehead-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/mendi.md)
+**Image.** Use the forehead-sensing illustration. Suggested alt text “Illustrated face with light centered on the forehead.” [Client blurb](client-blurbs.md#mendi-forehead-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/mendi.md)
 
 ## HeartMath breathing and pulse feedback
 
@@ -46,7 +46,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **FAQ. Do I need an ear sensor to practice at home?** You can do the breathing exercise on its own. The sensor adds feedback while you practice. If focusing on your breath tends to make you feel worse, bring that up before trying it. [HeartMath rhythm guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
 
-**Social.** If you’ve ever been told to slow down your breathing and wondered what that changes, HeartMath gives you something to watch. It tracks the time between heartbeats while you breathe. You can try the breathing exercise on its own later, without the screen or sensor.
+**Social.** HeartMath shows how the time between your heartbeats changes as you breathe. Try a comfortable pace and see what happens on the screen. You can try the breathing exercise on its own later, without the screen or sensor.
 
 **Image.** Use the heart-and-pulse illustration. Suggested alt text “Illustrated heart with a pulse line.” [Client blurb](client-blurbs.md#heartmath-breathing-and-pulse-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/heartmath.md)
 
@@ -60,13 +60,13 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Social.** With DAVID light and sound, you close your eyes and hear a rhythm through headphones. The light in the eyeset pulses at the same pace. Slower settings are one option we talk about when someone wants to wind down. Skip flashing-light AVE if you have epilepsy or a history of seizures. Tell the practice if flicker triggers migraines or other symptoms.
 
-**Image.** Use the static light-and-sound illustration. Suggested alt text “Illustration of a person wearing a light eyeset and headphones.” Keep any animation or pulsing light out of the public asset. [Client blurb](client-blurbs.md#david-light-and-sound-ave) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/ave.md)
+**Image.** Use the static light-and-sound illustration. Suggested alt text “Illustrated profile facing rays of light.” Keep any animation or pulsing light out of the public asset. [Client blurb](client-blurbs.md#david-light-and-sound-ave) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/ave.md)
 
 ## DAVID ear-clip stimulation (CES)
 
 **Menu card.** Two small earlobe clips deliver a low electrical current during this office session. Skip CES if you have a pacemaker.
 
-**Website.** CES stands for cranial electrotherapy stimulation. The DAVID uses two clips on your earlobes to deliver a low electrical current. I’ll show you the clips and check how it feels. Tell me if you feel dizzy or uncomfortable. Skip CES if you have a pacemaker, and tell me about any other implanted electronic devices and skin irritation where the clips would sit.
+**Website.** CES stands for cranial electrotherapy stimulation. The DAVID uses two clips on your earlobes to deliver a low electrical current. I’ll show you where the clips sit and check how they feel. Tell me if you feel dizzy or uncomfortable. Skip CES if you have a pacemaker, and tell me about any other implanted electronic devices and skin irritation where the clips would sit.
 
 **FAQ. Will I have to use the flashing-light headset?** The ear clips deliver CES. The flashing eyeset is a separate DAVID mode called AVE. If we discuss using both, we go through the precautions for both. [DAVID Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf)
 
@@ -90,7 +90,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Menu card.** Pulsetto is a home neckband that delivers electrical stimulation through the skin. Bring your questions to the practice before buying one.
 
-**Website.** The band sits against the neck. Gel helps the electrodes make contact with the skin. People ask about the device for stress or winding down. Its effect on sleep and anxiety remains uncertain. Skip Pulsetto if you have a pacemaker, another implanted electronic device, or metal hardware in or near your neck. Discuss heart rhythm or blood pressure conditions and any seizure or fainting history with the practice before considering use. [Manufacturer precautions](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
+**Website.** The band sits against the neck. Gel helps the electrodes make contact with the skin. People ask about the device for stress or winding down. We have limited research on whether Pulsetto improves sleep or anxiety. Skip Pulsetto if you have a pacemaker, another implanted electronic device, or metal hardware in or near your neck. Discuss heart rhythm or blood pressure conditions and any seizure or fainting history with the practice before considering use. [Manufacturer precautions](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
 
 **FAQ. Can I buy a Pulsetto through the practice?** The menu invites you to ask the practice about this home device before you buy it. Ask about the safety guidance and what is known about the goal you have in mind.
 
@@ -106,9 +106,9 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **FAQ. Can I turn the vibration down?** Yes. Let me know what feels comfortable and whether you’d prefer to stop. [Manufacturer precautions](https://iaminharmony.com/pages/contraindications)
 
-**Social.** You know the bass you can feel through a seat? The inHarmony cushion uses that part of the music. You can sit or recline, and we can turn the vibration down if you’d rather feel less of it. If vibration brings on pain or other symptoms for you, bring that up before trying it.
+**Social.** On the inHarmony cushion, you feel the bass of the music through the seat. You can sit or recline, and we can turn the vibration down if you’d rather feel less of it. If vibration brings on pain or other symptoms for you, bring that up before trying it.
 
-**Image.** Use the seated sensory session illustration. Suggested alt text “Illustration of a person reclining on a cushion while listening to music.” [Client blurb](client-blurbs.md#inharmony-meditation-cushion) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/inharmony.md)
+**Image.** Use the seated sensory session illustration. Suggested alt text “Illustration of a seated figure against colorful waves.” [Client blurb](client-blurbs.md#inharmony-meditation-cushion) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/inharmony.md)
 
 ## qEEG brain mapping
 

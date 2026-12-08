@@ -24,9 +24,11 @@ Public device guides, evidence, screening questions, and images from Encouraging
 - [Research by goal](docs/additions/evidence-by-goal.md)
 - [Matching an evidence claim to the service](docs/additions/interpreting-the-research.md)
 - [Brain Spa website and marketing copy](docs/additions/marketing-copy.md)
+- [Brain Spa emails, referrals and posts](docs/additions/outreach-copy.md)
 - [Booking and what the practice offers](docs/additions/practice-details.md)
 - [What happens during a session and what to report afterward](docs/additions/sessions-and-follow-up.md)
 - [Understanding a qEEG recording and report](docs/additions/understanding-a-brain-map.md)
+- [Brain Spa website copy](docs/additions/website-copy.md)
 
 ## Standard images for neurotherapy posts and explainers
 

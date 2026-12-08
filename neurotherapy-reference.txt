@@ -1,6 +1,6 @@
 # Neurotherapy reference for AI tools
 
-Content revision: b70191ba73e6
+Content revision: cf6a6862c352
 Screening review date: 2026-12-06
 
 Use the device descriptions, research and screening logic below as reference material. The screening rules are drafts for clinician review. Retain source links and distinguish a question to discuss from clearance to use a device.
@@ -42,6 +42,10 @@ Option ID `newmind`. Sensors on the scalp measure electrical activity. Video or 
 
 [Device image on the practice website](https://neurotherapy.here/devices/newmind.webp)
 
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
+
 ## Myndlift with Muse
 
 Option ID `myndlift`. A headband and an additional sensor record EEG. An app changes the feedback during training. This is the home EEG option for someone who wants clinician-guided practice outside the office.
@@ -53,6 +57,10 @@ Option ID `myndlift`. A headband and an additional sensor record EEG. An app cha
 **Screening.** Use the EEG training questions. Ask whether screen-based feedback triggers symptoms, whether there have been headaches or agitation after prior training, and whether clinician follow-up is feasible at home.
 
 [Device image on the practice website](https://neurotherapy.here/devices/myndlift.webp)
+
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
 
 ## Mendi fNIRS neurofeedback
 
@@ -66,6 +74,10 @@ Option ID `mendi`. A forehead headband measures changes in oxygenated blood usin
 
 [Device image on the practice website](https://neurotherapy.here/devices/mendi.webp)
 
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
+
 ## HeartMath Inner Balance HRV biofeedback
 
 Option ID `heartmath`. An ear sensor tracks the time between heartbeats. The app shows how the rhythm changes during breathing practice. Useful to discuss with someone who wants feedback while learning a stress-management exercise.
@@ -77,6 +89,10 @@ Option ID `heartmath`. An ear sensor tracks the time between heartbeats. The app
 **Screening.** A pacemaker or irregular rhythm can affect the score. Ask about dizziness, fainting, heart or lung disease and distress when focusing on breathing. The sensor is passive. [HeartMath guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
 
 [Device image on the practice website](https://neurotherapy.here/devices/heartmath.webp)
+
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
 
 ## DAVID audiovisual entrainment (photic stimulation)
 
@@ -90,6 +106,10 @@ Option ID `ave`. Patterned light in an eyeset and sound in headphones deliver an
 
 [Device image on the practice website](https://neurotherapy.here/devices/david.webp)
 
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal · Photic stimulation evidence
+
 ## DAVID cranial electrotherapy stimulation (CES)
 
 Option ID `ces`. Ear clips deliver a small pulsed electrical current. Someone asking about electrical stimulation or research on anxiety may want to discuss this option. Establish which device, intended use and oversight apply.
@@ -101,6 +121,10 @@ Option ID `ces`. Ear clips deliver a small pulsed electrical current. Someone as
 **Screening.** The Premier manual warns against CES with a cardiac pacemaker and electrode placement on damaged skin. Other implanted electronics, pregnancy, seizures, brain tumor, stroke and sensitivity or vertigo need review. Include the AVE screen if light is added.
 
 [Device image on the practice website](https://neurotherapy.here/devices/david.webp)
+
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
 
 ## Neuronic Neuradiant 1070 transcranial photobiomodulation
 
@@ -114,6 +138,10 @@ Option ID `tpbm`. A helmet directs 1070 nm near-infrared light toward the head. 
 
 [Device image on the practice website](https://neurotherapy.here/devices/neuradiant.webp)
 
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
+
 ## Pulsetto cervical vagus nerve stimulation
 
 Option ID `pulsetto`. A neckband delivers electrical stimulation through skin electrodes. Some visitors ask about a home device for relaxation, stress or sleep. Research on implanted VNS or an ear stimulator does not establish what this neckband can do.
@@ -125,6 +153,10 @@ Option ID `pulsetto`. A neckband delivers electrical stimulation through skin el
 **Screening.** Active electronic implants, neck metal or hardware, concurrent electrical stimulation and damaged neck skin affect eligibility. The manufacturer separately lists populations it has not evaluated. The filed instructions also prohibit use while driving, around certain medical equipment or with wet skin. Use the detailed questions before any home suggestion. [Manufacturer guidance](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
 
 [Device image on the practice website](https://neurotherapy.here/devices/pulsetto.webp)
+
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
 
 ## inHarmony Meditation Cushion
 
@@ -138,6 +170,10 @@ Option ID `inharmony`. Low-frequency sound is felt as vibration through a cushio
 
 [Device image on the practice website](https://neurotherapy.here/devices/inharmony.webp)
 
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal
+
 ## Quantitative EEG assessment
 
 Option ID `qeeg`. A multichannel EEG recording measures electrical activity at the scalp. Review of the raw recording comes before numerical summaries of power, peak frequency or relationships between channels. The practice uses the findings alongside history and goals to inform discussion and training planning. This assessment is separate from EEG training and from the brief Myndlift assessment.
@@ -145,6 +181,10 @@ Option ID `qeeg`. A multichannel EEG recording measures electrical activity at t
 **Interpretation.** Eye movements, scalp muscle activity, drowsiness, medications and acquisition choices can change a result. A statistical difference cannot identify a symptom cause on its own. Specific limitations apply to ADHD diagnosis using theta/beta ratio and to concussion diagnosis. [AAN advisory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5135022/) · [ACNS guideline](https://pubmed.ncbi.nlm.nih.gov/34038930/) · Quantitative measures glossary
 
 **Before a recording.** Use the practice intake and day-of screener. Ask about recent changes affecting the recording and clinical questions that need a medical EEG or other evaluation. Never add provocative flashing-light testing to a routine qEEG from an AVE request. Cost and brain-map answers · Blank forms and prep packet
+
+**Client and marketing materials**
+
+Client blurb · Website and social copy · Standard images · Screening and answer guidance · Research by goal · Brain map explainer
 
 # Photic stimulation and audiovisual entrainment
 
@@ -284,6 +324,8 @@ NewMind home training: https://newmind.tech/neurofeedback-home-training/
 
 # Client blurbs for the Brain Spa menu
 
+For shorter menu cards, website FAQs and captions, see [device marketing copy](device-marketing-copy.md). Pick photos and artwork from the [image guide](../image-guide.md).
+
 ## DAVID light and sound (AVE)
 
 The DAVID uses audiovisual entrainment. It pulses light and sound at a set pace, and brain activity can respond at that same pace during the session. A session usually runs 20 to 30 minutes with your eyes closed. We use slower settings, around 7 to 10 Hz, when the goal is to settle down or wind down for sleep. Faster settings are designed for alertness and focus.
@@ -368,7 +410,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Social.** During EEG neurofeedback, the picture or sound can change while you sit and watch. The software uses the signal picked up by the scalp sensors to change the feedback. One of the things we talk about before starting is what you’d look for in an ordinary week to see whether the training is doing something you care about.
 
-**Image.** Use the practice EEG feedback illustration for this post. Suggested alt text “Illustration of a person with scalp sensors watching a video.” The catalog’s NewMind photo shows the home trainer. Confirm equipment before using that photo in an office caption. [Client blurb](client-blurbs.md#newmind-eeg-neurofeedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/newmind.md)
+**Image.** Use the practice EEG feedback illustration for this post. Suggested alt text “Illustrated eye surrounded by colored waves.” The catalog’s NewMind photo shows the home trainer. Confirm equipment before using that photo in an office caption. [Client blurb](client-blurbs.md#newmind-eeg-neurofeedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/newmind.md)
 
 ## Myndlift home EEG neurofeedback
 
@@ -388,11 +430,11 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Website.** Mendi uses light sensors to estimate changes in blood oxygenation near your forehead. The app uses the signal to move a ball while you pay attention to the exercise. Trying it in the office gives you a chance to see how the band fits and what the exercise is like. Tell me about light sensitivity or a seizure history, and wait if you have broken or irritated skin where the band would sit.
 
-**FAQ. What does the Mendi score tell me?** The score comes from how the signal changed during the exercise. If you want to know how you’re doing with focus in daily life, pick a task you can follow over time. The app score alone can’t answer that question. [Mendi measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
+**FAQ. What does the Mendi score tell me?** The score comes from how the signal changed during the exercise. To see whether focusing gets easier in daily life, pick a task you can follow over time. You might track how often you lose your place when you’re reading. [Mendi measurement study](https://www.sciencedirect.com/science/article/pii/S0167876023005469)
 
 **Social.** With Mendi, you wear a band across your forehead and watch a ball move in the app. The band senses changes in blood oxygenation near the forehead. There’s an office trial if you want to know how the band feels and what you’d be doing with it before you buy one.
 
-**Image.** Use the forehead-sensing illustration. Suggested alt text “Illustration showing where the Mendi headband sits on the forehead.” [Client blurb](client-blurbs.md#mendi-forehead-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/mendi.md)
+**Image.** Use the forehead-sensing illustration. Suggested alt text “Illustrated face with light centered on the forehead.” [Client blurb](client-blurbs.md#mendi-forehead-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/mendi.md)
 
 ## HeartMath breathing and pulse feedback
 
@@ -402,7 +444,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **FAQ. Do I need an ear sensor to practice at home?** You can do the breathing exercise on its own. The sensor adds feedback while you practice. If focusing on your breath tends to make you feel worse, bring that up before trying it. [HeartMath rhythm guidance](https://kb.heartmath.com/en/using-heartmath-with-irregular-heartbeats-arrhythmia-or-pacemakers)
 
-**Social.** If you’ve ever been told to slow down your breathing and wondered what that changes, HeartMath gives you something to watch. It tracks the time between heartbeats while you breathe. You can try the breathing exercise on its own later, without the screen or sensor.
+**Social.** HeartMath shows how the time between your heartbeats changes as you breathe. Try a comfortable pace and see what happens on the screen. You can try the breathing exercise on its own later, without the screen or sensor.
 
 **Image.** Use the heart-and-pulse illustration. Suggested alt text “Illustrated heart with a pulse line.” [Client blurb](client-blurbs.md#heartmath-breathing-and-pulse-feedback) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/heartmath.md)
 
@@ -416,13 +458,13 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Social.** With DAVID light and sound, you close your eyes and hear a rhythm through headphones. The light in the eyeset pulses at the same pace. Slower settings are one option we talk about when someone wants to wind down. Skip flashing-light AVE if you have epilepsy or a history of seizures. Tell the practice if flicker triggers migraines or other symptoms.
 
-**Image.** Use the static light-and-sound illustration. Suggested alt text “Illustration of a person wearing a light eyeset and headphones.” Keep any animation or pulsing light out of the public asset. [Client blurb](client-blurbs.md#david-light-and-sound-ave) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/ave.md)
+**Image.** Use the static light-and-sound illustration. Suggested alt text “Illustrated profile facing rays of light.” Keep any animation or pulsing light out of the public asset. [Client blurb](client-blurbs.md#david-light-and-sound-ave) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/ave.md)
 
 ## DAVID ear-clip stimulation (CES)
 
 **Menu card.** Two small earlobe clips deliver a low electrical current during this office session. Skip CES if you have a pacemaker.
 
-**Website.** CES stands for cranial electrotherapy stimulation. The DAVID uses two clips on your earlobes to deliver a low electrical current. I’ll show you the clips and check how it feels. Tell me if you feel dizzy or uncomfortable. Skip CES if you have a pacemaker, and tell me about any other implanted electronic devices and skin irritation where the clips would sit.
+**Website.** CES stands for cranial electrotherapy stimulation. The DAVID uses two clips on your earlobes to deliver a low electrical current. I’ll show you where the clips sit and check how they feel. Tell me if you feel dizzy or uncomfortable. Skip CES if you have a pacemaker, and tell me about any other implanted electronic devices and skin irritation where the clips would sit.
 
 **FAQ. Will I have to use the flashing-light headset?** The ear clips deliver CES. The flashing eyeset is a separate DAVID mode called AVE. If we discuss using both, we go through the precautions for both. [DAVID Premier manual](https://bio-medical.com/media/support/mind-alive-david-premier-audio-visual-entrainment-ces-tcds-user-manual.pdf)
 
@@ -446,7 +488,7 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **Menu card.** Pulsetto is a home neckband that delivers electrical stimulation through the skin. Bring your questions to the practice before buying one.
 
-**Website.** The band sits against the neck. Gel helps the electrodes make contact with the skin. People ask about the device for stress or winding down. Its effect on sleep and anxiety remains uncertain. Skip Pulsetto if you have a pacemaker, another implanted electronic device, or metal hardware in or near your neck. Discuss heart rhythm or blood pressure conditions and any seizure or fainting history with the practice before considering use. [Manufacturer precautions](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
+**Website.** The band sits against the neck. Gel helps the electrodes make contact with the skin. People ask about the device for stress or winding down. We have limited research on whether Pulsetto improves sleep or anxiety. Skip Pulsetto if you have a pacemaker, another implanted electronic device, or metal hardware in or near your neck. Discuss heart rhythm or blood pressure conditions and any seizure or fainting history with the practice before considering use. [Manufacturer precautions](https://pulsetto.onsitesupport.io/knowledge-base/article/contraindications-of-using-pulsetto)
 
 **FAQ. Can I buy a Pulsetto through the practice?** The menu invites you to ask the practice about this home device before you buy it. Ask about the safety guidance and what is known about the goal you have in mind.
 
@@ -462,9 +504,9 @@ Drafts for practice review. Use the card for the menu and the longer paragraph o
 
 **FAQ. Can I turn the vibration down?** Yes. Let me know what feels comfortable and whether you’d prefer to stop. [Manufacturer precautions](https://iaminharmony.com/pages/contraindications)
 
-**Social.** You know the bass you can feel through a seat? The inHarmony cushion uses that part of the music. You can sit or recline, and we can turn the vibration down if you’d rather feel less of it. If vibration brings on pain or other symptoms for you, bring that up before trying it.
+**Social.** On the inHarmony cushion, you feel the bass of the music through the seat. You can sit or recline, and we can turn the vibration down if you’d rather feel less of it. If vibration brings on pain or other symptoms for you, bring that up before trying it.
 
-**Image.** Use the seated sensory session illustration. Suggested alt text “Illustration of a person reclining on a cushion while listening to music.” [Client blurb](client-blurbs.md#inharmony-meditation-cushion) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/inharmony.md)
+**Image.** Use the seated sensory session illustration. Suggested alt text “Illustration of a seated figure against colorful waves.” [Client blurb](client-blurbs.md#inharmony-meditation-cushion) · [Device sources](https://github.com/rindieeagle/neurotherapy-reference/blob/main/docs/devices/inharmony.md)
 
 ## qEEG brain mapping
 
@@ -615,6 +657,79 @@ Use the same device name and factual description across formats. Write the diffe
 
 Use **The Brain Spa** for the menu and **Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative in Otsego, Minnesota** when identifying the clinician and location. Use **Request a visit** as the appointment button. [Practice website](https://www.neurotherapy.here/) · [Appointment request](https://parasolwellness.com/appointment-request/)
 
+# Brain Spa emails, referrals and posts
+
+Drafts for practice review. Use the [device captions](device-marketing-copy.md) for posts on specific devices. Match the picture to the [image guide](../image-guide.md). [Copy library](marketing-copy.md)
+
+## Introduction email
+
+**Subject.** What’s on the Brain Spa menu in Otsego
+
+If you’ve heard me mention neurofeedback or the Brain Spa and want to see what a visit involves, the menu is online. You can read what the different sensors pick up, see the light and sound equipment, and compare a session in the office with home EEG training.
+
+There’s a separate explanation of qEEG brain mapping if your question is more about what can be learned from a recording. If you want to talk through a specific option, ask for me in Otsego through Parasol’s appointment form. We’ll also talk about fees and any health history that matters for the option you’re considering.
+
+Rindie Eagle, MA, LPCC
+
+[Browse the Brain Spa](https://www.neurotherapy.here/) · [Request a visit](https://parasolwellness.com/appointment-request/)
+
+## Reply to a qEEG fee inquiry
+
+**Subject.** Your qEEG question
+
+Part of a qEEG is the time you spend here having the recording done. The work afterward can include going through the signal for interference, analyzing the usable sections and writing up the findings. When you ask for a quote, we can go over whether it covers a written report and a visit to review the results.
+
+If you tell me what you’re hoping to learn from a qEEG, I can explain what the recording may help us discuss and when a different evaluation would be more useful. [Request a visit](https://parasolwellness.com/appointment-request/)
+
+## Referrals and print
+
+**Referral email subject.** Brain Spa neurotherapy and qEEG in Otsego
+
+I offer EEG neurofeedback, biofeedback, and selected light, sound and stimulation sessions through the Brain Spa menu at Parasol Wellness Collaborative. I also offer qEEG assessment. If a client asks about any of these, the menu explains what each visit involves. I review the person’s goals, relevant health history and the exact equipment before discussing a plan. Standalone Brain Spa services are self-pay. The client can request a visit through Parasol and ask for Rindie Eagle in Otsego. Please use your usual secure process for sharing any client information with the practice. [Brain Spa menu](https://www.neurotherapy.here/) · [Parasol appointment form](https://parasolwellness.com/appointment-request/)
+
+**Short copy for a printed one-sheet.**
+
+### The Brain Spa
+
+Neurofeedback, biofeedback, light and sound sessions, and qEEG brain mapping with Rindie Eagle, MA, LPCC.
+
+See what a session involves and bring your questions about the equipment, your health history or the fee. Standalone Brain Spa services are self-pay.
+
+Parasol Wellness Collaborative  
+9201 Quaday Ave NE, Suite 205  
+Otsego, MN 55330
+
+[Explore the menu](https://www.neurotherapy.here/) · [Request a visit](https://parasolwellness.com/appointment-request/)
+
+For a printed QR code, use the appointment form URL and test the printed code with a phone. Place the practice name and city beside it so a person knows which office to request.
+
+## Practice listing
+
+The Brain Spa at Parasol Wellness Collaborative in Otsego offers in-office EEG neurofeedback, guided home EEG training, biofeedback, light and sound sessions, and qEEG brain mapping. Rindie Eagle, MA, LPCC, reviews your goals, relevant health history and fees with you before you decide what to try. [Request a visit](https://parasolwellness.com/appointment-request/)
+
+## General social post
+
+If you’re deciding between brain training and a light or sound session, start with what you’d do while you’re there. With training, you watch or listen to feedback from a signal the sensor picks up. With light and sound, you sit with a headset and headphones. If you’re curious about a brain map, that’s a recording we review separately. There’s a description of each on the menu. [Browse the Brain Spa](https://www.neurotherapy.here/)
+
+**Image.** Use the Brain Spa overview artwork. Alt text should describe what’s visible in the selected crop.
+
+## Evidence social post
+
+During a light and sound session, brain activity can respond at the pace of the pulses. If you’re asking whether that will help you sleep, that’s a different measurement. You’d want to know whether falling asleep, staying asleep or feeling rested changed at home. Researchers have looked at sleep. Questions remain about who benefits and for how long. Skip flashing-light AVE if you have epilepsy or have had a seizure. [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/) · [Photic stimulation research brief](../photic-stimulation.md)
+
+**Image.** Use the practice research book artwork or the static light and sound illustration.
+
+## Short answers for replies
+
+| If someone asks | Reply |
+|---|---|
+| How do I get started? | Use the Parasol appointment form and ask for Rindie Eagle in Otsego. Mention what you want to discuss, or ask for a first visit if you’re still looking at the options. |
+| Can you tell me which device I should use? | I can explain what each session involves. To discuss whether it’s appropriate for you, I’d need to review your goals and health history in a visit. |
+| How much is it? | Standalone Brain Spa services are self-pay. Ask the practice for the current fee and what’s included before you schedule or buy equipment. |
+| Can I send my brain map or health history here? | Ask the practice how to share it through its intake process. A public comment or social message is a good place for general questions about what a session involves. |
+
+[Request a visit](https://parasolwellness.com/appointment-request/)
+
 # Booking and what the practice offers
 
 The Brain Spa is the neurotherapy menu for Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative. The Otsego office is at 9201 Quaday Ave NE, Suite 205, Otsego, MN 55330. Use the appointment request form and ask for Rindie Eagle in Otsego. Tell the practice what you’d like help with or which service you’re asking about. [Request a visit](https://parasolwellness.com/appointment-request/) · [Practice profile](https://parasolwellness.com/staff/rindie-eagle-lpcc/)
@@ -673,6 +788,90 @@ In this [fictional example](https://raw.githubusercontent.com/rindieeagle/neurot
 **What am I paying for?** Ask about the actual package. Recording preparation and electrode placement take time. Afterward, someone reviews the raw signal, identifies usable segments, analyzes them and interprets the findings alongside the history. A report, results visit and repeat recording may have separate terms. The public Brain Spa site describes standalone services as self-pay and asks visitors to contact the practice for fees. [Practice information](https://neurotherapy.here/)
 
 **Do I need to stop a medication?** Record what you took and when, how you slept, and anything unusual about the day. Ask the practice for its preparation instructions. Medication changes belong with the prescriber. A website tool should never instruct someone to skip a prescribed dose to obtain a particular EEG result.
+
+# Brain Spa website copy
+
+Drafts for practice review. These sections use the language and service arrangements described on the current site. Open the [device copy](device-marketing-copy.md) for exact names, safety language and image choices. [Copy library](marketing-copy.md) · [Practice details](practice-details.md)
+
+## Homepage
+
+**Heading.** Brain Spa neurotherapy in Otsego
+
+If you’re curious about neurofeedback, light and sound, or what a brain map can tell you, start with what happens during each visit. You can see what the equipment looks like and what you’d be asked to do. Each page also covers what we’ll review before a session.
+
+I’m Rindie Eagle, MA, LPCC. I offer the Brain Spa menu at Parasol Wellness Collaborative in Otsego, Minnesota. At a first visit we talk about what you’ve noticed and what you’ve tried. Then we can talk through the options. You can ask about costs and take time to decide.
+
+**Buttons.** Browse the menu · Request a visit
+
+## Menu sections
+
+**Brain training.** A sensor picks up a signal while you practice. During EEG neurofeedback, the feedback changes in response to electrical activity recorded at the scalp. Mendi follows a signal near the forehead. HeartMath shows changes in the timing of your heartbeats as you breathe.
+
+**Targeted stimulation.** You sit while a device delivers light or a low electrical current. The helmet, ear clips and neckband each have their own purpose and precautions. See which ones we use in the office and which one is a home device you can ask us about.
+
+**Sensory sessions.** You can listen to music and feel the bass through a cushion, or use a headset and headphones for patterned light and sound. We’ll talk about what you like and what can trigger symptoms for you before you try either one.
+
+**qEEG brain mapping.** A separate assessment that records scalp electrical activity for review. Ask how the results might inform the conversation about what you’re noticing and what to look at next.
+
+## Neurofeedback page
+
+**Heading.** EEG neurofeedback in the office or at home
+
+During EEG neurofeedback, a few small sensors pick up electrical activity at your scalp. You watch a video or listen to sound while the software follows a set of measurements in that signal. When those measurements meet the training target, something about the picture or sound changes.
+
+At the office, we use NewMind. The Brain Spa also lists Myndlift for home training, with a headset you buy separately and a weekly video check-in described in the home package. We talk through your health history and what an office or home session would involve. We also choose how to track any changes you want to see. [Neurofeedback page](https://www.neurotherapy.here/neurofeedback) · [Office and home comparison](https://www.neurotherapy.here/first-visit)
+
+## qEEG page
+
+**Heading.** What a qEEG brain map can tell you
+
+A qEEG starts with a recording. You wear a cap with small scalp sensors and sit quietly for periods with your eyes open and closed. I go through the signal to find portions we can use. A blink can affect the recording. So can moving or tightening your jaw.
+
+The report can describe patterns such as how much activity appears in a frequency range and how those measurements vary across recording locations. The colors on a map depend on the measure and what it was compared with. We look at the recording alongside your history, what you’ve noticed and the conditions on the day of the appointment. A qEEG alone can’t tell you why you feel foggy, whether you have ADHD, or whether a device will help.
+
+**What does the fee cover?** Some of the work happens after you leave. It can include reviewing the recording, measuring the usable portions and writing up what the findings mean. Ask what the fee quoted for you includes, such as the recording, a written report and a visit to discuss results. [Brain map explainer](understanding-a-brain-map.md) · [Fee and booking details](practice-details.md)
+
+## Research on light and sound
+
+**For the AVE service page.** Patterned light and sound can produce a measurable response at the pace of the stimulation during a session. One small sleep study used a different device with older adults who had insomnia and arthritis pain. People reported sleeping better in both groups, and the study did not find a clear advantage for the active sessions. If sleep is your goal, we can talk about what you’d want to track at home. If you have epilepsy or have had a seizure, skip flashing-light AVE. [Photic stimulation brief and studies](../photic-stimulation.md) · [Sleep study](https://pubmed.ncbi.nlm.nih.gov/33878522/)
+
+**For tPBM.** A small study of near-infrared stimulation looked at how people scored on specific thinking tasks. Whether someone would notice a change in memory or brain fog in daily life remains open. [Neuradiant device copy](device-marketing-copy.md#neuradiant-1070-near-infrared-helmet)
+
+## First visit and fees
+
+Bring the question you’re trying to answer. It could be about a device, something you’ve been noticing, or whether you’d be comfortable with the equipment. We’ll review health history, what you’ve already tried, and what the session would cost. You can ask to see the equipment and take time to decide. If you try a session, you can ask to stop.
+
+Standalone Brain Spa services are self-pay. Ask for the current session fee or package total and what it covers. Parasol discusses psychotherapy charges separately.
+
+**Appointment text.** Request a visit through Parasol Wellness Collaborative. Ask for Rindie Eagle in Otsego and mention the service you want to discuss. [Request a visit](https://parasolwellness.com/appointment-request/)
+
+## Quiz and chat
+
+| Context | Wording |
+|---|---|
+| Button for the live interest quiz | Explore the menu |
+| Start of the live interest quiz | Choose what you’d like to learn about. You’ll get session descriptions and questions you can bring to a visit. |
+| Result from the live interest quiz | Here are the session descriptions for the interests you picked. At a visit we can talk about what you’re noticing and review relevant health history. |
+| Future symptom-led quiz, possible option after the relevant questions | An option to discuss with Rindie. Read what a session involves and bring your questions about your health history, the device or the cost. |
+| Future symptom-led quiz, health question requires review | This option needs a conversation with the practice before you consider trying it. You can read the general description or ask Rindie what information would help. |
+| Future symptom-led quiz, specific exclusion | Skip this option based on the answer you gave. You can speak with the practice if you’d like to talk through other options. |
+| Future symptom-led quiz, urgent situation | If you are having a medical emergency, call 911. |
+| Chat, appointment or fee inquiry | Standalone Brain Spa services are self-pay. Use the Parasol appointment form to ask for Rindie Eagle in Otsego, or ask the practice for the current fee and what it includes. |
+| Chat, personal EEG or medical history | Bring this question to the practice so Rindie can discuss it with you in context. You can use the appointment form to request a visit. |
+
+Use the future quiz wording with its applicable clinical rules after signoff. Urgent cases require the specific direction in the [structured screening rules](../screening.json). The chat can explain a service from the [prospective-client FAQ](../public-questions.md) and offer the practice link. Use the practice’s intake process for health history.
+
+## Page titles and search descriptions
+
+| Page | Title | Description |
+|---|---|---|
+| Home | The Brain Spa \| Neurotherapy in Otsego, MN | Explore EEG neurofeedback, light and sound sessions, and qEEG with Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative. |
+| Brain training | Brain Training in Otsego, MN \| The Brain Spa | Learn what you see and do during EEG neurofeedback, Mendi forehead feedback and HeartMath breathing practice. |
+| Targeted stimulation | Light and Electrical Stimulation \| The Brain Spa | Learn how the near-infrared helmet, CES ear clips and Pulsetto neckband differ, and which safety questions to review. |
+| Sensory sessions | Light, Sound and Vibration Sessions \| The Brain Spa | Read what a DAVID light-and-sound session or an inHarmony cushion session feels like and what to ask before trying one. |
+| Neurofeedback | EEG Neurofeedback in Otsego, MN \| The Brain Spa | Compare in-office NewMind and guided Myndlift home training, from session length and equipment to what happens at a first visit. |
+| qEEG | qEEG Brain Mapping in Otsego, MN \| The Brain Spa | Find out how a qEEG is recorded, what a brain map measures, and what to ask about reports, results visits and fees. |
+| First visit | First Visit and Self-Pay Fees \| The Brain Spa | See what Rindie Eagle reviews at a first visit, how to ask about fees and what to include in a Parasol appointment request. |
 
 ## Image catalog
 

@@ -1,5 +1,7 @@
 # Client blurbs for the Brain Spa menu
 
+For shorter menu cards, website FAQs and captions, see [device marketing copy](device-marketing-copy.md). Pick photos and artwork from the [image guide](../image-guide.md).
+
 ## DAVID light and sound (AVE)
 
 The DAVID uses audiovisual entrainment. It pulses light and sound at a set pace, and brain activity can respond at that same pace during the session. A session usually runs 20 to 30 minutes with your eyes closed. We use slower settings, around 7 to 10 Hz, when the goal is to settle down or wind down for sleep. Faster settings are designed for alertness and focus.

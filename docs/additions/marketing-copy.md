@@ -4,10 +4,10 @@ This is the copy library for Encouraging Results Counseling's Brain Spa menu. Th
 
 | I need to write | Start here |
 |---|---|
-| A website page, listing preview, quiz handoff or general FAQ | Website copy |
+| A website page, listing preview, quiz handoff or general FAQ | [Website copy](website-copy.md) |
 | A specific device card, service description, FAQ or social caption | [Device copy](device-marketing-copy.md) or the [device index](../options.md) |
 | A longer description for a client or handout | [Client blurbs](client-blurbs.md) |
-| An email, referral note, print piece or general social post | Outreach copy |
+| An email, referral note, print piece or general social post | [Outreach copy](outreach-copy.md) |
 | A photo, illustration, help with captions or permission guidance | [Standard images](../image-guide.md) |
 | An evidence explanation | [Research by goal](evidence-by-goal.md) and [photic stimulation](../photic-stimulation.md) |
 | A statement about a health history or possible match | [Device screening guide](device-screening-guide.md) and [structured rules](../screening.json) |

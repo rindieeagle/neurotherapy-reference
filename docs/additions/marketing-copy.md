@@ -1,0 +1,18 @@
+# Brain Spa website and marketing copy
+
+This is the copy library for Encouraging Results Counseling's Brain Spa menu. The entries are drafts for practice review, dated December 8, 2026. For wording that is already live, use the linked practice pages. Reuse the reviewed wording for its intended channel once it has been approved.
+
+| I need to write | Start here |
+|---|---|
+| A website page, listing preview, quiz handoff or general FAQ | Website copy |
+| A specific device card, service description, FAQ or social caption | [Device copy](device-marketing-copy.md) or the [device index](../options.md) |
+| A longer description for a client or handout | [Client blurbs](client-blurbs.md) |
+| An email, referral note, print piece or general social post | Outreach copy |
+| A photo, illustration, help with captions or permission guidance | [Standard images](../image-guide.md) |
+| An evidence explanation | [Research by goal](evidence-by-goal.md) and [photic stimulation](../photic-stimulation.md) |
+| A statement about a health history or possible match | [Device screening guide](device-screening-guide.md) and [structured rules](../screening.json) |
+| Booking, self-pay or home equipment terms | [Practice details](practice-details.md) |
+
+Use the same device name and factual description across formats. Write the difference a person can see or feel. Keep the specific safety language with any copy that invites people to try a device. The device page identifies which warnings apply to its model and setting. For research, check the original study before adapting the wording. Quote fees and package details from the practice at the time of inquiry.
+
+Use **The Brain Spa** for the menu and **Rindie Eagle, MA, LPCC, at Parasol Wellness Collaborative in Otsego, Minnesota** when identifying the clinician and location. Use **Request a visit** as the appointment button. [Practice website](https://www.neurotherapy.here/) · [Appointment request](https://parasolwellness.com/appointment-request/)

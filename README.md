@@ -18,10 +18,12 @@ Public device guides, evidence, screening questions, and images from Encouraging
 
 - [Home training questions for a first consultation](docs/additions/Home%20training%20questions%20for%20a%20first%20consultation.gdoc.md)
 - [Client blurbs for the Brain Spa menu](docs/additions/client-blurbs.md)
+- [Website and social copy by device](docs/additions/device-marketing-copy.md)
 - [Device screening and what to do with the answers](docs/additions/device-screening-guide.md)
 - [Questions that change the menu discussion](docs/additions/device-selection-examples.md)
 - [Research by goal](docs/additions/evidence-by-goal.md)
 - [Matching an evidence claim to the service](docs/additions/interpreting-the-research.md)
+- [Brain Spa website and marketing copy](docs/additions/marketing-copy.md)
 - [Booking and what the practice offers](docs/additions/practice-details.md)
 - [What happens during a session and what to report afterward](docs/additions/sessions-and-follow-up.md)
 - [Understanding a qEEG recording and report](docs/additions/understanding-a-brain-map.md)

@@ -16,6 +16,7 @@ Public device guides, evidence, screening questions, and images from Encouraging
 
 ## More guides
 
+- [Biofeedback and neurofeedback efficacy ratings and key studies](docs/additions/Biofeedback%20and%20neurofeedback%20efficacy%20ratings%20and%20key%20studies.gdoc.md)
 - [Home training questions for a first consultation](docs/additions/Home%20training%20questions%20for%20a%20first%20consultation.gdoc.md)
 - [Client blurbs for the neurotherapy menu](docs/additions/client-blurbs.md)
 - [Website and social copy by device](docs/additions/device-marketing-copy.md)
